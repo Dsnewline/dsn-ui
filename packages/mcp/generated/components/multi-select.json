@@ -1,0 +1,251 @@
+{
+  "name": "multi-select",
+  "title": "MultiSelect",
+  "description": {
+    "en": "Searchable multi select with chips.",
+    "ru": "Мультивыбор с поиском и чипами."
+  },
+  "category": "forms",
+  "keywords": [
+    "мультивыбор",
+    "поиском",
+    "чипами",
+    "chips",
+    "multi",
+    "multi-select",
+    "option",
+    "props",
+    "searchable",
+    "select"
+  ],
+  "exports": [
+    "MultiSelect"
+  ],
+  "types": [
+    "MultiSelectProps",
+    "MultiSelectOption"
+  ],
+  "props": [
+    {
+      "name": "multiple",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Multi mode",
+        "ru": "Мультирежим"
+      }
+    },
+    {
+      "name": "searchable / clearable",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Search & clear",
+        "ru": "Поиск и очистка"
+      }
+    },
+    {
+      "name": "options",
+      "type": "MultiSelectOption[]",
+      "description": {
+        "en": "options",
+        "ru": "options"
+      }
+    },
+    {
+      "name": "value",
+      "type": "string[]",
+      "description": {
+        "en": "Multi values. Ignored when `multiple={false}`.",
+        "ru": "Multi values. Ignored when `multiple={false}`."
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "string[]",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      }
+    },
+    {
+      "name": "onValueChange",
+      "type": "(value: string[]) => void",
+      "description": {
+        "en": "onValueChange",
+        "ru": "onValueChange"
+      }
+    },
+    {
+      "name": "filled",
+      "type": "boolean",
+      "description": {
+        "en": "filled",
+        "ru": "filled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "locked",
+      "type": "boolean",
+      "description": {
+        "en": "locked",
+        "ru": "locked"
+      },
+      "default": "false"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "\"md\""
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      },
+      "default": "\"Select…\""
+    },
+    {
+      "name": "searchPlaceholder",
+      "type": "string",
+      "description": {
+        "en": "searchPlaceholder",
+        "ru": "searchPlaceholder"
+      },
+      "default": "\"Search…\""
+    },
+    {
+      "name": "emptyText",
+      "type": "string",
+      "description": {
+        "en": "emptyText",
+        "ru": "emptyText"
+      },
+      "default": "\"Nothing found\""
+    },
+    {
+      "name": "before",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "Leading icon on trigger",
+        "ru": "Leading icon on trigger"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "Start with the dropdown open (demos).",
+        "ru": "Start with the dropdown open (demos)."
+      },
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "locked",
+      "description": {
+        "en": "locked",
+        "ru": "locked"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "badge",
+    "popover"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add multi-select"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { MultiSelect } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <MultiSelect options={[{ value: \"a\", label: \"Ada\" }]} />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-disabled, aria-expanded, aria-haspopup, aria-hidden, aria-label, aria-multiselectable, aria-selected.",
+      "ru": "Разметка содержит aria-disabled, aria-expanded, aria-haspopup, aria-hidden, aria-label, aria-multiselectable, aria-selected."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/multi-select",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/multi-select"
+  }
+}

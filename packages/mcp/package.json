@@ -1,0 +1,63 @@
+{
+  "name": "@dsnewline/mcp",
+  "version": "0.1.0",
+  "description": "MCP server and AI registry for DSN UI",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "dsn-mcp": "./dist/stdio.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./setup": {
+      "types": "./dist/setup.d.ts",
+      "import": "./dist/setup.js"
+    },
+    "./catalog": {
+      "types": "./dist/catalog.d.ts",
+      "import": "./dist/catalog.js"
+    },
+    "./stdio": "./dist/stdio.js",
+    "./http": "./dist/http.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "generated"
+  ],
+  "scripts": {
+    "generate": "tsx scripts/generate.ts",
+    "build": "tsx scripts/generate.ts && tsup",
+    "dev": "tsx scripts/generate.ts && tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts test",
+    "test": "vitest run",
+    "inspect": "npx --yes @modelcontextprotocol/inspector --cli --method tools/list node dist/stdio.js",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@dsnewline/eslint-config": "workspace:*",
+    "@dsnewline/typescript-config": "workspace:*",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.10.1",
+    "esbuild": "^0.25.11",
+    "eslint": "^9.39.1",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

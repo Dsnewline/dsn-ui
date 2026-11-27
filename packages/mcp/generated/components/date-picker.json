@@ -1,0 +1,180 @@
+{
+  "name": "date-picker",
+  "title": "Date Picker",
+  "description": {
+    "en": "Popover calendar date picker.",
+    "ru": "Выбор даты в popover."
+  },
+  "category": "general",
+  "keywords": [
+    "выбор",
+    "даты",
+    "calendar",
+    "date",
+    "date-picker",
+    "parse",
+    "picker",
+    "popover",
+    "props",
+    "value"
+  ],
+  "exports": [
+    "DatePicker",
+    "parseDatePickerValue"
+  ],
+  "types": [
+    "DatePickerProps"
+  ],
+  "props": [
+    {
+      "name": "trigger",
+      "type": "input | button",
+      "default": "\"input\"",
+      "description": {
+        "en": "Trigger look",
+        "ru": "Внешний вид триггера"
+      }
+    },
+    {
+      "name": "formatString",
+      "type": "string",
+      "default": "\"PPP\"",
+      "description": {
+        "en": "date-fns format",
+        "ru": "Формат date-fns"
+      }
+    },
+    {
+      "name": "value / onChange",
+      "type": "Date | undefined",
+      "description": {
+        "en": "Controlled date",
+        "ru": "Controlled дата"
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "Date",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      }
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      },
+      "default": "\"Pick a date\""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "\"md\""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "align",
+      "type": "React.ComponentProps<typeof PopoverContent>[\"align\"]",
+      "description": {
+        "en": "align",
+        "ru": "align"
+      },
+      "allowedValues": [
+        "align"
+      ],
+      "default": "\"start\""
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "date-fns"
+  ],
+  "registryDependencies": [
+    "button",
+    "calendar",
+    "popover"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add date-picker"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { DatePicker } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <DatePicker />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Popover dialog semantics",
+      "ru": "Семантика popover"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/date-picker",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/date-picker"
+  }
+}

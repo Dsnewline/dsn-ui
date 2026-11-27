@@ -1,0 +1,197 @@
+{
+  "name": "separator",
+  "title": "Separator",
+  "description": {
+    "en": "A hairline, label, or chat divider between pieces of content.",
+    "ru": "Линия, подпись или разделитель в чате между частями контента."
+  },
+  "category": "general",
+  "keywords": [
+    "или",
+    "контента",
+    "линия",
+    "между",
+    "подпись",
+    "разделитель",
+    "частями",
+    "чате",
+    "between",
+    "chat",
+    "content",
+    "divider",
+    "general",
+    "hairline",
+    "label",
+    "pieces",
+    "props",
+    "separator",
+    "variant",
+    "variants"
+  ],
+  "exports": [
+    "Separator",
+    "separatorVariants"
+  ],
+  "types": [
+    "SeparatorProps",
+    "SeparatorVariant"
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "\"default\" | \"vertical\" | \"dashed\" | \"dotted\" | \"double\" | \"gradient\" | \"fade\" | \"text\" | \"icon\" | \"badge\" | \"section\" | \"date\" | \"unread\" | \"inset\" | \"glow\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Visual style",
+        "ru": "Визуальный стиль"
+      },
+      "allowedValues": [
+        "default",
+        "vertical",
+        "dashed",
+        "dotted",
+        "double",
+        "gradient",
+        "fade",
+        "text",
+        "icon",
+        "badge",
+        "section",
+        "date",
+        "unread",
+        "inset",
+        "glow"
+      ]
+    },
+    {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "default": "\"horizontal\"",
+      "description": {
+        "en": "Axis. Line styles such as dashed and glow follow it. variant=\"vertical\" forces a solid vertical rule.",
+        "ru": "Ось. Стили линии, например dashed и glow, следуют ей. variant=\"vertical\" — сплошная вертикальная линия."
+      },
+      "allowedValues": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "name": "label",
+      "type": "ReactNode",
+      "description": {
+        "en": "Content for text, badge, section, date, and unread. A string is the accessible name. On the default variant it is shown as text.",
+        "ru": "Содержимое для text, badge, section, date и unread. Строка становится доступным именем. На default показывается как текст."
+      }
+    },
+    {
+      "name": "icon",
+      "type": "ReactNode",
+      "description": {
+        "en": "Icon for the icon variant. On default, switches the separator to icon.",
+        "ru": "Иконка для варианта icon. На default переключает разделитель в icon."
+      }
+    },
+    {
+      "name": "count",
+      "type": "number",
+      "description": {
+        "en": "Counter for badge and unread.",
+        "ru": "Счётчик для badge и unread."
+      }
+    },
+    {
+      "name": "decorative",
+      "type": "boolean",
+      "default": "true for lines",
+      "description": {
+        "en": "Hide from assistive tech. Labelled variants default to false.",
+        "ru": "Скрыть от вспомогательных технологий. Варианты с подписью по умолчанию false."
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "Extra classes",
+        "ru": "Доп. классы"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "vertical",
+        "dashed",
+        "dotted",
+        "double",
+        "gradient",
+        "fade",
+        "text",
+        "icon",
+        "badge",
+        "section",
+        "date",
+        "unread",
+        "inset",
+        "glow"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-separator"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add separator"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Separator } from \"@dsnewline/ui\";\nimport { Star } from \"@dsnewline/icons\";\n\nexport function Example() {\n  return (\n    <div className=\"space-y-4\">\n      <Separator />\n      <Separator variant=\"text\" label=\"or\" />\n      <Separator variant=\"icon\" icon={<Star />} label=\"Favorite\" />\n      <Separator variant=\"date\" label=\"Today\" />\n    </div>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Line variants are decorative by default (role=none)",
+      "ru": "Линейные варианты по умолчанию декоративные (role=none)"
+    },
+    {
+      "en": "Text, badge, section, date, and unread expose role=separator. A string label is the accessible name",
+      "ru": "Text, badge, section, date и unread получают role=separator. Строковый label — доступное имя"
+    },
+    {
+      "en": "Icon is decorative unless label is a string",
+      "ru": "Icon декоративный, пока label не строка"
+    },
+    {
+      "en": "orientation=vertical sets aria-orientation when the separator is not decorative",
+      "ru": "orientation=vertical задаёт aria-orientation, если разделитель не декоративный"
+    },
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/separator",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/separator"
+  }
+}

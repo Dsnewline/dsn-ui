@@ -1,0 +1,73 @@
+{
+  "name": "label",
+  "title": "Label",
+  "description": {
+    "en": "Accessible field label.",
+    "ru": "Доступный лейбл поля."
+  },
+  "category": "forms",
+  "keywords": [
+    "доступный",
+    "лейбл",
+    "поля",
+    "accessible",
+    "field",
+    "label",
+    "props"
+  ],
+  "exports": [
+    "Label"
+  ],
+  "types": [
+    "LabelProps"
+  ],
+  "props": [
+    {
+      "name": "htmlFor",
+      "type": "string",
+      "description": {
+        "en": "Control id",
+        "ru": "id контрола"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-label"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add label"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Label, Input } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Label htmlFor=\"name\">Name</Label>\n      <Input id=\"name\" />\n    </>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/label",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/label"
+  }
+}

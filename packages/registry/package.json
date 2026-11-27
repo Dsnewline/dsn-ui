@@ -1,0 +1,37 @@
+{
+  "name": "@dsnewline/registry",
+  "version": "0.1.0",
+  "description": "Component registry helpers for DSN UI",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "@dsnewline/typescript-config": "workspace:*",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "eslint": "^9.39.1",
+    "@dsnewline/eslint-config": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

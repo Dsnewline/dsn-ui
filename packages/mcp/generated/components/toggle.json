@@ -1,0 +1,82 @@
+{
+  "name": "toggle",
+  "title": "Toggle",
+  "description": {
+    "en": "Pressed/unpressed toggle button.",
+    "ru": "Кнопка-переключатель."
+  },
+  "category": "general",
+  "keywords": [
+    "кнопка-переключатель",
+    "button",
+    "pressed",
+    "props",
+    "toggle",
+    "unpressed"
+  ],
+  "exports": [
+    "Toggle"
+  ],
+  "types": [
+    "ToggleProps"
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "default | outline",
+      "default": "\"default\"",
+      "description": {
+        "en": "Look",
+        "ru": "Вид"
+      }
+    },
+    {
+      "name": "size",
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Size",
+        "ru": "Размер"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-toggle"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add toggle"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Toggle } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Toggle aria-label=\"Bold\">B</Toggle>;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/toggle",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/toggle"
+  }
+}

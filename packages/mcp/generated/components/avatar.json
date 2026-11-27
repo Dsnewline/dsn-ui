@@ -1,0 +1,374 @@
+{
+  "name": "avatar",
+  "title": "Avatar",
+  "description": {
+    "en": "User avatars — photo, initials, status, groups, upload, rings.",
+    "ru": "Аватары — фото, инициалы, статус, группы, загрузка, кольца."
+  },
+  "category": "general",
+  "keywords": [
+    "аватары",
+    "группы",
+    "загрузка",
+    "инициалы",
+    "кольца",
+    "статус",
+    "фото",
+    "avatar",
+    "avatars",
+    "badge",
+    "color",
+    "fallback",
+    "general",
+    "get",
+    "group",
+    "groups",
+    "image",
+    "initials",
+    "interactive",
+    "name",
+    "photo",
+    "placeholder",
+    "props",
+    "ring",
+    "rings",
+    "shape",
+    "size",
+    "skeleton",
+    "status",
+    "text",
+    "upload",
+    "user",
+    "value",
+    "variants"
+  ],
+  "exports": [
+    "Avatar",
+    "AvatarImage",
+    "AvatarFallback",
+    "AvatarPlaceholder",
+    "AvatarGroup",
+    "AvatarStatus",
+    "AvatarBadge",
+    "AvatarUpload",
+    "AvatarWithText",
+    "AvatarSkeleton",
+    "AvatarRing",
+    "AvatarInteractive",
+    "avatarVariants",
+    "getAvatarColorFromName",
+    "getAvatarInitials"
+  ],
+  "types": [
+    "AvatarProps",
+    "AvatarImageProps",
+    "AvatarFallbackProps",
+    "AvatarPlaceholderProps",
+    "AvatarGroupProps",
+    "AvatarStatusProps",
+    "AvatarBadgeProps",
+    "AvatarUploadProps",
+    "AvatarWithTextProps",
+    "AvatarSkeletonProps",
+    "AvatarRingProps",
+    "AvatarInteractiveProps",
+    "AvatarSize",
+    "AvatarShape",
+    "AvatarStatusValue"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | \"3xl\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Avatar size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "xs",
+        "sm",
+        "md",
+        "lg",
+        "xl",
+        "2xl",
+        "3xl"
+      ]
+    },
+    {
+      "name": "shape",
+      "type": "\"circle\" | \"rounded\" | \"square\"",
+      "default": "\"circle\"",
+      "description": {
+        "en": "Corner shape",
+        "ru": "Форма углов"
+      },
+      "allowedValues": [
+        "circle",
+        "rounded",
+        "square"
+      ]
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": {
+        "en": "Seed for initials / colorFromName",
+        "ru": "Имя для инициалов и цвета"
+      }
+    },
+    {
+      "name": "colorFromName",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Auto soft background from name",
+        "ru": "Автоцвет фона по имени"
+      }
+    },
+    {
+      "name": "ring",
+      "type": "boolean | \"gradient\"",
+      "default": "false",
+      "description": {
+        "en": "Story-style ring",
+        "ru": "Кольцо как у историй"
+      },
+      "allowedValues": [
+        "gradient"
+      ]
+    },
+    {
+      "name": "ringColor",
+      "type": "string",
+      "description": {
+        "en": "Custom solid ring color",
+        "ru": "Цвет сплошного кольца"
+      }
+    },
+    {
+      "name": "interactive",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Hover / press scale",
+        "ru": "Масштаб при hover / press"
+      }
+    },
+    {
+      "name": "AvatarImage.src",
+      "type": "string",
+      "description": {
+        "en": "Photo URL",
+        "ru": "URL фото"
+      }
+    },
+    {
+      "name": "AvatarFallback.name",
+      "type": "string",
+      "description": {
+        "en": "Auto initials when children omitted",
+        "ru": "Автоинициалы без children"
+      }
+    },
+    {
+      "name": "AvatarStatus.status",
+      "type": "\"online\" | \"offline\" | \"away\" | \"busy\"",
+      "default": "\"online\"",
+      "description": {
+        "en": "Presence indicator",
+        "ru": "Индикатор присутствия"
+      },
+      "allowedValues": [
+        "online",
+        "offline",
+        "away",
+        "busy"
+      ]
+    },
+    {
+      "name": "AvatarBadge.verified",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Built-in verified mark",
+        "ru": "Встроенный значок верификации"
+      }
+    },
+    {
+      "name": "AvatarGroup.max",
+      "type": "number",
+      "default": "4",
+      "description": {
+        "en": "Visible avatars before +N",
+        "ru": "Сколько видно до +N"
+      }
+    },
+    {
+      "name": "AvatarUpload.onFileChange",
+      "type": "(file: File | null) => void",
+      "description": {
+        "en": "Fired on pick / remove",
+        "ru": "Выбор или удаление файла"
+      }
+    },
+    {
+      "name": "AvatarWithText.description",
+      "type": "ReactNode",
+      "description": {
+        "en": "Secondary line",
+        "ru": "Вторая строка"
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": {
+        "en": "label",
+        "ru": "label"
+      }
+    },
+    {
+      "name": "alt",
+      "type": "string",
+      "description": {
+        "en": "alt",
+        "ru": "alt"
+      }
+    },
+    {
+      "name": "avatar",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "avatar",
+        "ru": "avatar"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "gradient",
+      "type": "boolean",
+      "description": {
+        "en": "gradient",
+        "ru": "gradient"
+      },
+      "default": "true"
+    },
+    {
+      "name": "fallback",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "fallback",
+        "ru": "fallback"
+      }
+    },
+    {
+      "name": "accept",
+      "type": "string",
+      "description": {
+        "en": "accept",
+        "ru": "accept"
+      },
+      "default": "\"image/*\""
+    },
+    {
+      "name": "changeLabel",
+      "type": "string",
+      "description": {
+        "en": "changeLabel",
+        "ru": "changeLabel"
+      },
+      "default": "\"Change photo\""
+    }
+  ],
+  "variants": [
+    {
+      "name": "shape",
+      "values": [
+        "circle",
+        "rounded",
+        "square"
+      ]
+    },
+    {
+      "name": "status",
+      "values": [
+        "online",
+        "offline",
+        "away",
+        "busy"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "2xl",
+    "3xl"
+  ],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-avatar",
+    "class-variance-authority"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add avatar"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import {\n  Avatar,\n  AvatarImage,\n  AvatarFallback,\n  AvatarPlaceholder,\n  AvatarStatus,\n  AvatarBadge,\n  AvatarGroup,\n  AvatarUpload,\n  AvatarWithText,\n  AvatarSkeleton,\n  AvatarRing,\n  AvatarInteractive,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Avatar size=\"lg\" name=\"Ada Lovelace\" colorFromName>\n      <AvatarImage src=\"https://i.pravatar.cc/80?u=ada\" alt=\"Ada Lovelace\" />\n      <AvatarFallback name=\"Ada Lovelace\" />\n      <AvatarStatus status=\"online\" />\n    </Avatar>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "AvatarImage needs a meaningful alt (or empty if decorative)",
+      "ru": "У AvatarImage — осмысленный alt (или пустой, если декоративный)"
+    },
+    {
+      "en": "AvatarStatus exposes role=status + aria-label",
+      "ru": "AvatarStatus: role=status и aria-label"
+    },
+    {
+      "en": "AvatarUpload overlay is a focusable button with labels",
+      "ru": "Оверлей AvatarUpload — фокусируемая кнопка с подписью"
+    },
+    {
+      "en": "Respects prefers-reduced-motion",
+      "ru": "Учитывает prefers-reduced-motion"
+    },
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/avatar",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/avatar"
+  }
+}

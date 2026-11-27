@@ -1,0 +1,289 @@
+{
+  "name": "country-select",
+  "title": "CountrySelect",
+  "description": {
+    "en": "Searchable country picker with flags, dial codes, and localization.",
+    "ru": "Поиск страны с флагами, телефонными кодами и локализацией."
+  },
+  "category": "forms",
+  "keywords": [
+    "кодами",
+    "локализацией",
+    "поиск",
+    "страны",
+    "телефонными",
+    "флагами",
+    "codes",
+    "country",
+    "country-select",
+    "dial",
+    "flags",
+    "localization",
+    "picker",
+    "props",
+    "searchable",
+    "select",
+    "size",
+    "value",
+    "variant"
+  ],
+  "exports": [
+    "CountrySelect"
+  ],
+  "types": [
+    "CountrySelectProps",
+    "CountrySelectValue",
+    "CountrySelectSize",
+    "CountrySelectVariant"
+  ],
+  "props": [
+    {
+      "name": "value / defaultValue",
+      "type": "string",
+      "description": {
+        "en": "ISO country",
+        "ru": "ISO страны"
+      }
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "default": "\"en\"",
+      "description": {
+        "en": "DisplayNames locale",
+        "ru": "Локаль имён"
+      }
+    },
+    {
+      "name": "searchable",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Enable search",
+        "ru": "Поиск"
+      }
+    },
+    {
+      "name": "showFlag",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Show flag",
+        "ru": "Флаг"
+      }
+    },
+    {
+      "name": "showDialCode",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Show dial code",
+        "ru": "Тел. код"
+      }
+    },
+    {
+      "name": "priorityCountries",
+      "type": "string[]",
+      "default": "[]",
+      "description": {
+        "en": "Pinned list",
+        "ru": "Закреплённые"
+      }
+    },
+    {
+      "name": "excludeCountries",
+      "type": "string[]",
+      "default": "[]",
+      "description": {
+        "en": "Hidden list",
+        "ru": "Скрытые"
+      }
+    },
+    {
+      "name": "onValueChange",
+      "type": "(country) => void",
+      "description": {
+        "en": "Selection callback",
+        "ru": "Колбэк выбора"
+      }
+    },
+    {
+      "name": "showCountryName",
+      "type": "boolean",
+      "description": {
+        "en": "showCountryName",
+        "ru": "showCountryName"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showChevron",
+      "type": "boolean",
+      "description": {
+        "en": "showChevron",
+        "ru": "showChevron"
+      },
+      "default": "true"
+    },
+    {
+      "name": "allowedCountries",
+      "type": "string[]",
+      "description": {
+        "en": "allowedCountries",
+        "ru": "allowedCountries"
+      },
+      "default": "[]"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "readOnly",
+      "type": "boolean",
+      "description": {
+        "en": "readOnly",
+        "ru": "readOnly"
+      }
+    },
+    {
+      "name": "required",
+      "type": "boolean",
+      "description": {
+        "en": "required",
+        "ru": "required"
+      }
+    },
+    {
+      "name": "error",
+      "type": "boolean",
+      "description": {
+        "en": "error",
+        "ru": "error"
+      }
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    },
+    {
+      "name": "size",
+      "type": "CountrySelectSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "CountrySelectVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    }
+  ],
+  "variants": [
+    {
+      "name": "select",
+      "values": [
+        "default",
+        "outline",
+        "filled",
+        "ghost"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/flags",
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "popover"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { CountrySelect } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <CountrySelect\n      defaultValue=\"RU\"\n      locale=\"ru\"\n      searchable\n      showFlag\n      showDialCode\n      priorityCountries={[\"RU\", \"BY\", \"KZ\"]}\n    />\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "Searchable listbox pattern",
+      "ru": "Паттерн searchable listbox"
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/country-select",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/country-select"
+  }
+}

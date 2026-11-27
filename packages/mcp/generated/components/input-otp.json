@@ -1,0 +1,101 @@
+{
+  "name": "input-otp",
+  "title": "Input OTP",
+  "description": {
+    "en": "One-time password input slots.",
+    "ru": "Поле OTP-кода."
+  },
+  "category": "general",
+  "keywords": [
+    "поле",
+    "input",
+    "input-otp",
+    "one-time",
+    "otp",
+    "otp-кода",
+    "otpgroup",
+    "otpprops",
+    "otpseparator",
+    "otpslot",
+    "password",
+    "props",
+    "slots"
+  ],
+  "exports": [
+    "InputOTP",
+    "InputOTPGroup",
+    "InputOTPSlot",
+    "InputOTPSeparator"
+  ],
+  "types": [
+    "InputOTPProps",
+    "InputOTPGroupProps",
+    "InputOTPSlotProps"
+  ],
+  "props": [
+    {
+      "name": "maxLength",
+      "type": "number",
+      "description": {
+        "en": "Digits",
+        "ru": "Число слотов"
+      }
+    },
+    {
+      "name": "size",
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Slot size",
+        "ru": "Размер"
+      }
+    },
+    {
+      "name": "index",
+      "type": "number",
+      "description": {
+        "en": "index",
+        "ru": "index"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "input-otp"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add input-otp"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { InputOTP, InputOTPGroup, InputOTPSlot } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <InputOTP maxLength={4}>\n      <InputOTPGroup>\n        <InputOTPSlot index={0} />\n        <InputOTPSlot index={1} />\n        <InputOTPSlot index={2} />\n        <InputOTPSlot index={3} />\n      </InputOTPGroup>\n    </InputOTP>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden.",
+      "ru": "Разметка содержит aria-hidden."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/input-otp",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/input-otp"
+  }
+}

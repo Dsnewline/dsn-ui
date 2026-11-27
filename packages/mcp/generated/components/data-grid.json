@@ -1,0 +1,249 @@
+{
+  "name": "data-grid",
+  "title": "Data Grid",
+  "description": {
+    "en": "High-performance grid: virtualization, resize, reorder, hide columns, selection.",
+    "ru": "Высокопроизводительный грид: виртуализация, resize, reorder, скрытие столбцов, selection."
+  },
+  "category": "general",
+  "keywords": [
+    "виртуализация",
+    "высокопроизводительный",
+    "грид",
+    "скрытие",
+    "столбцов",
+    "actions",
+    "align",
+    "avatar",
+    "badge",
+    "body",
+    "callbacks",
+    "caption",
+    "cell",
+    "checkbox",
+    "color",
+    "column",
+    "columns",
+    "currency",
+    "custom",
+    "data",
+    "data-grid",
+    "date",
+    "def",
+    "density",
+    "dropdown",
+    "email",
+    "empty",
+    "file",
+    "footer",
+    "grid",
+    "head",
+    "header",
+    "hide",
+    "high-performance",
+    "icon",
+    "image",
+    "instance",
+    "link",
+    "manager",
+    "meta",
+    "multi",
+    "number",
+    "options",
+    "pagination",
+    "percentage",
+    "phone",
+    "progress",
+    "props",
+    "rating",
+    "reorder",
+    "resize",
+    "row",
+    "search",
+    "select",
+    "selection",
+    "size",
+    "skeleton",
+    "sorting",
+    "state",
+    "status",
+    "switch",
+    "table",
+    "text",
+    "time",
+    "toolbar",
+    "use",
+    "variant",
+    "virtualization",
+    "visibility"
+  ],
+  "exports": [
+    "Table",
+    "TableHeader",
+    "TableBody",
+    "TableFooter",
+    "TableRow",
+    "TableHead",
+    "TableCell",
+    "TableCaption",
+    "DataTable",
+    "DataGrid",
+    "DataGridToolbar",
+    "DataGridPagination",
+    "DataGridSearch",
+    "DataGridColumnManager",
+    "DataGridColumnHeader",
+    "DataGridEmpty",
+    "DataGridSkeleton",
+    "useDataGrid",
+    "TextCell",
+    "NumberCell",
+    "CurrencyCell",
+    "PercentageCell",
+    "DateCell",
+    "DateTimeCell",
+    "PhoneCell",
+    "EmailCell",
+    "LinkCell",
+    "AvatarCell",
+    "ImageCell",
+    "BadgeCell",
+    "StatusCell",
+    "CheckboxCell",
+    "SwitchCell",
+    "SelectCell",
+    "MultiSelectCell",
+    "ProgressCell",
+    "RatingCell",
+    "IconCell",
+    "ColorCell",
+    "FileCell",
+    "ActionsCell",
+    "DropdownCell",
+    "CustomCell"
+  ],
+  "types": [
+    "TableProps",
+    "TableSize",
+    "TableDensity",
+    "TableVariant",
+    "DataTableProps",
+    "DataGridProps",
+    "DataGridToolbarProps",
+    "DataGridPaginationProps",
+    "DataGridSearchProps",
+    "DataGridColumnManagerProps",
+    "DataGridColumnHeaderProps",
+    "UseDataGridOptions",
+    "DataGridColumnDef",
+    "DataGridColumnMeta",
+    "DataGridAlign",
+    "DataGridState",
+    "DataGridCallbacks",
+    "SortingState",
+    "VisibilityState",
+    "RowSelectionState",
+    "PaginationState",
+    "ColumnDef",
+    "DataGridTableInstance"
+  ],
+  "props": [
+    {
+      "name": "virtualized",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Row virtualization",
+        "ru": "Виртуализация строк"
+      }
+    },
+    {
+      "name": "hideableColumns",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Show/hide columns",
+        "ru": "Показ/скрытие столбцов"
+      }
+    },
+    {
+      "name": "reorderableColumns",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Drag column order",
+        "ru": "Порядок столбцов drag"
+      }
+    },
+    {
+      "name": "selectable",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Row selection",
+        "ru": "Выбор строк"
+      }
+    },
+    {
+      "name": "height / overscan",
+      "type": "number",
+      "description": {
+        "en": "Viewport + virtual overscan",
+        "ru": "Viewport и overscan"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@tanstack/react-table"
+  ],
+  "registryDependencies": [
+    "cells",
+    "column-header",
+    "column-manager",
+    "data-table",
+    "empty",
+    "pagination",
+    "search",
+    "toolbar",
+    "types",
+    "use-data-grid"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add data-grid"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { DataGrid, AvatarCell, StatusCell } from \"@dsnewline/ui\";\n\nexport function Example({ data, columns }) {\n  return (\n    <DataGrid\n      data={data}\n      columns={columns}\n      virtualized\n      selectable\n      hideableColumns\n      reorderableColumns\n      height={480}\n    />\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Keyboard sortable headers + resize handles",
+      "ru": "Клавиатура: сортировка и resize"
+    },
+    {
+      "en": "Virtual rows keep stable row ids",
+      "ru": "Виртуальные строки со стабильными id"
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/data-grid",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/data-grid"
+  }
+}

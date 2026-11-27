@@ -1,0 +1,86 @@
+{
+  "name": "combobox",
+  "title": "Combobox",
+  "description": {
+    "en": "Searchable single select.",
+    "ru": "Поиск + одиночный выбор."
+  },
+  "category": "general",
+  "keywords": [
+    "выбор",
+    "одиночный",
+    "поиск",
+    "combobox",
+    "option",
+    "props",
+    "searchable",
+    "select",
+    "single"
+  ],
+  "exports": [
+    "Combobox"
+  ],
+  "types": [
+    "ComboboxProps",
+    "ComboboxOption"
+  ],
+  "props": [
+    {
+      "name": "options",
+      "type": "ComboboxOption[]",
+      "description": {
+        "en": "Items",
+        "ru": "Элементы"
+      }
+    },
+    {
+      "name": "value / onValueChange",
+      "type": "string",
+      "description": {
+        "en": "Controlled value",
+        "ru": "Controlled значение"
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [],
+  "registryDependencies": [
+    "multi-select"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add combobox"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Combobox } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Combobox options={[{ value: \"a\", label: \"Ada\" }]} />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/combobox",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/combobox"
+  }
+}

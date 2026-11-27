@@ -1,0 +1,42 @@
+{
+  "name": "@dsnewline/tokens",
+  "version": "0.1.0",
+  "description": "Design tokens for DSN UI",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./css": "./dist/tokens.css",
+    "./tokens.css": "./dist/tokens.css"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean && node ./scripts/copy-css.mjs",
+    "dev": "tsup src/index.ts --format esm --dts --watch --onSuccess \"node ./scripts/copy-css.mjs\"",
+
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "@dsnewline/typescript-config": "workspace:*",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "eslint": "^9.39.1",
+    "@dsnewline/eslint-config": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

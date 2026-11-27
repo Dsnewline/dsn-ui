@@ -1,0 +1,70 @@
+{
+  "name": "calendar",
+  "title": "Calendar",
+  "description": {
+    "en": "Day picker calendar surface.",
+    "ru": "Календарь выбора даты."
+  },
+  "category": "general",
+  "keywords": [
+    "выбора",
+    "даты",
+    "календарь",
+    "calendar",
+    "day",
+    "picker",
+    "props",
+    "surface"
+  ],
+  "exports": [
+    "Calendar"
+  ],
+  "types": [
+    "CalendarProps"
+  ],
+  "props": [
+    {
+      "name": "mode",
+      "type": "single | multiple | range",
+      "description": {
+        "en": "Selection mode",
+        "ru": "Режим выбора"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "react-day-picker"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add calendar"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Calendar } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Calendar mode=\"single\" />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/calendar",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/calendar"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "popover",
+  "title": "Popover",
+  "description": {
+    "en": "Popover is a DSN UI component built on @radix-ui/react-popover.",
+    "ru": "Popover — компонент DSN UI на базе @radix-ui/react-popover."
+  },
+  "category": "overlay",
+  "keywords": [
+    "базе",
+    "anchor",
+    "built",
+    "content",
+    "dsn",
+    "popover",
+    "portal",
+    "radix-ui",
+    "react-popover",
+    "trigger"
+  ],
+  "exports": [
+    "Popover",
+    "PopoverTrigger",
+    "PopoverContent",
+    "PopoverAnchor",
+    "PopoverPortal"
+  ],
+  "types": [],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-popover"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Popover } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Popover />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/popover.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/popover.json"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "name": "dropdown-menu",
+  "title": "Dropdown Menu",
+  "description": {
+    "en": "Displays a menu of actions or functions.",
+    "ru": "Меню действий или функций."
+  },
+  "category": "overlay",
+  "keywords": [
+    "действий",
+    "или",
+    "меню",
+    "функций",
+    "account",
+    "actions",
+    "checkbox",
+    "color",
+    "content",
+    "displays",
+    "dropdown",
+    "dropdown-menu",
+    "empty",
+    "footer",
+    "functions",
+    "group",
+    "item",
+    "label",
+    "loading",
+    "menu",
+    "overlay",
+    "portal",
+    "props",
+    "radio",
+    "search",
+    "separator",
+    "shortcut",
+    "sub",
+    "switch",
+    "trigger"
+  ],
+  "exports": [
+    "DropdownMenu",
+    "DropdownMenuTrigger",
+    "DropdownMenuContent",
+    "DropdownMenuItem",
+    "DropdownMenuCheckboxItem",
+    "DropdownMenuRadioItem",
+    "DropdownMenuSwitchItem",
+    "DropdownMenuColorItem",
+    "DropdownMenuLabel",
+    "DropdownMenuSeparator",
+    "DropdownMenuShortcut",
+    "DropdownMenuGroup",
+    "DropdownMenuPortal",
+    "DropdownMenuSub",
+    "DropdownMenuSubContent",
+    "DropdownMenuSubTrigger",
+    "DropdownMenuRadioGroup",
+    "DropdownMenuSearch",
+    "DropdownMenuEmpty",
+    "DropdownMenuLoading",
+    "DropdownMenuFooter",
+    "DropdownMenuAccount"
+  ],
+  "types": [
+    "DropdownMenuContentProps",
+    "DropdownMenuItemProps",
+    "DropdownMenuSwitchItemProps",
+    "DropdownMenuColorItemProps",
+    "DropdownMenuSearchProps",
+    "DropdownMenuFooterProps",
+    "DropdownMenuAccountProps"
+  ],
+  "props": [
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "Controlled open",
+        "ru": "Контроль open"
+      }
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "Open change",
+        "ru": "Смена open"
+      }
+    },
+    {
+      "name": "DropdownMenuContent.scrollable",
+      "type": "boolean | number",
+      "default": "true",
+      "description": {
+        "en": "Max height / enable scroll",
+        "ru": "Макс. высота / прокрутка"
+      }
+    },
+    {
+      "name": "DropdownMenuContent.mobileSheet",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Bottom sheet under ~640px",
+        "ru": "Bottom sheet на узких экранах"
+      }
+    },
+    {
+      "name": "DropdownMenuItem.icon",
+      "type": "ReactNode",
+      "description": {
+        "en": "Leading icon",
+        "ru": "Иконка слева"
+      }
+    },
+    {
+      "name": "DropdownMenuItem.shortcut",
+      "type": "ReactNode",
+      "description": {
+        "en": "Trailing shortcut",
+        "ru": "Шорткат справа"
+      }
+    },
+    {
+      "name": "DropdownMenuItem.description",
+      "type": "ReactNode",
+      "description": {
+        "en": "Secondary text",
+        "ru": "Вторичный текст"
+      }
+    },
+    {
+      "name": "DropdownMenuItem.destructive",
+      "type": "boolean",
+      "description": {
+        "en": "Danger styling",
+        "ru": "Опасный стиль"
+      }
+    },
+    {
+      "name": "DropdownMenuItem.avatarSrc / avatarFallback",
+      "type": "string",
+      "description": {
+        "en": "Avatar item",
+        "ru": "Пункт с аватаром"
+      }
+    },
+    {
+      "name": "DropdownMenuSwitchItem.checked",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Switch state",
+        "ru": "Состояние switch"
+      }
+    },
+    {
+      "name": "DropdownMenuColorItem.color",
+      "type": "string",
+      "description": {
+        "en": "Swatch color",
+        "ru": "Цвет swatch"
+      }
+    },
+    {
+      "name": "DropdownMenuSearch.value / onValueChange",
+      "type": "string / (v) => void",
+      "description": {
+        "en": "Search field",
+        "ru": "Поле поиска"
+      }
+    },
+    {
+      "name": "DropdownMenuFooter.onApply / onReset / count",
+      "type": "() => void / number",
+      "description": {
+        "en": "Action footer",
+        "ru": "Футер действий"
+      }
+    },
+    {
+      "name": "DropdownMenuAccount.name / email / src",
+      "type": "string",
+      "description": {
+        "en": "Account header",
+        "ru": "Шапка аккаунта"
+      }
+    },
+    {
+      "name": "ContextMenu*",
+      "type": "Radix Context Menu",
+      "description": {
+        "en": "Same item styles via ContextMenu exports",
+        "ru": "Те же стили через ContextMenu*"
+      }
+    },
+    {
+      "name": "disablePortal",
+      "type": "boolean",
+      "description": {
+        "en": "Render without Portal (useful for docs / inline previews).",
+        "ru": "Render without Portal (useful for docs / inline previews)."
+      },
+      "default": "false"
+    },
+    {
+      "name": "inset",
+      "type": "boolean",
+      "description": {
+        "en": "inset",
+        "ru": "inset"
+      }
+    },
+    {
+      "name": "onCheckedChange",
+      "type": "(checked: boolean) => void",
+      "description": {
+        "en": "onCheckedChange",
+        "ru": "onCheckedChange"
+      }
+    },
+    {
+      "name": "selected",
+      "type": "boolean",
+      "description": {
+        "en": "selected",
+        "ru": "selected"
+      }
+    },
+    {
+      "name": "onClear",
+      "type": "() => void",
+      "description": {
+        "en": "onClear",
+        "ru": "onClear"
+      }
+    },
+    {
+      "name": "applyLabel",
+      "type": "string",
+      "description": {
+        "en": "applyLabel",
+        "ru": "applyLabel"
+      },
+      "default": "\"Apply\""
+    },
+    {
+      "name": "resetLabel",
+      "type": "string",
+      "description": {
+        "en": "resetLabel",
+        "ru": "resetLabel"
+      },
+      "default": "\"Reset\""
+    },
+    {
+      "name": "fallback",
+      "type": "string",
+      "description": {
+        "en": "fallback",
+        "ru": "fallback"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [
+    {
+      "name": "open",
+      "description": {
+        "en": "Controlled open",
+        "ru": "Контроль open"
+      }
+    },
+    {
+      "name": "checked",
+      "description": {
+        "en": "Switch state",
+        "ru": "Состояние switch"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "en": "Content: dsn-pop-in/out",
+      "ru": "Контент: dsn-pop-in/out"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-dropdown-menu"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "button",
+    "switch"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add dropdown-menu"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import {\n  Button,\n  DropdownMenu,\n  DropdownMenuContent,\n  DropdownMenuItem,\n  DropdownMenuTrigger,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <DropdownMenu>\n      <DropdownMenuTrigger asChild>\n        <Button variant=\"outline\">Open</Button>\n      </DropdownMenuTrigger>\n      <DropdownMenuContent>\n        <DropdownMenuItem icon={<User />}>Profile</DropdownMenuItem>\n        <DropdownMenuItem shortcut=\"⌘K\">Search</DropdownMenuItem>\n      </DropdownMenuContent>\n    </DropdownMenu>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "Typeahead / arrow keys / Esc via Radix",
+      "ru": "Typeahead / стрелки / Esc через Radix"
+    },
+    {
+      "en": "Search input stops menu key navigation bubbling",
+      "ru": "Поиск останавливает всплытие клавиш меню"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/dropdown-menu",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/dropdown-menu"
+  }
+}

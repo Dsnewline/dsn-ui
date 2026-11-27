@@ -1,0 +1,115 @@
+{
+  "name": "form",
+  "title": "Form",
+  "description": {
+    "en": "Composable form field wrappers (no RHF lock-in).",
+    "ru": "Композиция полей формы без привязки к RHF."
+  },
+  "category": "general",
+  "keywords": [
+    "без",
+    "композиция",
+    "полей",
+    "привязки",
+    "формы",
+    "composable",
+    "control",
+    "description",
+    "field",
+    "form",
+    "item",
+    "label",
+    "lock-in",
+    "message",
+    "props",
+    "rhf",
+    "use",
+    "wrappers"
+  ],
+  "exports": [
+    "Form",
+    "FormField",
+    "FormItem",
+    "FormLabel",
+    "FormControl",
+    "FormDescription",
+    "FormMessage",
+    "useFormField"
+  ],
+  "types": [
+    "FormProps",
+    "FormFieldProps",
+    "FormItemProps",
+    "FormLabelProps",
+    "FormControlProps",
+    "FormDescriptionProps",
+    "FormMessageProps"
+  ],
+  "props": [
+    {
+      "name": "FormField.error",
+      "type": "string",
+      "description": {
+        "en": "Field error text",
+        "ru": "Текст ошибки"
+      }
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-slot"
+  ],
+  "registryDependencies": [
+    "label"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add form"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Form, FormField, FormItem, FormLabel, FormControl, Input } from \"@dsnewline/ui\";"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/form",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/form"
+  }
+}

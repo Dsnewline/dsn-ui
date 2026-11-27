@@ -1,0 +1,156 @@
+{
+  "name": "flag",
+  "title": "Flag",
+  "description": {
+    "en": "Local SVG country flag (flag-icons). No CDN, no emoji.",
+    "ru": "Локальный SVG-флаг страны (flag-icons). Без CDN и emoji."
+  },
+  "category": "data-display",
+  "keywords": [
+    "без",
+    "локальный",
+    "страны",
+    "cdn",
+    "code",
+    "codes",
+    "config",
+    "country",
+    "emoji",
+    "flag",
+    "flag-icons",
+    "flags",
+    "icons",
+    "local",
+    "props",
+    "provider",
+    "svg",
+    "svg-флаг",
+    "use",
+    "version"
+  ],
+  "exports": [
+    "Flag",
+    "FlagsProvider",
+    "useFlagsConfig",
+    "FLAG_CODES",
+    "FLAG_ICONS_VERSION"
+  ],
+  "types": [
+    "FlagProps",
+    "FlagCode"
+  ],
+  "props": [
+    {
+      "name": "country",
+      "type": "string",
+      "description": {
+        "en": "ISO alpha-2",
+        "ru": "ISO alpha-2"
+      }
+    },
+    {
+      "name": "size",
+      "type": "number",
+      "default": "20",
+      "description": {
+        "en": "Width px",
+        "ru": "Ширина px"
+      }
+    },
+    {
+      "name": "variant",
+      "type": "\"rectangle\" | \"square\"",
+      "default": "\"rectangle\"",
+      "description": {
+        "en": "4:3 or 1:1",
+        "ru": "4:3 или 1:1"
+      },
+      "allowedValues": [
+        "rectangle",
+        "square"
+      ]
+    },
+    {
+      "name": "rounded",
+      "type": "boolean | number | string",
+      "default": "true",
+      "description": {
+        "en": "Radius",
+        "ru": "Скругление"
+      }
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": {
+        "en": "a11y label",
+        "ru": "a11y имя"
+      }
+    },
+    {
+      "name": "assetBase",
+      "type": "string",
+      "description": {
+        "en": "SVG base path",
+        "ru": "Базовый путь SVG"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "variant",
+      "values": [
+        "rectangle",
+        "square"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [],
+  "registryDependencies": [
+    "countries",
+    "get-flag-url",
+    "provider",
+    "source-meta"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Flag } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Flag country=\"RU\" />\n      <Flag country=\"US\" size={24} />\n      <Flag country=\"GB\" variant=\"square\" />\n    </>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Pass title for accessible name",
+      "ru": "Передавайте title для имени"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/flag",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/flag"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "name": "tabs",
+  "title": "Tabs",
+  "description": {
+    "en": "Unified tabs — segmented, underline, pill, outline, scrollable, closable, and more.",
+    "ru": "Единые вкладки — segmented, underline, pill, outline, scrollable, closable и др."
+  },
+  "category": "navigation",
+  "keywords": [
+    "вкладки",
+    "единые",
+    "animation",
+    "closable",
+    "content",
+    "list",
+    "more",
+    "navigation",
+    "orientation",
+    "outline",
+    "pill",
+    "props",
+    "scrollable",
+    "segmented",
+    "size",
+    "tabs",
+    "trigger",
+    "underline",
+    "unified",
+    "variant"
+  ],
+  "exports": [
+    "Tabs",
+    "TabsList",
+    "TabsTrigger",
+    "TabsContent"
+  ],
+  "types": [
+    "TabsProps",
+    "TabsListProps",
+    "TabsTriggerProps",
+    "TabsContentProps",
+    "TabsVariant",
+    "TabsSize",
+    "TabsAnimation",
+    "TabsOrientation"
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "\"segmented\" | \"underline\" | \"pill\" | \"outline\"",
+      "default": "\"segmented\"",
+      "description": {
+        "en": "Visual style",
+        "ru": "Визуальный стиль"
+      },
+      "allowedValues": [
+        "segmented",
+        "underline",
+        "pill",
+        "outline"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "\"xs\" | \"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Control size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "xs",
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "animation",
+      "type": "\"spring\" | \"slide\" | \"fade\" | \"scale\" | \"none\"",
+      "default": "\"spring\"",
+      "description": {
+        "en": "Indicator + panel motion",
+        "ru": "Анимация индикатора и панели"
+      },
+      "allowedValues": [
+        "spring",
+        "slide",
+        "fade",
+        "scale",
+        "none"
+      ]
+    },
+    {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "default": "\"horizontal\"",
+      "description": {
+        "en": "Layout direction",
+        "ru": "Ориентация"
+      },
+      "allowedValues": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "name": "fullWidth",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Stretch triggers evenly",
+        "ru": "Растянуть вкладки"
+      }
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Disable all + spinner on active",
+        "ru": "Блок + спиннер"
+      }
+    },
+    {
+      "name": "value / defaultValue",
+      "type": "string",
+      "description": {
+        "en": "Controlled / initial tab",
+        "ru": "Контроль / начальная"
+      }
+    },
+    {
+      "name": "onValueChange",
+      "type": "(value: string) => void",
+      "description": {
+        "en": "Selection change",
+        "ru": "Смена вкладки"
+      }
+    },
+    {
+      "name": "onReorder",
+      "type": "(order: string[]) => void",
+      "description": {
+        "en": "After drag reorder",
+        "ru": "После перетаскивания"
+      }
+    },
+    {
+      "name": "TabsList.scrollable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Overflow + hover arrows",
+        "ru": "Скролл + стрелки"
+      }
+    },
+    {
+      "name": "TabsTrigger.icon",
+      "type": "ReactNode",
+      "description": {
+        "en": "Leading / icon-only",
+        "ru": "Иконка / только иконка"
+      }
+    },
+    {
+      "name": "TabsTrigger.badge",
+      "type": "ReactNode",
+      "description": {
+        "en": "Count / notification",
+        "ru": "Счётчик / уведомление"
+      }
+    },
+    {
+      "name": "TabsTrigger.closable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Show close button",
+        "ru": "Кнопка закрытия"
+      }
+    },
+    {
+      "name": "TabsTrigger.draggableTab",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Enable drag reorder",
+        "ru": "Перетаскивание"
+      }
+    },
+    {
+      "name": "TabsTrigger.asChild",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Compose with Link / <a> for routing",
+        "ru": "С Link / <a> для маршрутов"
+      }
+    },
+    {
+      "name": "TabsTrigger.disabled / loading",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Per-tab states",
+        "ru": "Состояния вкладки"
+      }
+    },
+    {
+      "name": "showArrows",
+      "type": "boolean | \"always\"",
+      "description": {
+        "en": "showArrows",
+        "ru": "showArrows"
+      },
+      "allowedValues": [
+        "always"
+      ],
+      "default": "true"
+    },
+    {
+      "name": "prevLabel",
+      "type": "string",
+      "description": {
+        "en": "prevLabel",
+        "ru": "prevLabel"
+      },
+      "default": "\"Previous tabs\""
+    },
+    {
+      "name": "nextLabel",
+      "type": "string",
+      "description": {
+        "en": "nextLabel",
+        "ru": "nextLabel"
+      },
+      "default": "\"Next tabs\""
+    },
+    {
+      "name": "onClose",
+      "type": "(event: React.SyntheticEvent) => void",
+      "description": {
+        "en": "onClose",
+        "ru": "onClose"
+      }
+    },
+    {
+      "name": "closeLabel",
+      "type": "string",
+      "description": {
+        "en": "closeLabel",
+        "ru": "closeLabel"
+      },
+      "default": "\"Close tab\""
+    }
+  ],
+  "variants": [
+    {
+      "name": "animation",
+      "values": [
+        "spring",
+        "slide",
+        "fade",
+        "scale",
+        "none"
+      ]
+    },
+    {
+      "name": "orientation",
+      "values": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "segmented",
+        "underline",
+        "pill",
+        "outline"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "disabled and loading.",
+        "ru": "disabled и loading."
+      }
+    },
+    {
+      "name": "disabled"
+    },
+    {
+      "name": "loading",
+      "description": {
+        "en": "Disable all + spinner on active",
+        "ru": "Блок + спиннер"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "en": "Segmented pill uses layoutId + spring",
+      "ru": "Segmented — layoutId + spring"
+    },
+    {
+      "en": "Panel motion respects switch direction",
+      "ru": "Панель учитывает направление"
+    },
+    {
+      "en": "prefers-reduced-motion disables motion",
+      "ru": "prefers-reduced-motion отключает анимацию"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-tabs",
+    "motion/react"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add tabs"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Tabs, TabsList, TabsTrigger, TabsContent } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Tabs defaultValue=\"one\" variant=\"segmented\" animation=\"spring\">\n      <TabsList>\n        <TabsTrigger value=\"one\">Account</TabsTrigger>\n        <TabsTrigger value=\"two\">Password</TabsTrigger>\n      </TabsList>\n      <TabsContent value=\"one\">Account settings</TabsContent>\n      <TabsContent value=\"two\">Password settings</TabsContent>\n    </Tabs>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "Arrow keys move between triggers",
+      "ru": "Стрелки между вкладками"
+    },
+    {
+      "en": "Icon-only tabs need aria-label",
+      "ru": "Вкладки только с иконкой — aria-label"
+    },
+    {
+      "en": "Close controls are separate buttons",
+      "ru": "Закрытие — отдельная кнопка"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/tabs",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/tabs"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "name": "button",
+  "title": "Button",
+  "description": {
+    "en": "Action button with variants, sizes, before/after icons, and loading.",
+    "ru": "Кнопка с вариантами, размерами, before/after иконками и loading."
+  },
+  "category": "general",
+  "keywords": [
+    "вариантами",
+    "иконками",
+    "кнопка",
+    "размерами",
+    "action",
+    "after",
+    "before",
+    "button",
+    "general",
+    "icons",
+    "loading",
+    "props",
+    "sizes",
+    "variants"
+  ],
+  "exports": [
+    "Button",
+    "buttonVariants"
+  ],
+  "types": [
+    "ButtonProps"
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"link\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Style",
+        "ru": "Стиль"
+      },
+      "allowedValues": [
+        "default",
+        "secondary",
+        "outline",
+        "ghost",
+        "destructive",
+        "link"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\" | \"icon\" | \"icon-sm\" | \"icon-lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg",
+        "icon",
+        "icon-sm",
+        "icon-lg"
+      ]
+    },
+    {
+      "name": "before",
+      "type": "ReactNode",
+      "description": {
+        "en": "Leading icon",
+        "ru": "Иконка слева"
+      }
+    },
+    {
+      "name": "after",
+      "type": "ReactNode",
+      "description": {
+        "en": "Trailing icon / badge",
+        "ru": "Иконка / badge справа"
+      }
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Spinner replaces icon",
+        "ru": "Спиннер вместо иконки"
+      }
+    },
+    {
+      "name": "asChild",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Render as child (Slot)",
+        "ru": "Рендер как child (Slot)"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Disable click",
+        "ru": "Блокирует клик"
+      }
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"submit\" | \"reset\"",
+      "default": "\"button\"",
+      "description": {
+        "en": "Native button type",
+        "ru": "Нативный type"
+      },
+      "allowedValues": [
+        "button",
+        "submit",
+        "reset"
+      ]
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "Extra classes",
+        "ru": "Доп. классы"
+      }
+    },
+    {
+      "name": "onClick",
+      "type": "(e) => void",
+      "description": {
+        "en": "Click handler",
+        "ru": "Клик"
+      }
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "description": {
+        "en": "Label",
+        "ru": "Текст"
+      }
+    },
+    {
+      "name": "...motion",
+      "type": "HTMLMotionProps",
+      "description": {
+        "en": "Motion props (hover/tap built-in)",
+        "ru": "Motion-пропсы (hover/tap встроены)"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "secondary",
+        "outline",
+        "ghost",
+        "destructive",
+        "link"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg",
+    "icon",
+    "icon-sm",
+    "icon-lg"
+  ],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "loading swaps icon for spinner and disables. disabled only blocks.",
+        "ru": "loading — спиннер вместо иконки и блок. disabled только блокирует."
+      }
+    },
+    {
+      "name": "disabled",
+      "description": {
+        "en": "Disable click",
+        "ru": "Блокирует клик"
+      }
+    },
+    {
+      "name": "loading",
+      "description": {
+        "en": "Spinner replaces icon",
+        "ru": "Спиннер вместо иконки"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "en": "hover → translateY(-1px)",
+      "ru": "hover → translateY(-1px)"
+    },
+    {
+      "en": "tap → scale(0.97)",
+      "ru": "tap → scale(0.97)"
+    },
+    {
+      "en": "transition: dsnTransition.fast",
+      "ru": "transition: dsnTransition.fast"
+    },
+    {
+      "en": "loading spinner uses animate-spin",
+      "ru": "спиннер loading — animate-spin"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "motion/react"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add button"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Button } from \"@dsnewline/ui\";\nimport { Plus } from \"@dsnewline/icons\";\n\nexport function Example() {\n  return <Button before={<Plus />}>Add</Button>;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    },
+    {
+      "en": "loading → aria-busy + disabled",
+      "ru": "loading → aria-busy + disabled"
+    },
+    {
+      "en": "Icon-only needs aria-label",
+      "ru": "Только иконка — нужен aria-label"
+    },
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/button",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/button"
+  }
+}

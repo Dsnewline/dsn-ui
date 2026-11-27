@@ -1,0 +1,104 @@
+{
+  "name": "textarea",
+  "title": "Textarea",
+  "description": {
+    "en": "Multi-line text field with sizes and floating label.",
+    "ru": "Многострочное поле: размеры и floating label."
+  },
+  "category": "general",
+  "keywords": [
+    "многострочное",
+    "поле",
+    "размеры",
+    "field",
+    "floating",
+    "label",
+    "multi-line",
+    "props",
+    "sizes",
+    "text",
+    "textarea"
+  ],
+  "exports": [
+    "Textarea"
+  ],
+  "types": [
+    "TextareaProps"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Size",
+        "ru": "Размер"
+      }
+    },
+    {
+      "name": "floating / label",
+      "type": "boolean / string",
+      "default": "false",
+      "description": {
+        "en": "Floating label",
+        "ru": "Плавающий лейбл"
+      }
+    },
+    {
+      "name": "resize",
+      "type": "none | vertical | horizontal | both",
+      "default": "\"vertical\"",
+      "description": {
+        "en": "Resize",
+        "ru": "Ресайз"
+      }
+    },
+    {
+      "name": "error",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Invalid state",
+        "ru": "Ошибка"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add textarea"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Textarea } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Textarea label=\"Bio\" placeholder=\"Tell us…\" />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Associates label via htmlFor",
+      "ru": "Лейбл через htmlFor"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/textarea",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/textarea"
+  }
+}

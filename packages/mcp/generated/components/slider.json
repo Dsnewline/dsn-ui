@@ -1,0 +1,84 @@
+{
+  "name": "slider",
+  "title": "Slider",
+  "description": {
+    "en": "Single or range slider.",
+    "ru": "Слайдер: одно значение или диапазон."
+  },
+  "category": "general",
+  "keywords": [
+    "диапазон",
+    "значение",
+    "или",
+    "одно",
+    "слайдер",
+    "props",
+    "range",
+    "single",
+    "slider"
+  ],
+  "exports": [
+    "Slider"
+  ],
+  "types": [
+    "SliderProps"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Thumb/track size",
+        "ru": "Размер"
+      }
+    },
+    {
+      "name": "value / defaultValue",
+      "type": "number[]",
+      "description": {
+        "en": "1 thumb or range",
+        "ru": "1 бегунок или range"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-slider"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add slider"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Slider } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Slider defaultValue={[40]} max={100} step={1} />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/slider",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/slider"
+  }
+}
