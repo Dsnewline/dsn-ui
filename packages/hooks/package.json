@@ -17,8 +17,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format esm --dts --external react --clean --banner:js \"\\\"use client\\\";\"",
-    "dev": "tsup src/index.ts --format esm --dts --external react --watch --banner:js \"\\\"use client\\\";\"",
+    "build": "tsup",
+    "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src",
     "test": "vitest run --passWithNoTests",
