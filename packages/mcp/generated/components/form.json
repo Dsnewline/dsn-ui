@@ -2,6 +2,7 @@
   "name": "form",
   "title": "Form",
   "description": {
+<<<<<<< HEAD
     "en": "Composable fields with optional async validation and error summaries.",
     "ru": "Композиция полей с асинхронной валидацией и сводкой ошибок."
   },
@@ -33,6 +34,31 @@
     "summary",
     "use",
     "validation"
+=======
+    "en": "Composable form field wrappers (no RHF lock-in).",
+    "ru": "Композиция полей формы без привязки к RHF."
+  },
+  "category": "general",
+  "keywords": [
+    "без",
+    "композиция",
+    "полей",
+    "привязки",
+    "формы",
+    "composable",
+    "control",
+    "description",
+    "field",
+    "form",
+    "item",
+    "label",
+    "lock-in",
+    "message",
+    "props",
+    "rhf",
+    "use",
+    "wrappers"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "exports": [
     "Form",
@@ -42,9 +68,12 @@
     "FormControl",
     "FormDescription",
     "FormMessage",
+<<<<<<< HEAD
     "FormErrorSummary",
     "FormSubmit",
     "FormReset",
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "useFormField"
   ],
   "types": [
@@ -54,8 +83,12 @@
     "FormLabelProps",
     "FormControlProps",
     "FormDescriptionProps",
+<<<<<<< HEAD
     "FormMessageProps",
     "FormErrors"
+=======
+    "FormMessageProps"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "props": [
     {
@@ -67,6 +100,7 @@
       }
     },
     {
+<<<<<<< HEAD
       "name": "Form.errors",
       "type": "FormErrors",
       "description": {
@@ -108,6 +142,8 @@
       }
     },
     {
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "name",
       "type": "string",
       "description": {
@@ -133,7 +169,10 @@
     "@radix-ui/react-slot"
   ],
   "registryDependencies": [
+<<<<<<< HEAD
     "button",
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "label"
   ],
   "install": {
@@ -155,16 +194,23 @@
   ],
   "accessibility": [
     {
+<<<<<<< HEAD
       "en": "Associate labels and validation errors with the corresponding controls.",
       "ru": "Связывайте подписи и сообщения об ошибках с соответствующими полями."
     },
     {
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
       "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
     }
   ],
   "acceptsNativeProps": true,
+<<<<<<< HEAD
   "version": "0.1.1",
+=======
+  "version": "0.1.0",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/form",

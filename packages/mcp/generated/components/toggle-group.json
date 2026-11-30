@@ -44,6 +44,7 @@
         "en": "Shared look",
         "ru": "Общий вид"
       }
+<<<<<<< HEAD
     },
     {
       "name": "allowEmpty",
@@ -62,6 +63,8 @@
         "en": "Bound the number of selected items in multiple mode.",
         "ru": "Ограничить число выбранных элементов в режиме multiple."
       }
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "variants": [],
@@ -99,7 +102,11 @@
     }
   ],
   "acceptsNativeProps": true,
+<<<<<<< HEAD
   "version": "0.1.1",
+=======
+  "version": "0.1.0",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/toggle-group",

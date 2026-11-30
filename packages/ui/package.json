@@ -1,6 +1,10 @@
 {
   "name": "@dsnewline/ui",
+<<<<<<< HEAD
   "version": "0.1.1",
+=======
+  "version": "0.1.0",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "description": "DSN UI — React component library and design system",
   "license": "MIT",
   "type": "module",
@@ -29,9 +33,14 @@
     "dist"
   ],
   "scripts": {
+<<<<<<< HEAD
     "build": "tsup && node ../../scripts/ensure-use-client.mjs && node ../../scripts/copy-ui-styles.mjs",
     "dev": "tsup --watch --onSuccess \"node ../../scripts/copy-ui-styles.mjs\"",
     "copy-styles": "node ../../scripts/copy-ui-styles.mjs",
+=======
+    "build": "tsup",
+    "dev": "tsup --watch",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "typecheck": "tsc --noEmit",
     "lint": "eslint src",
     "test": "vitest run",

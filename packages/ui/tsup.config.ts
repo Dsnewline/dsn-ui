@@ -1,5 +1,9 @@
 import { defineConfig } from "tsup";
+<<<<<<< HEAD
 import { readFileSync, writeFileSync } from "node:fs";
+=======
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 
 export default defineConfig({
   entry: ["src/index.ts"],
@@ -32,8 +36,17 @@ export default defineConfig({
   async onSuccess() {
     const file = "dist/index.js";
     const source = readFileSync(file, "utf8");
+<<<<<<< HEAD
     if (!source.startsWith('"use client"')) {
       writeFileSync(file, `"use client";\n${source}`);
     }
+=======
+    if (!source.startsWith('"use client"') && !source.startsWith("'use client'")) {
+      writeFileSync(file, `"use client";\n${source}`);
+    }
+
+    mkdirSync("dist", { recursive: true });
+    copyFileSync("src/styles.css", "dist/styles.css");
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   },
 });

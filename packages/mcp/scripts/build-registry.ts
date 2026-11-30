@@ -67,6 +67,7 @@ const CATEGORY_FALLBACK: Record<string, string> = {
   "aspect-ratio": "data-display",
   flag: "data-display",
   motion: "utilities",
+<<<<<<< HEAD
   message: "ai",
   chat: "ai",
   "prompt-input": "ai",
@@ -88,6 +89,8 @@ const CATEGORY_FALLBACK: Record<string, string> = {
   task: "ai",
   terminal: "ai",
   "test-results": "ai",
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 };
 
 const PACKAGE_INSTALL = {
@@ -147,11 +150,16 @@ function resolveModule(repo: string, specifier: string, fromFile: string): strin
   return candidates.find((candidate) => existsSync(candidate));
 }
 
+<<<<<<< HEAD
 function sourceFilesFor(repo: string, group: ExportGroup, uiIndex: string): string[] {
   const files = group.moduleSpecifiers.flatMap((specifier) => {
     const resolved = resolveModule(repo, specifier, uiIndex);
     return resolved ? [resolved] : [];
   });
+=======
+function sourceFilesFor(repo: string, group: ExportGroup, resolved?: string): string[] {
+  const files = resolved ? [resolved] : [];
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   if (group.slug === "flag") {
     const flag = path.join(repo, "packages", "flags", "src", "components", "flag.tsx");
     if (existsSync(flag)) files.push(flag);
@@ -559,6 +567,7 @@ function migrationFrom(source: string): MigrationGuide[] {
 
 export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
   const uiIndex = path.join(repo, "packages", "ui", "src", "index.ts");
+<<<<<<< HEAD
   const docsRoot = path.join(repo, "apps", "docs");
   const groups = parseUiExports(readFileSync(uiIndex, "utf8"));
   const metaModule = await bundleImport<{ componentMeta: Record<string, ComponentMeta> }>(
@@ -571,6 +580,18 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
   const docsModule = await bundleImport<{
     docsCategories: Array<{ id: string; title: LocaleText; items: Array<{ slug: string; title: LocaleText }> }>;
   }>(path.join(docsRoot, "lib", "docs.ts"));
+=======
+  const metaRoot = path.join(repo, "packages", "mcp", "meta");
+  const docsRoot = path.join(repo, "apps", "docs");
+  const groups = parseUiExports(readFileSync(uiIndex, "utf8"));
+  const metaModule = await bundleImport<{ componentMeta: Record<string, ComponentMeta> }>(
+    path.join(metaRoot, "component-meta.ts"),
+  );
+  const extrasModule = await bundleImport<{ componentDocExtras: Record<string, DocExtras> }>(
+    path.join(metaRoot, "component-doc-extras.ts"),
+    metaRoot,
+  );
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   const tokenModule = await bundleImport<{
     breakpoints: Record<string, string>;
     radius: Record<string, string>;
@@ -587,6 +608,7 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
   };
   const cliRegistry = JSON.parse(readFileSync(path.join(repo, "registry", "registry.json"), "utf8")) as CliRegistry;
   const cliByName = new Map(cliRegistry.items.map((item) => [item.name, item]));
+<<<<<<< HEAD
   const docsSource = readFileSync(path.join(docsRoot, "content", "docs-content.tsx"), "utf8");
   const snippets = guideSnippets(docsSource);
   const navSlugs = new Set(
@@ -595,6 +617,18 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
 
   const components: ComponentRecord[] = groups.map((group) => {
     const files = sourceFilesFor(repo, group, uiIndex);
+=======
+  const docsContentPath = path.join(docsRoot, "content", "docs-content.tsx");
+  const docsSource = existsSync(docsContentPath) ? readFileSync(docsContentPath, "utf8") : "";
+  const snippets = docsSource ? guideSnippets(docsSource) : new Map<string, string[]>();
+  const navSlugs = new Set(
+    Object.keys(metaModule.componentMeta).map((slug) => `components/${slug}`),
+  );
+
+  const components: ComponentRecord[] = groups.map((group) => {
+    const resolved = resolveModule(repo, group.moduleSpecifier, uiIndex);
+    const files = sourceFilesFor(repo, group, resolved);
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     const source = readSources(files);
     const meta = metaModule.componentMeta[group.slug];
     const extras = extrasModule.componentDocExtras[group.slug];
@@ -607,6 +641,7 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
     const shaped = variantsFrom(extractUnions(files), extractCva(files), extras, blob);
     const { variants, sizes } = foldPropOptions(props, shaped.variants, shaped.sizes);
     const availability = /@dsn-availability\s+pro/.test(source) ? "pro" : "community";
+<<<<<<< HEAD
     const aiDocPath = `ai-elements/${group.slug}`;
     const componentDocPath = `components/${group.slug}`;
     const docPath = navSlugs.has(aiDocPath) ? aiDocPath
@@ -617,6 +652,15 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
         : `https://ui.dsnewline.ru/registry/components/${group.slug}.json`,
       ru: docPath
         ? `https://ui.dsnewline.ru/ru/docs/${docPath}`
+=======
+    const hasDocPage = Boolean(meta) || navSlugs.has(`components/${group.slug}`);
+    const docs = {
+      en: hasDocPage
+        ? `https://ui.dsnewline.ru/en/docs/components/${group.slug}`
+        : `https://ui.dsnewline.ru/registry/components/${group.slug}.json`,
+      ru: hasDocPage
+        ? `https://ui.dsnewline.ru/ru/docs/components/${group.slug}`
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         : `https://ui.dsnewline.ru/registry/components/${group.slug}.json`,
     };
     const primary = primaryExport(group, title);
@@ -681,6 +725,7 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
     importCss: ["@dsnewline/ui/styles.css", "@dsnewline/tokens/tokens.css"],
   };
 
+<<<<<<< HEAD
   const docs: DocEntry[] = [
     ...docsModule.docsCategories.flatMap((category) =>
       category.items.map((item) => ({
@@ -697,6 +742,36 @@ export async function buildRegistry(repo: string): Promise<ComponentRegistry> {
         },
       })),
     ),
+=======
+  const guideSlugs = [
+    { slug: "introduction", title: locale("Introduction", "Введение") },
+    { slug: "installation", title: locale("Installation", "Установка") },
+    { slug: "quick-start", title: locale("Quick Start", "Быстрый старт") },
+    { slug: "cli", title: locale("CLI", "CLI") },
+    { slug: "accessibility", title: locale("Accessibility", "Доступность") },
+    { slug: "changelog", title: locale("Changelog", "Changelog") },
+    { slug: "theming", title: locale("Theming", "Темизация") },
+    { slug: "dark-mode", title: locale("Dark Mode", "Тёмная тема") },
+    { slug: "design-tokens", title: locale("Design tokens", "Дизайн-токены") },
+    { slug: "integrations/nextjs", title: locale("Next.js", "Next.js") },
+    { slug: "integrations/ai", title: locale("AI agents", "AI-агенты") },
+  ];
+
+  const docs: DocEntry[] = [
+    ...guideSlugs.map((item) => ({
+      id: item.slug,
+      kind: "guide" as const,
+      title: item.title,
+      text: locale(
+        snippets.get(item.slug)?.[0] || item.title.en,
+        snippets.get(item.slug)?.[1] || item.title.ru,
+      ),
+      url: {
+        en: `https://ui.dsnewline.ru/en/docs/${item.slug}`,
+        ru: `https://ui.dsnewline.ru/ru/docs/${item.slug}`,
+      },
+    })),
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     ...publicComponents.map((component) => ({
       id: `component:${component.name}`,
       kind: "component" as const,

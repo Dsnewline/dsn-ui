@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import * as LabelPrimitive from "@radix-ui/react-label";
+<<<<<<< HEAD
 import { AlertCircle, AlertTriangle, CheckCircle2, Info, Loader2 } from "@dsnewline/icons";
 import { cn } from "@dsnewline/utils";
 import { Badge } from "./badge";
@@ -85,10 +86,16 @@ function defaultStatusIcon(status: LabelStatus) {
       return null;
   }
 }
+=======
+import { cn } from "@dsnewline/utils";
+
+export type LabelProps = React.ComponentProps<typeof LabelPrimitive.Root>;
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 
 export const Label = React.forwardRef<
   React.ComponentRef<typeof LabelPrimitive.Root>,
   LabelProps
+<<<<<<< HEAD
 >(function Label(
   {
     className,
@@ -313,3 +320,18 @@ export const Label = React.forwardRef<
 Label.displayName = "Label";
 
 export { REQUIRED_TEXT, OPTIONAL_TEXT, resolveLocale };
+=======
+>(({ className, ...props }, ref) => (
+  <LabelPrimitive.Root
+    ref={ref}
+    data-slot="label"
+    className={cn(
+      "text-[length:var(--font-size-sm)] font-medium leading-none text-[var(--foreground)]",
+      "peer-disabled:cursor-not-allowed peer-disabled:opacity-50",
+      className,
+    )}
+    {...props}
+  />
+));
+Label.displayName = "Label";
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f

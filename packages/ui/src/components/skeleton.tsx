@@ -662,7 +662,11 @@ export function SkeletonCarousel({
   return (
     <SkeletonGroup
       animation={animation ?? "shimmer"}
+<<<<<<< HEAD
       className={cn("dsn-skeleton-carousel", "dsn-scroll", className)}
+=======
+      className={cn("dsn-skeleton-carousel", className)}
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       {...props}
     >
       {Array.from({ length: count }, (_, index) => (

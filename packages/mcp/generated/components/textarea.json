@@ -2,6 +2,7 @@
   "name": "textarea",
   "title": "Textarea",
   "description": {
+<<<<<<< HEAD
     "en": "Universal multiline field: variants, autosize, counters, Markdown/Code/Composer compositions.",
     "ru": "Универсальное многострочное поле: варианты, autosize, счётчики, Markdown/Code/Composer."
   },
@@ -62,10 +63,35 @@
     "TextareaCountMode",
     "TextareaLimitMode",
     "TextareaCounterPosition"
+=======
+    "en": "Multi-line text field with sizes and floating label.",
+    "ru": "Многострочное поле: размеры и floating label."
+  },
+  "category": "general",
+  "keywords": [
+    "многострочное",
+    "поле",
+    "размеры",
+    "field",
+    "floating",
+    "label",
+    "multi-line",
+    "props",
+    "sizes",
+    "text",
+    "textarea"
+  ],
+  "exports": [
+    "Textarea"
+  ],
+  "types": [
+    "TextareaProps"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "props": [
     {
       "name": "size",
+<<<<<<< HEAD
       "type": "xs | sm | md | lg | xl | 2xl",
       "default": "\"md\"",
       "description": {
@@ -320,6 +346,51 @@
     "label",
     "use-textarea-autosize"
   ],
+=======
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Size",
+        "ru": "Размер"
+      }
+    },
+    {
+      "name": "floating / label",
+      "type": "boolean / string",
+      "default": "false",
+      "description": {
+        "en": "Floating label",
+        "ru": "Плавающий лейбл"
+      }
+    },
+    {
+      "name": "resize",
+      "type": "none | vertical | horizontal | both",
+      "default": "\"vertical\"",
+      "description": {
+        "en": "Resize",
+        "ru": "Ресайз"
+      }
+    },
+    {
+      "name": "error",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Invalid state",
+        "ru": "Ошибка"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "install": {
     "npm": "npm install @dsnewline/ui",
     "pnpm": "pnpm add @dsnewline/ui",
@@ -334,11 +405,16 @@
         "en": "Usage",
         "ru": "Использование"
       },
+<<<<<<< HEAD
       "code": "import {\n  Textarea,\n  AutoResizeTextarea,\n  MarkdownTextarea,\n  MessageComposer,\n  PromptTextarea,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Textarea\n      label=\"Bio\"\n      autoResize\n      showCharacterCount\n      maxLength={240}\n      placeholder=\"Tell us…\"\n    />\n  );\n}"
+=======
+      "code": "import { Textarea } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Textarea label=\"Bio\" placeholder=\"Tell us…\" />;\n}"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "accessibility": [
     {
+<<<<<<< HEAD
       "en": "Native <textarea> with Label htmlFor ↔ id",
       "ru": "Нативный <textarea> и Label htmlFor ↔ id"
     },
@@ -365,6 +441,14 @@
   ],
   "acceptsNativeProps": true,
   "version": "0.1.1",
+=======
+      "en": "Associates label via htmlFor",
+      "ru": "Лейбл через htmlFor"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/textarea",

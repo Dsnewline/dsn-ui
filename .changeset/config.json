@@ -8,9 +8,12 @@
   "baseBranch": "main",
   "updateInternalDependencies": "patch",
   "ignore": [
+<<<<<<< HEAD
     "@dsnewline/docs",
     "@dsnewline/playground",
     "@dsnewline/storybook",
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "@dsnewline/typescript-config",
     "@dsnewline/eslint-config"
   ]

@@ -38,6 +38,7 @@
         "en": "Size",
         "ru": "Размер"
       }
+<<<<<<< HEAD
     },
     {
       "name": "loading / fullWidth",
@@ -54,10 +55,13 @@
         "en": "Content before or after the label.",
         "ru": "Содержимое до или после подписи."
       }
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "variants": [],
   "sizes": [],
+<<<<<<< HEAD
   "states": [
     {
       "name": "loading"
@@ -66,6 +70,11 @@
   "animations": [],
   "dependencies": [
     "@dsnewline/icons",
+=======
+  "states": [],
+  "animations": [],
+  "dependencies": [
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "@dsnewline/utils",
     "@radix-ui/react-toggle"
   ],
@@ -94,7 +103,11 @@
     }
   ],
   "acceptsNativeProps": true,
+<<<<<<< HEAD
   "version": "0.1.1",
+=======
+  "version": "0.1.0",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/toggle",

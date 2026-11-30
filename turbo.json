@@ -5,7 +5,11 @@
     "build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
+<<<<<<< HEAD
       "outputs": ["dist/**", ".next/**", "!.next/cache/**", "storybook-static/**"]
+=======
+      "outputs": ["dist/**"]
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     },
     "dev": {
       "cache": false,

@@ -1,3 +1,6 @@
 packages:
+<<<<<<< HEAD
   - "apps/*"
+=======
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   - "packages/*"

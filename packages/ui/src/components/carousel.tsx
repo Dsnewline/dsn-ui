@@ -549,7 +549,11 @@ export function CarouselThumbnails({ className, children, ...props }: CarouselTh
   return (
     <div
       data-slot="carousel-thumbnails"
+<<<<<<< HEAD
       className={cn("dsn-carousel-thumbnails", "dsn-scroll", className)}
+=======
+      className={cn("dsn-carousel-thumbnails", className)}
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       {...props}
     >
       {items.map((child, index) => (

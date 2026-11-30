@@ -2,6 +2,7 @@
   "name": "input-otp",
   "title": "Input OTP",
   "description": {
+<<<<<<< HEAD
     "en": "Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots.",
     "ru": "Доступное OTP-поле: варианты, раскладки, mask, countdown/resend — одно нативное поле и визуальные слоты."
   },
@@ -50,21 +51,46 @@
     "slots",
     "variants",
     "visual"
+=======
+    "en": "One-time password input slots.",
+    "ru": "Поле OTP-кода."
+  },
+  "category": "general",
+  "keywords": [
+    "поле",
+    "input",
+    "input-otp",
+    "one-time",
+    "otp",
+    "otp-кода",
+    "otpgroup",
+    "otpprops",
+    "otpseparator",
+    "otpslot",
+    "password",
+    "props",
+    "slots"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "exports": [
     "InputOTP",
     "InputOTPGroup",
     "InputOTPSlot",
+<<<<<<< HEAD
     "InputOTPSeparator",
     "InputOTPCountdown",
     "InputOTPResend",
     "REGEXP_ONLY_CHARS",
     "REGEXP_ONLY_DIGITS",
     "REGEXP_ONLY_DIGITS_AND_CHARS"
+=======
+    "InputOTPSeparator"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "types": [
     "InputOTPProps",
     "InputOTPGroupProps",
+<<<<<<< HEAD
     "InputOTPSlotProps",
     "InputOTPCountdownProps",
     "InputOTPResendProps",
@@ -91,10 +117,22 @@
       "description": {
         "en": "Controlled API; onComplete when filled",
         "ru": "Controlled API; onComplete при заполнении"
+=======
+    "InputOTPSlotProps"
+  ],
+  "props": [
+    {
+      "name": "maxLength",
+      "type": "number",
+      "description": {
+        "en": "Digits",
+        "ru": "Число слотов"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
       "name": "size",
+<<<<<<< HEAD
       "type": "xs | sm | md | lg | xl",
       "default": "\"md\"",
       "description": {
@@ -284,6 +322,13 @@
       "description": {
         "en": "id",
         "ru": "id"
+=======
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Slot size",
+        "ru": "Размер"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
@@ -293,6 +338,7 @@
         "en": "index",
         "ru": "index"
       }
+<<<<<<< HEAD
     },
     {
       "name": "seconds",
@@ -430,6 +476,19 @@
     "button",
     "label"
   ],
+=======
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "input-otp"
+  ],
+  "registryDependencies": [],
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "install": {
     "npm": "npm install @dsnewline/ui",
     "pnpm": "pnpm add @dsnewline/ui",
@@ -444,11 +503,16 @@
         "en": "Usage",
         "ru": "Использование"
       },
+<<<<<<< HEAD
       "code": "import { InputOTP, InputOTPCountdown, InputOTPResend } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <InputOTP length={6} groups={[3, 3]} pattern=\"numeric\" label=\"Code\" onComplete={console.log} />\n      <InputOTPCountdown seconds={60} />\n      <InputOTPResend cooldown={60} onResend={async () => {}} />\n    </>\n  );\n}"
+=======
+      "code": "import { InputOTP, InputOTPGroup, InputOTPSlot } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <InputOTP maxLength={4}>\n      <InputOTPGroup>\n        <InputOTPSlot index={0} />\n        <InputOTPSlot index={1} />\n        <InputOTPSlot index={2} />\n        <InputOTPSlot index={3} />\n      </InputOTPGroup>\n    </InputOTP>\n  );\n}"
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "accessibility": [
     {
+<<<<<<< HEAD
       "en": "Single native input with visual slots (not N separate inputs)",
       "ru": "Одно нативное поле и визуальные слоты (не N отдельных input)"
     },
@@ -475,6 +539,14 @@
   ],
   "acceptsNativeProps": true,
   "version": "0.1.1",
+=======
+      "en": "Markup includes aria-hidden.",
+      "ru": "Разметка содержит aria-hidden."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.0",
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/input-otp",

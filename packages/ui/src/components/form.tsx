@@ -3,6 +3,7 @@
 import * as React from "react";
 import { Slot } from "@radix-ui/react-slot";
 import { cn } from "@dsnewline/utils";
+<<<<<<< HEAD
 import { Button, type ButtonProps } from "./button";
 import { Label } from "./label";
 
@@ -13,6 +14,10 @@ const FormContext = React.createContext<{
   submitting: boolean;
 }>({ errors: {}, submitting: false });
 
+=======
+import { Label } from "./label";
+
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 type FormFieldContextValue = {
   name?: string;
   error?: string;
@@ -33,9 +38,13 @@ export type FormFieldProps = {
 };
 
 export function FormField({ name, error, children }: FormFieldProps) {
+<<<<<<< HEAD
   const { errors } = React.useContext(FormContext);
   const message = error ?? (name && Object.hasOwn(errors, name) ? errors[name] : undefined);
   return <FormFieldContext.Provider value={{ name, error: message }}>{children}</FormFieldContext.Provider>;
+=======
+  return <FormFieldContext.Provider value={{ name, error }}>{children}</FormFieldContext.Provider>;
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 }
 
 function useFormField() {
@@ -59,6 +68,7 @@ function useFormField() {
   };
 }
 
+<<<<<<< HEAD
 export type FormProps = React.ComponentProps<"form"> & {
   errors?: FormErrors;
   validate?: (data: FormData) => FormErrors | Promise<FormErrors>;
@@ -164,6 +174,12 @@ export function FormSubmit({ loading, ...props }: ButtonProps) {
 
 export function FormReset(props: ButtonProps) {
   return <Button variant="outline" {...props} type="reset" />;
+=======
+export type FormProps = React.ComponentProps<"form">;
+
+export function Form({ className, ...props }: FormProps) {
+  return <form data-slot="form" className={cn("dsn-form", className)} {...props} />;
+>>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 }
 
 export type FormItemProps = React.ComponentProps<"div">;
