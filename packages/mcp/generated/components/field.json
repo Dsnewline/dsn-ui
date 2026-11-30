@@ -1,0 +1,271 @@
+{
+  "name": "field",
+  "title": "Field",
+  "description": {
+    "en": "Field is exported from @dsnewline/ui.",
+    "ru": "Field экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "action",
+    "animation",
+    "control",
+    "counter",
+    "description",
+    "dsnewline",
+    "error",
+    "exported",
+    "field",
+    "fieldset",
+    "floating",
+    "group",
+    "label",
+    "legend",
+    "orientation",
+    "props",
+    "size",
+    "status",
+    "success",
+    "use",
+    "warning"
+  ],
+  "exports": [
+    "Field",
+    "FieldLabel",
+    "FieldControl",
+    "FieldDescription",
+    "FieldError",
+    "FieldSuccess",
+    "FieldWarning",
+    "FieldCounter",
+    "FieldAction",
+    "FieldGroup",
+    "Fieldset",
+    "FieldLegend",
+    "useField"
+  ],
+  "types": [
+    "FieldProps",
+    "FieldLabelProps",
+    "FieldControlProps",
+    "FieldDescriptionProps",
+    "FieldErrorProps",
+    "FieldSuccessProps",
+    "FieldWarningProps",
+    "FieldCounterProps",
+    "FieldActionProps",
+    "FieldGroupProps",
+    "FieldsetProps",
+    "FieldLegendProps",
+    "FieldOrientation",
+    "FieldStatus",
+    "FieldSize",
+    "FieldFloatingAnimation"
+  ],
+  "props": [
+    {
+      "name": "required",
+      "type": "boolean",
+      "description": {
+        "en": "required",
+        "ru": "required"
+      },
+      "default": "false"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "readOnly",
+      "type": "boolean",
+      "description": {
+        "en": "readOnly",
+        "ru": "readOnly"
+      },
+      "default": "false"
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "description": {
+        "en": "invalid",
+        "ru": "invalid"
+      },
+      "default": "false"
+    },
+    {
+      "name": "status",
+      "type": "FieldStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "size",
+      "type": "FieldSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "orientation",
+      "type": "FieldOrientation",
+      "description": {
+        "en": "orientation",
+        "ru": "orientation"
+      },
+      "default": "\"vertical\""
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "description": {
+        "en": "locale",
+        "ru": "locale"
+      },
+      "default": "\"en\""
+    },
+    {
+      "name": "floating",
+      "type": "boolean",
+      "description": {
+        "en": "floating",
+        "ru": "floating"
+      },
+      "default": "false"
+    },
+    {
+      "name": "floatingAnimation",
+      "type": "FieldFloatingAnimation",
+      "description": {
+        "en": "floatingAnimation",
+        "ru": "floatingAnimation"
+      },
+      "default": "\"slide\""
+    },
+    {
+      "name": "labelWidth",
+      "type": "number | string",
+      "description": {
+        "en": "labelWidth",
+        "ru": "labelWidth"
+      }
+    },
+    {
+      "name": "gap",
+      "type": "number | string",
+      "description": {
+        "en": "gap",
+        "ru": "gap"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactElement",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "value",
+      "type": "number",
+      "description": {
+        "en": "value",
+        "ru": "value"
+      }
+    },
+    {
+      "name": "max",
+      "type": "number",
+      "description": {
+        "en": "max",
+        "ru": "max"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "floatingAnimation",
+      "values": [
+        "slide",
+        "scale",
+        "fade",
+        "none"
+      ]
+    },
+    {
+      "name": "orientation",
+      "values": [
+        "vertical",
+        "horizontal"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "label"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Field } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Field />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-describedby, aria-hidden, aria-invalid, aria-required.",
+      "ru": "Разметка содержит aria-describedby, aria-hidden, aria-invalid, aria-required."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/field.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/field.json"
+  }
+}

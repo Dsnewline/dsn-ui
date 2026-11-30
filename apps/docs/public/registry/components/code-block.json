@@ -1,0 +1,142 @@
+{
+  "name": "code-block",
+  "title": "Code Block",
+  "description": {
+    "en": "Code Block is exported from @dsnewline/ui.",
+    "ru": "Code Block экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "actions",
+    "block",
+    "button",
+    "code",
+    "code-block",
+    "content",
+    "copy",
+    "dsnewline",
+    "exported",
+    "header",
+    "props",
+    "size",
+    "variant"
+  ],
+  "exports": [
+    "CodeBlock",
+    "CodeBlockHeader",
+    "CodeBlockActions",
+    "CodeBlockCopyButton",
+    "CodeBlockContent"
+  ],
+  "types": [
+    "CodeBlockProps",
+    "CodeBlockSize",
+    "CodeBlockVariant"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "CodeBlockSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "CodeBlockVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "copyable",
+      "type": "boolean",
+      "description": {
+        "en": "copyable",
+        "ru": "copyable"
+      },
+      "default": "false"
+    },
+    {
+      "name": "copyLabel",
+      "type": "string",
+      "description": {
+        "en": "copyLabel",
+        "ru": "copyLabel"
+      },
+      "default": "\"Copy\""
+    },
+    {
+      "name": "copiedLabel",
+      "type": "string",
+      "description": {
+        "en": "copiedLabel",
+        "ru": "copiedLabel"
+      },
+      "default": "\"Copied\""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "description": {
+        "en": "value",
+        "ru": "value"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "block",
+      "values": [
+        "default",
+        "destructive"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md"
+  ],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { CodeBlock } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <CodeBlock />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden, aria-label.",
+      "ru": "Разметка содержит aria-hidden, aria-label."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/code-block.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/code-block.json"
+  }
+}

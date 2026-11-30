@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "@dsnewline/ui/styles.css";
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--foreground);
+  background: var(--background);
+}
+
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+}

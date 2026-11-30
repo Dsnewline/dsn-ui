@@ -1,0 +1,61 @@
+{
+  "name": "confirmation",
+  "title": "Confirmation",
+  "description": {
+    "en": "Confirmation is exported from @dsnewline/ui.",
+    "ru": "Confirmation экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "confirmation",
+    "dsnewline",
+    "exported",
+    "state"
+  ],
+  "exports": [
+    "Confirmation"
+  ],
+  "types": [
+    "ConfirmationState"
+  ],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Confirmation } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Confirmation />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-labelledby.",
+      "ru": "Разметка содержит aria-labelledby."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/confirmation",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/confirmation"
+  }
+}

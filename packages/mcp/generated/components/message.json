@@ -1,0 +1,62 @@
+{
+  "name": "message",
+  "title": "Message",
+  "description": {
+    "en": "Message is exported from @dsnewline/ui.",
+    "ru": "Message экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "bubble",
+    "content",
+    "dsnewline",
+    "exported",
+    "message",
+    "role"
+  ],
+  "exports": [
+    "Message",
+    "MessageContent",
+    "Bubble"
+  ],
+  "types": [
+    "MessageRole"
+  ],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "message-markdown"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Message } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Message />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/message",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/message"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "motion",
+  "title": "Motion",
+  "description": {
+    "en": "Motion helpers exported from @dsnewline/ui: MotionProvider, transitions, and variants.",
+    "ru": "Хелперы анимации из @dsnewline/ui: MotionProvider, переходы и варианты."
+  },
+  "category": "utilities",
+  "keywords": [
+    "анимации",
+    "варианты",
+    "переходы",
+    "хелперы",
+    "animate",
+    "dsn",
+    "dsnewline",
+    "exported",
+    "fade",
+    "helpers",
+    "motion",
+    "popover",
+    "presence",
+    "props",
+    "provider",
+    "reduced",
+    "scale",
+    "slide",
+    "transition",
+    "transitions",
+    "use",
+    "variants"
+  ],
+  "exports": [
+    "MotionProvider",
+    "dsnTransition",
+    "fadeVariants",
+    "scaleInVariants",
+    "slideUpVariants",
+    "popoverVariants",
+    "m",
+    "AnimatePresence",
+    "useReducedMotion",
+    "motion"
+  ],
+  "types": [
+    "MotionProviderProps"
+  ],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [
+    {
+      "en": "The component uses the motion package.",
+      "ru": "Компонент использует пакет motion."
+    }
+  ],
+  "dependencies": [
+    "motion/react"
+  ],
+  "registryDependencies": [
+    "presets",
+    "provider"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { MotionProvider } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <MotionProvider />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/motion.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/motion.json"
+  }
+}

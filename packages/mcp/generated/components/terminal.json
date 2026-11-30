@@ -1,0 +1,201 @@
+{
+  "name": "terminal",
+  "title": "Terminal",
+  "description": {
+    "en": "Terminal is exported from @dsnewline/ui.",
+    "ru": "Terminal экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "dsnewline",
+    "exported",
+    "group",
+    "line",
+    "props",
+    "status",
+    "terminal"
+  ],
+  "exports": [
+    "Terminal",
+    "TerminalLine",
+    "TerminalGroup"
+  ],
+  "types": [
+    "TerminalStatus",
+    "TerminalProps"
+  ],
+  "props": [
+    {
+      "name": "command",
+      "type": "string",
+      "description": {
+        "en": "Shell command label, e.g. `pnpm lint`.",
+        "ru": "Shell command label, e.g. `pnpm lint`."
+      }
+    },
+    {
+      "name": "output",
+      "type": "string",
+      "description": {
+        "en": "Streamed or final stdout/stderr text (ANSI supported).",
+        "ru": "Streamed or final stdout/stderr text (ANSI supported)."
+      }
+    },
+    {
+      "name": "status",
+      "type": "TerminalStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      }
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      }
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "streaming",
+      "type": "boolean",
+      "description": {
+        "en": "streaming",
+        "ru": "streaming"
+      },
+      "default": "false"
+    },
+    {
+      "name": "autoScroll",
+      "type": "boolean",
+      "description": {
+        "en": "autoScroll",
+        "ru": "autoScroll"
+      },
+      "default": "true"
+    },
+    {
+      "name": "maxHeight",
+      "type": "number | string",
+      "description": {
+        "en": "maxHeight",
+        "ru": "maxHeight"
+      },
+      "default": "256"
+    },
+    {
+      "name": "copyable",
+      "type": "boolean",
+      "description": {
+        "en": "copyable",
+        "ru": "copyable"
+      },
+      "default": "true"
+    },
+    {
+      "name": "exitCode",
+      "type": "number",
+      "description": {
+        "en": "exitCode",
+        "ru": "exitCode"
+      }
+    },
+    {
+      "name": "duration",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "duration",
+        "ru": "duration"
+      }
+    },
+    {
+      "name": "title",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "@deprecated Prefer `command` + `output`. Kept for older docs.",
+        "ru": "@deprecated Prefer `command` + `output`. Kept for older docs."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "status",
+      "values": [
+        "running",
+        "success",
+        "error",
+        "cancelled"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "code-block",
+    "trace"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Terminal } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Terminal />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/terminal",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/terminal"
+  }
+}

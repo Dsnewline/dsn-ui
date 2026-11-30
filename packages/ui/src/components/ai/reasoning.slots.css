@@ -1,0 +1,52 @@
+/* Reasoning-specific rules. They are appended to styles.css. Use tokens only. */
+
+[data-slot="reasoning-markdown"] {
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+[data-slot="ai-trace"][data-size="lg"] [data-slot="reasoning-markdown"] {
+  font-size: 0.875rem;
+}
+
+[data-slot="reasoning-markdown"] p {
+  margin: 0.25rem 0;
+}
+
+[data-slot="reasoning-markdown"] p:first-child {
+  margin-top: 0;
+}
+
+[data-slot="reasoning-markdown"] p:last-child {
+  margin-bottom: 0;
+}
+
+[data-slot="reasoning-markdown"] ul,
+[data-slot="reasoning-markdown"] ol {
+  margin: 0.25rem 0;
+  padding-inline-start: 1.25rem;
+}
+
+[data-slot="reasoning-markdown"] code {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.9em;
+}
+
+[data-slot="reasoning-markdown"] pre {
+  margin: 0.35rem 0;
+  overflow: auto;
+  border-radius: var(--radius-md, 0.5rem);
+  background: color-mix(in srgb, var(--muted) 80%, var(--background));
+  padding: 0.5rem 0.625rem;
+}
+
+[data-slot="reasoning-markdown"] pre code {
+  font-family: var(--font-mono, ui-monospace, monospace);
+}
+
+[data-slot="reasoning-markdown"] a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

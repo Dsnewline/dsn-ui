@@ -1,0 +1,135 @@
+{
+  "name": "card-scroll",
+  "title": "Card Scroll",
+  "description": {
+    "en": "Card Scroll is exported from @dsnewline/ui.",
+    "ru": "Card Scroll экспортируется из @dsnewline/ui."
+  },
+  "category": "data-display",
+  "keywords": [
+    "экспортируется",
+    "card",
+    "card-scroll",
+    "dsnewline",
+    "exported",
+    "props",
+    "ratios",
+    "scroll",
+    "size"
+  ],
+  "exports": [
+    "CardScroll",
+    "cardScrollRatios"
+  ],
+  "types": [
+    "CardScrollProps",
+    "CardScrollSize"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "CardScrollSize",
+      "description": {
+        "en": "Card width preset. `false` = content-driven width.",
+        "ru": "Card width preset. `false` = content-driven width."
+      },
+      "default": "\"s\""
+    },
+    {
+      "name": "padding",
+      "type": "boolean",
+      "description": {
+        "en": "Horizontal edge padding around the track.",
+        "ru": "Horizontal edge padding around the track."
+      },
+      "default": "false"
+    },
+    {
+      "name": "showArrows",
+      "type": "boolean | \"always\"",
+      "description": {
+        "en": "Arrows over the content: - `true` — fade in on hover when scrollable - `\"always\"` — always visible when scrollable - `false` — never",
+        "ru": "Arrows over the content: - `true` — fade in on hover when scrollable - `\"always\"` — always visible when scrollable - `false` — never"
+      },
+      "allowedValues": [
+        "always"
+      ],
+      "default": "true"
+    },
+    {
+      "name": "listAs",
+      "type": "\"ul\" | \"ol\" | \"div\"",
+      "description": {
+        "en": "List wrapper around cards (default `ul`).",
+        "ru": "List wrapper around cards (default `ul`)."
+      },
+      "allowedValues": [
+        "ul",
+        "ol",
+        "div"
+      ],
+      "default": "\"ul\""
+    },
+    {
+      "name": "prevLabel",
+      "type": "string",
+      "description": {
+        "en": "prevLabel",
+        "ru": "prevLabel"
+      },
+      "default": "\"Previous\""
+    },
+    {
+      "name": "nextLabel",
+      "type": "string",
+      "description": {
+        "en": "nextLabel",
+        "ru": "nextLabel"
+      },
+      "default": "\"Next\""
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "s",
+    "m",
+    "l"
+  ],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { CardScroll } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <CardScroll />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden, aria-label.",
+      "ru": "Разметка содержит aria-hidden, aria-label."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/card-scroll.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/card-scroll.json"
+  }
+}

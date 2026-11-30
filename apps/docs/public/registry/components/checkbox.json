@@ -1,0 +1,184 @@
+{
+  "name": "checkbox",
+  "title": "Checkbox",
+  "description": {
+    "en": "Checkbox with sizes, indeterminate, disabled and locked.",
+    "ru": "Чекбокс: размеры, indeterminate, disabled и locked."
+  },
+  "category": "forms",
+  "keywords": [
+    "размеры",
+    "чекбокс",
+    "checkbox",
+    "disabled",
+    "forms",
+    "indeterminate",
+    "locked",
+    "props",
+    "sizes"
+  ],
+  "exports": [
+    "Checkbox"
+  ],
+  "types": [
+    "CheckboxProps"
+  ],
+  "props": [
+    {
+      "name": "checked",
+      "type": "boolean | 'indeterminate'",
+      "description": {
+        "en": "Controlled state",
+        "ru": "Контроль"
+      },
+      "allowedValues": [
+        "indeterminate"
+      ]
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "description": {
+        "en": "Initial state",
+        "ru": "Начальное"
+      }
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Control size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Faded, non-interactive",
+        "ru": "Бледный, без клика"
+      }
+    },
+    {
+      "name": "locked",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Value visible, toggle blocked (dashed)",
+        "ru": "Значение видно, переключение заблокировано (пунктир)"
+      }
+    },
+    {
+      "name": "onCheckedChange",
+      "type": "(checked) => void",
+      "description": {
+        "en": "Change handler",
+        "ru": "Обработчик"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "For Label htmlFor",
+        "ru": "Для Label htmlFor"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "checked, indeterminate, disabled, locked.",
+        "ru": "checked, indeterminate, disabled, locked."
+      }
+    },
+    {
+      "name": "disabled",
+      "description": {
+        "en": "Faded, non-interactive",
+        "ru": "Бледный, без клика"
+      }
+    },
+    {
+      "name": "locked",
+      "description": {
+        "en": "Value visible, toggle blocked (dashed)",
+        "ru": "Значение видно, переключение заблокировано (пунктир)"
+      }
+    },
+    {
+      "name": "checked",
+      "description": {
+        "en": "Controlled state",
+        "ru": "Контроль"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-checkbox"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add checkbox"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Checkbox, Label } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-2\">\n      <Checkbox id=\"terms\" />\n      <Label htmlFor=\"terms\">Accept terms</Label>\n    </div>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    },
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "disabled lowers opacity and blocks pointer",
+      "ru": "disabled снижает opacity и блокирует клик"
+    },
+    {
+      "en": "Supports indeterminate",
+      "ru": "Поддерживает indeterminate"
+    },
+    {
+      "en": "locked sets aria-disabled without fading like disabled",
+      "ru": "locked: aria-disabled без сильного fade"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/checkbox",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/checkbox"
+  }
+}

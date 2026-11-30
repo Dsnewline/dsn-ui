@@ -1,0 +1,281 @@
+{
+  "name": "subagent",
+  "title": "Subagent",
+  "description": {
+    "en": "Subagent is exported from @dsnewline/ui.",
+    "ru": "Subagent экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "actions",
+    "dsnewline",
+    "exported",
+    "group",
+    "props",
+    "status",
+    "subagent",
+    "task"
+  ],
+  "exports": [
+    "Subagent",
+    "SubagentGroup",
+    "SubagentTask",
+    "SubagentActions"
+  ],
+  "types": [
+    "SubagentProps",
+    "SubagentGroupProps",
+    "SubagentStatus"
+  ],
+  "props": [
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "name",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    },
+    {
+      "name": "task",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "task",
+        "ru": "task"
+      }
+    },
+    {
+      "name": "status",
+      "type": "SubagentStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"complete\""
+    },
+    {
+      "name": "duration",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "duration",
+        "ru": "duration"
+      }
+    },
+    {
+      "name": "startedAt",
+      "type": "number | Date",
+      "description": {
+        "en": "startedAt",
+        "ru": "startedAt"
+      }
+    },
+    {
+      "name": "completedAt",
+      "type": "number | Date",
+      "description": {
+        "en": "completedAt",
+        "ru": "completedAt"
+      }
+    },
+    {
+      "name": "progress",
+      "type": "number",
+      "description": {
+        "en": "progress",
+        "ru": "progress"
+      }
+    },
+    {
+      "name": "streaming",
+      "type": "boolean",
+      "description": {
+        "en": "streaming",
+        "ru": "streaming"
+      },
+      "default": "false"
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "description": {
+        "en": "collapsible",
+        "ru": "collapsible"
+      },
+      "default": "true"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onCancel",
+      "type": "() => void",
+      "description": {
+        "en": "onCancel",
+        "ru": "onCancel"
+      }
+    },
+    {
+      "name": "onRetry",
+      "type": "() => void",
+      "description": {
+        "en": "onRetry",
+        "ru": "onRetry"
+      }
+    },
+    {
+      "name": "cancelLabel",
+      "type": "string",
+      "description": {
+        "en": "cancelLabel",
+        "ru": "cancelLabel"
+      },
+      "default": "\"Cancel\""
+    },
+    {
+      "name": "retryLabel",
+      "type": "string",
+      "description": {
+        "en": "retryLabel",
+        "ru": "retryLabel"
+      },
+      "default": "\"Retry\""
+    },
+    {
+      "name": "size",
+      "type": "AiTraceSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "AiTraceVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "parallel",
+      "type": "boolean",
+      "description": {
+        "en": "parallel",
+        "ru": "parallel"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "status",
+      "values": [
+        "cancelled"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "disclosure",
+    "trace"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Subagent } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Subagent />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-valuemax, aria-valuemin, aria-valuenow.",
+      "ru": "Разметка содержит aria-valuemax, aria-valuemin, aria-valuenow."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/subagent",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/subagent"
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "name": "label",
+  "title": "Label",
+  "description": {
+    "en": "Field label with sizes, status, indicators, and Field composition.",
+    "ru": "Подпись поля: размеры, статусы, индикаторы и композиция Field."
+  },
+  "category": "forms",
+  "keywords": [
+    "индикаторы",
+    "композиция",
+    "подпись",
+    "поля",
+    "размеры",
+    "статусы",
+    "align",
+    "composition",
+    "field",
+    "indicator",
+    "indicators",
+    "justify",
+    "label",
+    "locale",
+    "orientation",
+    "position",
+    "props",
+    "size",
+    "sizes",
+    "status",
+    "variant",
+    "weight"
+  ],
+  "exports": [
+    "Label"
+  ],
+  "types": [
+    "LabelProps",
+    "LabelSize",
+    "LabelWeight",
+    "LabelVariant",
+    "LabelStatus",
+    "LabelIndicatorPosition",
+    "LabelAlign",
+    "LabelJustify",
+    "LabelOrientation",
+    "LabelLocale"
+  ],
+  "props": [
+    {
+      "name": "htmlFor",
+      "type": "string",
+      "description": {
+        "en": "Control id",
+        "ru": "id контрола"
+      }
+    },
+    {
+      "name": "size",
+      "type": "xs | sm | md | lg | xl | 2xl",
+      "default": "\"md\"",
+      "description": {
+        "en": "Type size",
+        "ru": "Размер текста"
+      }
+    },
+    {
+      "name": "weight",
+      "type": "normal | medium | semibold | bold",
+      "default": "\"medium\"",
+      "description": {
+        "en": "Font weight",
+        "ru": "Насыщенность"
+      }
+    },
+    {
+      "name": "variant",
+      "type": "default | muted | subtle | strong | uppercase",
+      "default": "\"default\"",
+      "description": {
+        "en": "Visual tone",
+        "ru": "Визуальный тон"
+      }
+    },
+    {
+      "name": "status",
+      "type": "default | success | warning | error | info",
+      "default": "\"default\"",
+      "description": {
+        "en": "Status color",
+        "ru": "Цвет статуса"
+      }
+    },
+    {
+      "name": "required / optional",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Required / optional indicators",
+        "ru": "Индикаторы обязательности"
+      }
+    },
+    {
+      "name": "locale",
+      "type": "\"en\" | \"ru\"",
+      "description": {
+        "en": "Indicator localization",
+        "ru": "Локализация индикаторов"
+      },
+      "allowedValues": [
+        "en",
+        "ru"
+      ]
+    },
+    {
+      "name": "icon / endIcon / tooltip / badge / action / counter",
+      "type": "ReactNode",
+      "description": {
+        "en": "Composition slots (interactive outside <label>)",
+        "ru": "Слоты (интерактив вне <label>)"
+      }
+    },
+    {
+      "name": "orientation",
+      "type": "vertical | horizontal | inline",
+      "default": "\"vertical\"",
+      "description": {
+        "en": "Layout",
+        "ru": "Раскладка"
+      }
+    },
+    {
+      "name": "truncate / maxLines / visuallyHidden",
+      "type": "boolean / number",
+      "default": "false",
+      "description": {
+        "en": "Overflow and SR-only",
+        "ru": "Обрезка и SR-only"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "readOnly",
+      "type": "boolean",
+      "description": {
+        "en": "readOnly",
+        "ru": "readOnly"
+      },
+      "default": "false"
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "description": {
+        "en": "loading",
+        "ru": "loading"
+      },
+      "default": "false"
+    },
+    {
+      "name": "requiredIndicator",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "requiredIndicator",
+        "ru": "requiredIndicator"
+      }
+    },
+    {
+      "name": "optionalText",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "optionalText",
+        "ru": "optionalText"
+      }
+    },
+    {
+      "name": "indicatorPosition",
+      "type": "LabelIndicatorPosition",
+      "description": {
+        "en": "indicatorPosition",
+        "ru": "indicatorPosition"
+      },
+      "default": "\"end\""
+    },
+    {
+      "name": "hideRequiredIndicator",
+      "type": "boolean",
+      "description": {
+        "en": "hideRequiredIndicator",
+        "ru": "hideRequiredIndicator"
+      },
+      "default": "false"
+    },
+    {
+      "name": "description",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "description",
+        "ru": "description"
+      }
+    },
+    {
+      "name": "help",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "help",
+        "ru": "help"
+      }
+    },
+    {
+      "name": "statusIcon",
+      "type": "boolean | React.ReactNode",
+      "description": {
+        "en": "statusIcon",
+        "ru": "statusIcon"
+      }
+    },
+    {
+      "name": "startContent",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "startContent",
+        "ru": "startContent"
+      }
+    },
+    {
+      "name": "endContent",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "endContent",
+        "ru": "endContent"
+      }
+    },
+    {
+      "name": "align",
+      "type": "LabelAlign",
+      "description": {
+        "en": "align",
+        "ru": "align"
+      },
+      "default": "\"start\""
+    },
+    {
+      "name": "justify",
+      "type": "LabelJustify",
+      "description": {
+        "en": "justify",
+        "ru": "justify"
+      },
+      "default": "\"start\""
+    },
+    {
+      "name": "gap",
+      "type": "number | string",
+      "description": {
+        "en": "gap",
+        "ru": "gap"
+      }
+    },
+    {
+      "name": "fullWidth",
+      "type": "boolean",
+      "description": {
+        "en": "fullWidth",
+        "ru": "fullWidth"
+      },
+      "default": "false"
+    },
+    {
+      "name": "labelWidth",
+      "type": "number | string",
+      "description": {
+        "en": "labelWidth",
+        "ru": "labelWidth"
+      }
+    },
+    {
+      "name": "descriptionPosition",
+      "type": "\"below\" | \"end\"",
+      "description": {
+        "en": "descriptionPosition",
+        "ru": "descriptionPosition"
+      },
+      "allowedValues": [
+        "below",
+        "end"
+      ],
+      "default": "\"below\""
+    },
+    {
+      "name": "floating",
+      "type": "boolean",
+      "description": {
+        "en": "floating",
+        "ru": "floating"
+      },
+      "default": "false"
+    }
+  ],
+  "variants": [
+    {
+      "name": "orientation",
+      "values": [
+        "horizontal",
+        "vertical",
+        "inline"
+      ]
+    },
+    {
+      "name": "status",
+      "values": [
+        "default",
+        "success",
+        "warning",
+        "error",
+        "info"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "muted",
+        "subtle",
+        "strong",
+        "uppercase"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "2xl"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "loading",
+      "description": {
+        "en": "loading",
+        "ru": "loading"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "en": "The implementation uses animate-spin.",
+      "ru": "В реализации используется animate-spin."
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-label"
+  ],
+  "registryDependencies": [
+    "badge",
+    "tooltip"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add label"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Label, Input, Field, FieldLabel, FieldControl } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Field required>\n      <FieldLabel>Email</FieldLabel>\n      <FieldControl>\n        <Input type=\"email\" />\n      </FieldControl>\n    </Field>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Native / Radix label with htmlFor ↔ id",
+      "ru": "Нативный / Radix label: htmlFor ↔ id"
+    },
+    {
+      "en": "Field wires aria-describedby, aria-invalid, aria-required",
+      "ru": "Field связывает aria-describedby, aria-invalid, aria-required"
+    },
+    {
+      "en": "Required asterisk is visual only — set required on the control / Field",
+      "ru": "Звёздочка визуальна — required на контроле / Field"
+    },
+    {
+      "en": "Tooltip / action stay outside <label>",
+      "ru": "Tooltip / action вне <label>"
+    },
+    {
+      "en": "visuallyHidden for SR-only names",
+      "ru": "visuallyHidden для SR-only"
+    },
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/label",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/label"
+  }
+}

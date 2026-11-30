@@ -1,0 +1,89 @@
+{
+  "name": "context-menu",
+  "title": "Context Menu",
+  "description": {
+    "en": "Context Menu is a DSN UI component built on @radix-ui/react-context-menu.",
+    "ru": "Context Menu — компонент DSN UI на базе @radix-ui/react-context-menu."
+  },
+  "category": "overlay",
+  "keywords": [
+    "базе",
+    "built",
+    "checkbox",
+    "content",
+    "context",
+    "context-menu",
+    "dsn",
+    "group",
+    "item",
+    "label",
+    "menu",
+    "portal",
+    "radio",
+    "radix-ui",
+    "react-context-menu",
+    "separator",
+    "shortcut",
+    "sub",
+    "trigger"
+  ],
+  "exports": [
+    "ContextMenu",
+    "ContextMenuTrigger",
+    "ContextMenuContent",
+    "ContextMenuItem",
+    "ContextMenuCheckboxItem",
+    "ContextMenuRadioItem",
+    "ContextMenuLabel",
+    "ContextMenuSeparator",
+    "ContextMenuShortcut",
+    "ContextMenuGroup",
+    "ContextMenuPortal",
+    "ContextMenuSub",
+    "ContextMenuSubContent",
+    "ContextMenuSubTrigger",
+    "ContextMenuRadioGroup"
+  ],
+  "types": [],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-context-menu"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { ContextMenu } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <ContextMenu />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/context-menu.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/context-menu.json"
+  }
+}

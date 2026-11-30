@@ -1,0 +1,397 @@
+{
+  "name": "suggestion",
+  "title": "Suggestion",
+  "description": {
+    "en": "Suggestion is exported from @dsnewline/ui.",
+    "ru": "Suggestion экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "action",
+    "appearance",
+    "category",
+    "dsnewline",
+    "exported",
+    "item",
+    "layout",
+    "prompt",
+    "props",
+    "skeleton",
+    "suggestion",
+    "suggestions",
+    "variant"
+  ],
+  "exports": [
+    "Suggestions",
+    "Suggestion",
+    "SuggestionSkeleton",
+    "SuggestionCategory",
+    "suggestionPrompt"
+  ],
+  "types": [
+    "SuggestionItem",
+    "SuggestionsProps",
+    "SuggestionProps",
+    "SuggestionSkeletonProps",
+    "SuggestionCategoryProps",
+    "SuggestionsVariant",
+    "SuggestionsAppearance",
+    "SuggestionsLayout",
+    "SuggestionAction"
+  ],
+  "props": [
+    {
+      "name": "root",
+      "type": "React.ComponentProps<\"div\">",
+      "description": {
+        "en": "root",
+        "ru": "root"
+      },
+      "allowedValues": [
+        "div"
+      ]
+    },
+    {
+      "name": "title",
+      "type": "React.ComponentProps<\"div\">",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      },
+      "allowedValues": [
+        "div"
+      ]
+    },
+    {
+      "name": "viewport",
+      "type": "React.ComponentProps<\"div\">",
+      "description": {
+        "en": "viewport",
+        "ru": "viewport"
+      },
+      "allowedValues": [
+        "div"
+      ]
+    },
+    {
+      "name": "list",
+      "type": "React.ComponentProps<\"div\">",
+      "description": {
+        "en": "list",
+        "ru": "list"
+      },
+      "allowedValues": [
+        "div"
+      ]
+    },
+    {
+      "name": "category",
+      "type": "React.ComponentProps<\"div\">",
+      "description": {
+        "en": "category",
+        "ru": "category"
+      },
+      "allowedValues": [
+        "div"
+      ]
+    },
+    {
+      "name": "item",
+      "type": "Omit<React.ComponentProps<\"button\">, \"onClick\" | \"disabled\">",
+      "description": {
+        "en": "item",
+        "ru": "item"
+      },
+      "allowedValues": [
+        "button",
+        "onClick",
+        "disabled"
+      ]
+    },
+    {
+      "name": "icon",
+      "type": "React.ComponentProps<\"span\">",
+      "description": {
+        "en": "icon",
+        "ru": "icon"
+      },
+      "allowedValues": [
+        "span"
+      ]
+    },
+    {
+      "name": "body",
+      "type": "React.ComponentProps<\"span\">",
+      "description": {
+        "en": "body",
+        "ru": "body"
+      },
+      "allowedValues": [
+        "span"
+      ]
+    },
+    {
+      "name": "items",
+      "type": "SuggestionItem[]",
+      "description": {
+        "en": "items",
+        "ru": "items"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": {
+        "en": "Accessible name for the suggestion group.",
+        "ru": "Accessible name for the suggestion group."
+      }
+    },
+    {
+      "name": "variant",
+      "type": "SuggestionsVariant",
+      "description": {
+        "en": "`empty` = starter prompts; `chips` = post-answer follow-ups.",
+        "ru": "`empty` = starter prompts; `chips` = post-answer follow-ups."
+      },
+      "default": "\"chips\""
+    },
+    {
+      "name": "appearance",
+      "type": "SuggestionsAppearance",
+      "description": {
+        "en": "appearance",
+        "ru": "appearance"
+      },
+      "default": "\"chip\""
+    },
+    {
+      "name": "layout",
+      "type": "SuggestionsLayout",
+      "description": {
+        "en": "layout",
+        "ru": "layout"
+      }
+    },
+    {
+      "name": "groupByCategory",
+      "type": "boolean",
+      "description": {
+        "en": "Group items that share `category`.",
+        "ru": "Group items that share `category`."
+      },
+      "default": "false"
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "description": {
+        "en": "loading",
+        "ru": "loading"
+      },
+      "default": "false"
+    },
+    {
+      "name": "skeletonCount",
+      "type": "number",
+      "description": {
+        "en": "skeletonCount",
+        "ru": "skeletonCount"
+      },
+      "default": "4"
+    },
+    {
+      "name": "value",
+      "type": "string | null",
+      "description": {
+        "en": "Controlled selected item id.",
+        "ru": "Controlled selected item id."
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "string | null",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      }
+    },
+    {
+      "name": "onValueChange",
+      "type": "(id: string | null) => void",
+      "description": {
+        "en": "onValueChange",
+        "ru": "onValueChange"
+      }
+    },
+    {
+      "name": "onSelect",
+      "type": "(item: SuggestionItem) => void",
+      "description": {
+        "en": "Always fired with the full item when activated.",
+        "ru": "Always fired with the full item when activated."
+      }
+    },
+    {
+      "name": "onFill",
+      "type": "(prompt: string) => void",
+      "description": {
+        "en": "Fill Prompt Input text (`item.prompt ?? item.label`).",
+        "ru": "Fill Prompt Input text (`item.prompt ?? item.label`)."
+      }
+    },
+    {
+      "name": "onSend",
+      "type": "(item: SuggestionItem) => void",
+      "description": {
+        "en": "Send immediately (parent submits to the model).",
+        "ru": "Send immediately (parent submits to the model)."
+      }
+    },
+    {
+      "name": "action",
+      "type": "SuggestionAction",
+      "description": {
+        "en": "Default activation mode when both fill/send handlers exist. - `fill` → `onSelect` + `onFill` - `send` → `onSelect` + `onSend` - `select` → `onSelect` only",
+        "ru": "Default activation mode when both fill/send handlers exist. - `fill` → `onSelect` + `onFill` - `send` → `onSelect` + `onSend` - `select` → `onSelect` only"
+      },
+      "default": "\"fill\""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "slotProps",
+      "type": "SuggestionSlotProps",
+      "description": {
+        "en": "Optional native props for the structural slots.",
+        "ru": "Optional native props for the structural slots."
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "description",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "description",
+        "ru": "description"
+      }
+    },
+    {
+      "name": "prompt",
+      "type": "string",
+      "description": {
+        "en": "prompt",
+        "ru": "prompt"
+      }
+    },
+    {
+      "name": "selected",
+      "type": "boolean",
+      "description": {
+        "en": "selected",
+        "ru": "selected"
+      }
+    },
+    {
+      "name": "count",
+      "type": "number",
+      "description": {
+        "en": "count",
+        "ru": "count"
+      },
+      "default": "4"
+    }
+  ],
+  "variants": [
+    {
+      "name": "layout",
+      "values": [
+        "wrap",
+        "scroll",
+        "grid"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "empty",
+        "chips"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "loading",
+      "description": {
+        "en": "loading",
+        "ru": "loading"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Suggestion } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Suggestion items={[]} />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-busy, aria-hidden, aria-label, aria-pressed.",
+      "ru": "Разметка содержит aria-busy, aria-hidden, aria-label, aria-pressed."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/suggestion",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/suggestion"
+  }
+}

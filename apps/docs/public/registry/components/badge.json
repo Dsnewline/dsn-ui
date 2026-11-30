@@ -1,0 +1,218 @@
+{
+  "name": "badge",
+  "title": "Badge",
+  "description": {
+    "en": "Status / tag: variants, sizes, soft, loading, icons, removable.",
+    "ru": "Статус / тег: variants, sizes, soft, loading, иконки, removable."
+  },
+  "category": "general",
+  "keywords": [
+    "иконки",
+    "статус",
+    "тег",
+    "badge",
+    "general",
+    "icons",
+    "loading",
+    "props",
+    "removable",
+    "sizes",
+    "soft",
+    "status",
+    "tag",
+    "variants"
+  ],
+  "exports": [
+    "Badge",
+    "badgeVariants"
+  ],
+  "types": [
+    "BadgeProps"
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "\"default\" | \"secondary\" | \"outline\" | \"success\" | \"warning\" | \"destructive\" | \"info\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Color style",
+        "ru": "Цвет"
+      },
+      "allowedValues": [
+        "default",
+        "secondary",
+        "outline",
+        "success",
+        "warning",
+        "destructive",
+        "info"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "appearance",
+      "type": "\"solid\" | \"soft\"",
+      "default": "\"solid\"",
+      "description": {
+        "en": "Filled or tinted",
+        "ru": "Заливка или tint"
+      },
+      "allowedValues": [
+        "solid",
+        "soft"
+      ]
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Spinner instead of before",
+        "ru": "Спиннер вместо before"
+      }
+    },
+    {
+      "name": "dot",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Status dot",
+        "ru": "Точка статуса"
+      }
+    },
+    {
+      "name": "before",
+      "type": "ReactNode",
+      "description": {
+        "en": "Leading icon",
+        "ru": "Иконка слева"
+      }
+    },
+    {
+      "name": "after",
+      "type": "ReactNode",
+      "description": {
+        "en": "Trailing icon",
+        "ru": "Иконка справа"
+      }
+    },
+    {
+      "name": "onRemove",
+      "type": "() => void",
+      "description": {
+        "en": "Shows remove (X) control",
+        "ru": "Крестик удаления"
+      }
+    },
+    {
+      "name": "removeLabel",
+      "type": "string",
+      "default": "\"Remove\"",
+      "description": {
+        "en": "aria-label for remove",
+        "ru": "aria-label удаления"
+      }
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "description": {
+        "en": "Label",
+        "ru": "Текст"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "appearance",
+      "values": [
+        "solid",
+        "soft"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "secondary",
+        "outline",
+        "success",
+        "warning",
+        "destructive",
+        "info"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "loading",
+      "description": {
+        "en": "Spinner instead of before",
+        "ru": "Спиннер вместо before"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "class-variance-authority"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add badge"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Badge } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Badge variant=\"success\">Online</Badge>\n      <Badge loading appearance=\"soft\">Syncing</Badge>\n    </>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Decorative by default — pair with text context",
+      "ru": "Декоративный — рядом должен быть текст"
+    },
+    {
+      "en": "Remove button needs removeLabel / aria-label",
+      "ru": "Кнопка удаления — removeLabel / aria-label"
+    },
+    {
+      "en": "loading → consider aria-busy on parent",
+      "ru": "loading → aria-busy на родителе"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/badge",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/badge"
+  }
+}

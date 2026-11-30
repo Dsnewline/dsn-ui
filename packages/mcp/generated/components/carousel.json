@@ -1,0 +1,330 @@
+{
+  "name": "carousel",
+  "title": "Carousel",
+  "description": {
+    "en": "Embla-powered carousel — cards, gallery, autoplay, coverflow, marquee, stories.",
+    "ru": "Карусель на Embla — карточки, галерея, autoplay, coverflow, marquee, stories."
+  },
+  "category": "data-display",
+  "keywords": [
+    "галерея",
+    "карточки",
+    "карусель",
+    "animation",
+    "api",
+    "arrows",
+    "autoplay",
+    "breakpoint",
+    "button",
+    "cards",
+    "carousel",
+    "content",
+    "coverflow",
+    "embla",
+    "embla-powered",
+    "gallery",
+    "indicator",
+    "indicators",
+    "item",
+    "marquee",
+    "next",
+    "orientation",
+    "previous",
+    "props",
+    "stories",
+    "thumbnails",
+    "variant"
+  ],
+  "exports": [
+    "Carousel",
+    "CarouselContent",
+    "CarouselItem",
+    "CarouselPrevious",
+    "CarouselNext",
+    "CarouselIndicators",
+    "CarouselThumbnails"
+  ],
+  "types": [
+    "CarouselProps",
+    "CarouselContentProps",
+    "CarouselItemProps",
+    "CarouselButtonProps",
+    "CarouselIndicatorsProps",
+    "CarouselThumbnailsProps",
+    "CarouselApi",
+    "CarouselOrientation",
+    "CarouselAnimation",
+    "CarouselArrows",
+    "CarouselIndicatorVariant",
+    "CarouselBreakpoint"
+  ],
+  "props": [
+    {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "default": "\"horizontal\"",
+      "description": {
+        "en": "Scroll axis",
+        "ru": "Ось прокрутки"
+      },
+      "allowedValues": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "name": "animation",
+      "type": "\"slide\" | \"fade\" | \"scale\" | \"spring\" | \"coverflow\" | \"stack\" | \"marquee\" | \"none\"",
+      "default": "\"slide\"",
+      "description": {
+        "en": "Motion style",
+        "ru": "Стиль анимации"
+      },
+      "allowedValues": [
+        "slide",
+        "fade",
+        "scale",
+        "spring",
+        "coverflow",
+        "stack",
+        "marquee",
+        "none"
+      ]
+    },
+    {
+      "name": "arrows",
+      "type": "\"always\" | \"hover\" | \"never\"",
+      "default": "\"hover\"",
+      "description": {
+        "en": "Arrow visibility",
+        "ru": "Видимость стрелок"
+      },
+      "allowedValues": [
+        "always",
+        "hover",
+        "never"
+      ]
+    },
+    {
+      "name": "slidesPerView / slidesPerScroll",
+      "type": "number",
+      "default": "1",
+      "description": {
+        "en": "Visible / scrolled slides",
+        "ru": "Видимые / шаг"
+      }
+    },
+    {
+      "name": "gap",
+      "type": "number",
+      "default": "12",
+      "description": {
+        "en": "Gap between slides (px)",
+        "ru": "Отступ между слайдами"
+      }
+    },
+    {
+      "name": "loop",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Infinite loop",
+        "ru": "Бесконечный цикл"
+      }
+    },
+    {
+      "name": "autoplay / autoplayDelay",
+      "type": "boolean / number",
+      "default": "false / 4000",
+      "description": {
+        "en": "Auto advance",
+        "ru": "Автопереключение"
+      }
+    },
+    {
+      "name": "pauseOnHover / pauseOnFocus",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Pause autoplay",
+        "ru": "Пауза autoplay"
+      }
+    },
+    {
+      "name": "draggable / swipe",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Pointer / touch drag",
+        "ru": "Drag / swipe"
+      }
+    },
+    {
+      "name": "centered",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Center active slide",
+        "ru": "Центрировать активный"
+      }
+    },
+    {
+      "name": "breakpoints",
+      "type": "Record<number, Breakpoint>",
+      "description": {
+        "en": "Responsive overrides",
+        "ru": "Адаптивные настройки"
+      }
+    },
+    {
+      "name": "CarouselIndicators.variant",
+      "type": "\"dots\" | \"lines\" | \"numbers\" | \"progress\"",
+      "default": "\"dots\"",
+      "description": {
+        "en": "Indicator style",
+        "ru": "Стиль индикаторов"
+      },
+      "allowedValues": [
+        "dots",
+        "lines",
+        "numbers",
+        "progress"
+      ]
+    },
+    {
+      "name": "CarouselThumbnails",
+      "type": "component",
+      "description": {
+        "en": "Thumbnail strip",
+        "ru": "Миниатюры"
+      }
+    },
+    {
+      "name": "indicators",
+      "type": "Exclude<CarouselIndicatorVariant, \"thumbnails\"> | \"none\"",
+      "description": {
+        "en": "Preferred default indicator style for demos; render <CarouselIndicators /> yourself.",
+        "ru": "Preferred default indicator style for demos; render <CarouselIndicators /> yourself."
+      },
+      "allowedValues": [
+        "thumbnails",
+        "none"
+      ],
+      "default": "\"dots\""
+    },
+    {
+      "name": "opts",
+      "type": "Parameters<typeof useEmblaCarousel>[0]",
+      "description": {
+        "en": "opts",
+        "ru": "opts"
+      }
+    },
+    {
+      "name": "setApi",
+      "type": "(api: CarouselApi) => void",
+      "description": {
+        "en": "setApi",
+        "ru": "setApi"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "animation",
+      "values": [
+        "slide",
+        "fade",
+        "scale",
+        "spring",
+        "coverflow",
+        "stack",
+        "marquee",
+        "none"
+      ]
+    },
+    {
+      "name": "arrows",
+      "values": [
+        "always",
+        "hover",
+        "never"
+      ]
+    },
+    {
+      "name": "indicator",
+      "values": [
+        "dots",
+        "lines",
+        "numbers",
+        "progress",
+        "thumbnails",
+        "none"
+      ]
+    },
+    {
+      "name": "orientation",
+      "values": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "dots",
+        "lines",
+        "numbers",
+        "progress"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "embla-carousel-autoplay",
+    "embla-carousel-react"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add carousel"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import {\n  Carousel,\n  CarouselContent,\n  CarouselItem,\n  CarouselPrevious,\n  CarouselNext,\n  CarouselIndicators,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Carousel loop arrows=\"hover\">\n      <CarouselContent>\n        <CarouselItem>One</CarouselItem>\n        <CarouselItem>Two</CarouselItem>\n      </CarouselContent>\n      <CarouselPrevious />\n      <CarouselNext />\n      <CarouselIndicators />\n    </Carousel>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "region + slide roles / keyboard arrows",
+      "ru": "region + роли слайдов / стрелки клавиатуры"
+    },
+    {
+      "en": "Autoplay pauses on hover/focus and can be stopped",
+      "ru": "Autoplay паузится и останавливается"
+    },
+    {
+      "en": "prefers-reduced-motion softens transitions",
+      "ru": "prefers-reduced-motion смягчает анимации"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/carousel",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/carousel"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "task",
+  "title": "Task",
+  "description": {
+    "en": "Task is exported from @dsnewline/ui.",
+    "ru": "Task экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "dsnewline",
+    "exported",
+    "item",
+    "task"
+  ],
+  "exports": [
+    "Task",
+    "TaskItem"
+  ],
+  "types": [],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "disclosure"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Task } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Task />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/task",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/task"
+  }
+}

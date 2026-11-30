@@ -1,0 +1,46 @@
+{
+  "name": "@dsnewline/hooks",
+  "version": "0.1.0",
+  "description": "React hooks for DSN UI",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run --passWithNoTests",
+    "clean": "rimraf dist"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@dsnewline/eslint-config": "workspace:*",
+    "@dsnewline/typescript-config": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.2.5",
+    "eslint": "^9.39.1",
+    "jsdom": "^27.4.0",
+    "react": "^19.3.1",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

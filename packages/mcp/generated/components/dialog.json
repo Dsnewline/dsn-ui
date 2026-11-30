@@ -1,0 +1,264 @@
+{
+  "name": "dialog",
+  "title": "Dialog",
+  "description": {
+    "en": "Dialog / sheet / window: sides, overlay, scroll, drag, stack, native.",
+    "ru": "Диалог / sheet / окно: стороны, оверлей, скролл, drag, стек, native."
+  },
+  "category": "overlay",
+  "keywords": [
+    "диалог",
+    "оверлей",
+    "окно",
+    "скролл",
+    "стек",
+    "стороны",
+    "base",
+    "close",
+    "content",
+    "description",
+    "dialog",
+    "drag",
+    "footer",
+    "header",
+    "native",
+    "overlay",
+    "portal",
+    "scroll",
+    "sheet",
+    "side",
+    "sides",
+    "size",
+    "stack",
+    "title",
+    "trigger",
+    "variant",
+    "window"
+  ],
+  "exports": [
+    "Dialog",
+    "DialogTrigger",
+    "DialogContent",
+    "DialogContentBase",
+    "DialogHeader",
+    "DialogFooter",
+    "DialogTitle",
+    "DialogDescription",
+    "DialogClose",
+    "DialogPortal",
+    "DialogOverlay",
+    "NativeDialog"
+  ],
+  "types": [
+    "DialogSide",
+    "DialogSize",
+    "NativeDialogVariant"
+  ],
+  "props": [
+    {
+      "name": "modal",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "false = stack windows",
+        "ru": "false = стек окон"
+      }
+    },
+    {
+      "name": "side",
+      "type": "\"center\" | \"left\" | \"right\" | \"top\" | \"bottom\"",
+      "default": "\"center\"",
+      "description": {
+        "en": "Placement + animation",
+        "ru": "Позиция + анимация"
+      },
+      "allowedValues": [
+        "center",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\" | \"xl\" | \"full\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Width for center dialogs",
+        "ru": "Ширина для center"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg",
+        "xl",
+        "full"
+      ]
+    },
+    {
+      "name": "overlay",
+      "type": "boolean",
+      "description": {
+        "en": "Dim overlay (default: center only)",
+        "ru": "Оверлей (по умолч. у center)"
+      }
+    },
+    {
+      "name": "inset",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Edge padding for sides",
+        "ru": "Отступы у боковых"
+      }
+    },
+    {
+      "name": "compact",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Less padding",
+        "ru": "Меньше отступы"
+      }
+    },
+    {
+      "name": "scrollable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Inner scroll",
+        "ru": "Внутренний скролл"
+      }
+    },
+    {
+      "name": "draggable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Drag window",
+        "ru": "Перетаскивание"
+      }
+    },
+    {
+      "name": "showClose",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Close button",
+        "ru": "Кнопка закрытия"
+      }
+    },
+    {
+      "name": "dismissible",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "false = no X / Esc / outside click",
+        "ru": "false = нет X / Esc / клика снаружи"
+      }
+    },
+    {
+      "name": "variant (NativeDialog)",
+      "type": "\"default\" | \"alert\" | \"confirm\" | \"error\" | \"loading\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Preset: alert / confirm / error / preloader",
+        "ru": "Пресет: alert / confirm / error / preloader"
+      },
+      "allowedValues": [
+        "default",
+        "alert",
+        "confirm",
+        "error",
+        "loading"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "name": "dialog",
+      "values": [
+        "default",
+        "alert",
+        "confirm",
+        "error",
+        "loading"
+      ]
+    },
+    {
+      "name": "side",
+      "values": [
+        "center",
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "full"
+  ],
+  "states": [],
+  "animations": [
+    {
+      "en": "center: scale",
+      "ru": "center: scale"
+    },
+    {
+      "en": "left/right/top/bottom: slide",
+      "ru": "left/right/top/bottom: slide"
+    },
+    {
+      "en": "overlay: fade",
+      "ru": "оверлей: fade"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-dialog"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add dialog"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Button, Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Dialog>\n      <DialogTrigger asChild>\n        <Button>Open</Button>\n      </DialogTrigger>\n      <DialogContent side=\"right\">\n        <DialogHeader>\n          <DialogTitle>Panel</DialogTitle>\n        </DialogHeader>\n      </DialogContent>\n    </Dialog>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "Title required for screen readers",
+      "ru": "DialogTitle обязателен"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/dialog",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/dialog"
+  }
+}

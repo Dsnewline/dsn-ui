@@ -1,0 +1,284 @@
+{
+  "name": "test-results",
+  "title": "Test Results",
+  "description": {
+    "en": "Test Results is exported from @dsnewline/ui.",
+    "ru": "Test Results экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "dsnewline",
+    "error",
+    "exported",
+    "group",
+    "props",
+    "result",
+    "results",
+    "size",
+    "status",
+    "test",
+    "test-results",
+    "variant"
+  ],
+  "exports": [
+    "TestResults",
+    "TestGroup",
+    "TestResult",
+    "TestError"
+  ],
+  "types": [
+    "TestStatus",
+    "TestVariant",
+    "TestSize",
+    "TestResultsProps",
+    "TestGroupProps",
+    "TestResultProps"
+  ],
+  "props": [
+    {
+      "name": "title",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      }
+    },
+    {
+      "name": "summary",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "summary",
+        "ru": "summary"
+      }
+    },
+    {
+      "name": "status",
+      "type": "TestStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"passed\""
+    },
+    {
+      "name": "passed",
+      "type": "number",
+      "description": {
+        "en": "passed",
+        "ru": "passed"
+      }
+    },
+    {
+      "name": "failed",
+      "type": "number",
+      "description": {
+        "en": "failed",
+        "ru": "failed"
+      }
+    },
+    {
+      "name": "skipped",
+      "type": "number",
+      "description": {
+        "en": "skipped",
+        "ru": "skipped"
+      }
+    },
+    {
+      "name": "duration",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "duration",
+        "ru": "duration"
+      }
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "true"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "description": {
+        "en": "collapsible",
+        "ru": "collapsible"
+      },
+      "default": "true"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "size",
+      "type": "TestSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "TestVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "name",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "label",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "label",
+        "ru": "label"
+      }
+    },
+    {
+      "name": "error",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "error",
+        "ru": "error"
+      }
+    },
+    {
+      "name": "stack",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "stack",
+        "ru": "stack"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "status",
+      "values": [
+        "pending",
+        "running",
+        "passed",
+        "failed",
+        "skipped"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "minimal",
+        "timeline",
+        "card"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { TestResults } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <TestResults />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-controls, aria-expanded, aria-hidden, aria-labelledby.",
+      "ru": "Разметка содержит aria-controls, aria-expanded, aria-hidden, aria-labelledby."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/test-results",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/test-results"
+  }
+}

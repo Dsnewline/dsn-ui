@@ -1,0 +1,378 @@
+{
+  "name": "skeleton",
+  "title": "Skeleton",
+  "description": {
+    "en": "Universal loading placeholder with primitives, templates and synced animations.",
+    "ru": "Универсальный плейсхолдер загрузки: примитивы, шаблоны и синхронные анимации."
+  },
+  "category": "general",
+  "keywords": [
+    "анимации",
+    "загрузки",
+    "плейсхолдер",
+    "примитивы",
+    "синхронные",
+    "универсальный",
+    "шаблоны",
+    "animation",
+    "animations",
+    "article",
+    "avatar",
+    "badge",
+    "button",
+    "calendar",
+    "card",
+    "carousel",
+    "chart",
+    "chat",
+    "dashboard",
+    "file",
+    "form",
+    "gallery",
+    "general",
+    "group",
+    "heading",
+    "icon",
+    "image",
+    "input",
+    "list",
+    "loading",
+    "message",
+    "navbar",
+    "notification",
+    "page",
+    "placeholder",
+    "post",
+    "primitives",
+    "product",
+    "profile",
+    "props",
+    "settings",
+    "sidebar",
+    "size",
+    "skeleton",
+    "synced",
+    "table",
+    "templates",
+    "text",
+    "universal",
+    "variant"
+  ],
+  "exports": [
+    "Skeleton",
+    "SkeletonText",
+    "SkeletonHeading",
+    "SkeletonAvatar",
+    "SkeletonImage",
+    "SkeletonButton",
+    "SkeletonInput",
+    "SkeletonBadge",
+    "SkeletonIcon",
+    "SkeletonGroup",
+    "SkeletonCard",
+    "SkeletonProfile",
+    "SkeletonTable",
+    "SkeletonList",
+    "SkeletonChat",
+    "SkeletonMessage",
+    "SkeletonPost",
+    "SkeletonArticle",
+    "SkeletonProduct",
+    "SkeletonGallery",
+    "SkeletonCarousel",
+    "SkeletonForm",
+    "SkeletonSettings",
+    "SkeletonSidebar",
+    "SkeletonNavbar",
+    "SkeletonDashboard",
+    "SkeletonChart",
+    "SkeletonCalendar",
+    "SkeletonFile",
+    "SkeletonNotification",
+    "SkeletonPage"
+  ],
+  "types": [
+    "SkeletonProps",
+    "SkeletonTextProps",
+    "SkeletonHeadingProps",
+    "SkeletonImageProps",
+    "SkeletonGroupProps",
+    "SkeletonCardProps",
+    "SkeletonTableProps",
+    "SkeletonListProps",
+    "SkeletonChatProps",
+    "SkeletonMessageProps",
+    "SkeletonGalleryProps",
+    "SkeletonCarouselProps",
+    "SkeletonFormProps",
+    "SkeletonSidebarProps",
+    "SkeletonChartProps",
+    "SkeletonNotificationProps",
+    "SkeletonAnimation",
+    "SkeletonVariant",
+    "SkeletonSize"
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "\"rectangle\" | \"rounded\" | \"circle\" | \"text\"",
+      "default": "\"rounded\"",
+      "description": {
+        "en": "Shape",
+        "ru": "Форма"
+      },
+      "allowedValues": [
+        "rectangle",
+        "rounded",
+        "circle",
+        "text"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Preset size",
+        "ru": "Пресет размера"
+      },
+      "allowedValues": [
+        "xs",
+        "sm",
+        "md",
+        "lg",
+        "xl",
+        "2xl"
+      ]
+    },
+    {
+      "name": "animation",
+      "type": "\"pulse\" | \"shimmer\" | \"wave\" | \"fade\" | \"breathing\" | \"none\"",
+      "default": "\"pulse\"",
+      "description": {
+        "en": "CSS animation",
+        "ru": "CSS-анимация"
+      },
+      "allowedValues": [
+        "pulse",
+        "shimmer",
+        "wave",
+        "fade",
+        "breathing",
+        "none"
+      ]
+    },
+    {
+      "name": "width / height / minWidth / maxWidth",
+      "type": "number | string",
+      "default": "level <= 2 ? \"55%\" : \"40%\"",
+      "description": {
+        "en": "Box size",
+        "ru": "Размеры блока"
+      }
+    },
+    {
+      "name": "radius / aspectRatio",
+      "type": "number | string",
+      "default": "\"var(--radius-md, 0.5rem)\"",
+      "description": {
+        "en": "Radius and ratio",
+        "ru": "Радиус и пропорции"
+      }
+    },
+    {
+      "name": "duration / delay / intensity",
+      "type": "number | string / number",
+      "description": {
+        "en": "Motion tuning",
+        "ru": "Настройка анимации"
+      }
+    },
+    {
+      "name": "SkeletonText.lines / lineHeight / lastLineWidth",
+      "type": "number / size / size",
+      "default": "3",
+      "description": {
+        "en": "Text lines",
+        "ru": "Строки текста"
+      }
+    },
+    {
+      "name": "count / rows / columns / gap",
+      "type": "number",
+      "default": "4",
+      "description": {
+        "en": "Template density",
+        "ru": "Плотность шаблонов"
+      }
+    },
+    {
+      "name": "loading / children",
+      "type": "boolean / ReactNode",
+      "default": "true",
+      "description": {
+        "en": "Show children when loaded",
+        "ru": "Показать children после загрузки"
+      }
+    },
+    {
+      "name": "SkeletonGroup.animation",
+      "type": "SkeletonAnimation",
+      "default": "\"wave\"",
+      "description": {
+        "en": "Synced animation for children",
+        "ru": "Синхронная анимация детей"
+      }
+    },
+    {
+      "name": "level",
+      "type": "1 | 2 | 3 | 4 | 5 | 6",
+      "description": {
+        "en": "level",
+        "ru": "level"
+      },
+      "default": "2"
+    },
+    {
+      "name": "withImage",
+      "type": "boolean",
+      "description": {
+        "en": "withImage",
+        "ru": "withImage"
+      },
+      "default": "true"
+    },
+    {
+      "name": "withAvatar",
+      "type": "boolean",
+      "description": {
+        "en": "withAvatar",
+        "ru": "withAvatar"
+      },
+      "default": "false"
+    },
+    {
+      "name": "side",
+      "type": "\"in\" | \"out\"",
+      "description": {
+        "en": "side",
+        "ru": "side"
+      },
+      "allowedValues": [
+        "in",
+        "out"
+      ],
+      "default": "\"in\""
+    },
+    {
+      "name": "fields",
+      "type": "number",
+      "description": {
+        "en": "fields",
+        "ru": "fields"
+      },
+      "default": "4"
+    },
+    {
+      "name": "items",
+      "type": "number",
+      "description": {
+        "en": "items",
+        "ru": "items"
+      },
+      "default": "7"
+    },
+    {
+      "name": "type",
+      "type": "\"bar\" | \"line\" | \"pie\"",
+      "description": {
+        "en": "type",
+        "ru": "type"
+      },
+      "allowedValues": [
+        "bar",
+        "line",
+        "pie"
+      ],
+      "default": "\"bar\""
+    }
+  ],
+  "variants": [
+    {
+      "name": "animation",
+      "values": [
+        "pulse",
+        "shimmer",
+        "wave",
+        "fade",
+        "breathing",
+        "none"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "rectangle",
+        "rounded",
+        "circle",
+        "text"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "2xl"
+  ],
+  "states": [
+    {
+      "name": "loading"
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add skeleton"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { SkeletonCard, SkeletonGroup, SkeletonText } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <SkeletonGroup animation=\"wave\">\n      <SkeletonCard />\n      <SkeletonText lines={3} />\n    </SkeletonGroup>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Decorative placeholders use aria-hidden",
+      "ru": "Плейсхолдеры с aria-hidden"
+    },
+    {
+      "en": "Respects prefers-reduced-motion",
+      "ru": "Учитывает prefers-reduced-motion"
+    },
+    {
+      "en": "Pair with live region / status text when announcing load state",
+      "ru": "Для статуса загрузки добавляйте live region рядом"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/skeleton",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/skeleton"
+  }
+}

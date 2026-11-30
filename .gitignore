@@ -1,0 +1,48 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build
+dist
+build
+.next
+out
+.turbo
+storybook-static
+*.tsbuildinfo
+
+# Test / coverage
+coverage
+playwright-report
+test-results
+.nyc_output
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs / cache
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.eslintcache
+.cache
+.parcel-cache
+
+# Misc
+*.local
+.vercel
+tmp
+temp
+temp-clone

@@ -1,0 +1,466 @@
+@import "tailwindcss";
+@import "@dsnewline/tokens/tokens.css";
+/* Monorepo: import source CSS so Turbopack does not race tsup --clean on dist/styles.css */
+@import "../../../packages/ui/src/styles.css";
+
+/* Scan UI package so CVA classes (bg-primary, etc.) are generated */
+@source "../../../packages/ui/src/**/*.{ts,tsx}";
+@source "../../../packages/flags/src/**/*.{ts,tsx}";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  html,
+  body {
+    @apply text-foreground antialiased;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  body {
+    background: var(--docs-canvas);
+    font-family: var(--font-sans);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-normal);
+  }
+
+  ::selection {
+    background: color-mix(in oklch, var(--foreground) 16%, transparent);
+  }
+}
+
+/* Theme switch — circular view transition from toggle click */
+@supports (view-transition-name: none) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  ::view-transition-old(root) {
+    z-index: 1;
+  }
+
+  ::view-transition-new(root) {
+    z-index: 9999;
+    animation: dsn-theme-reveal 420ms var(--ease-standard) both;
+  }
+
+  @keyframes dsn-theme-reveal {
+    from {
+      clip-path: circle(0px at var(--dsn-theme-x, 50%) var(--dsn-theme-y, 50%));
+    }
+    to {
+      clip-path: circle(var(--dsn-theme-r, 100%) at var(--dsn-theme-x, 50%) var(--dsn-theme-y, 50%));
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+}
+
+/* Clip children (incl. scrollbar) to panel radius */
+.dsn-panel {
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Terminal / code blocks — always dark, kill Shiki inline light backgrounds */
+.dsn-codeblock {
+  background: var(--docs-code) !important;
+  color: var(--docs-code-foreground) !important;
+}
+
+.dsn-codeblock pre,
+.dsn-codeblock code,
+.dsn-codeblock .shiki,
+.dsn-codeblock .shiki span {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.dsn-codeblock pre {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: var(--font-mono) !important;
+}
+
+.dsn-codeblock .shiki {
+  color: var(--docs-code-foreground) !important;
+}
+
+/* Docs sidebar search — Input sits flush in the sticky chrome */
+.dsn-docs-sidebar-search .dsn-input-root,
+.dsn-docs-sidebar-search [data-slot="input-root"] {
+  width: 100%;
+}
+.dsn-docs-sidebar-search .dsn-input,
+.dsn-docs-sidebar-search [data-slot="input"] {
+  background: color-mix(in oklab, var(--muted) 55%, transparent);
+  box-shadow: none;
+}
+.dsn-docs-sidebar-search .dsn-input:focus,
+.dsn-docs-sidebar-search .dsn-input:focus-visible,
+.dsn-docs-sidebar-search [data-slot="input"]:focus,
+.dsn-docs-sidebar-search [data-slot="input"]:focus-visible {
+  background: var(--card);
+  border-color: var(--ring);
+}
+
+/* Docs nav tree — rail + elbows, no left active border */
+.dsn-docs-tree {
+  --dsn-tree-rail: color-mix(in oklab, var(--border) 88%, var(--muted-foreground));
+  --dsn-tree-gap: 0.85rem;
+  --dsn-tree-row: 2.125rem;
+}
+
+.dsn-docs-tree-root-dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--muted-foreground) 55%, transparent);
+  background: transparent;
+  flex-shrink: 0;
+}
+
+.dsn-docs-tree-branch[data-open] .dsn-docs-tree-root-dot {
+  background: color-mix(in oklab, var(--muted-foreground) 35%, transparent);
+  border-color: color-mix(in oklab, var(--muted-foreground) 70%, transparent);
+}
+
+.dsn-docs-tree-list {
+  position: relative;
+  margin: 0.2rem 0 0.4rem;
+  padding: 0 0 0 calc(var(--dsn-tree-gap) + 0.65rem);
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.dsn-docs-tree-item {
+  position: relative;
+  min-height: var(--dsn-tree-row);
+}
+
+.dsn-docs-tree-guide {
+  position: absolute;
+  left: calc(var(--dsn-tree-gap) * -1 + 0.05rem);
+  top: 0;
+  bottom: 0;
+  width: 1rem;
+  pointer-events: none;
+}
+
+/* vertical rail */
+.dsn-docs-tree-guide::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--dsn-tree-rail);
+}
+
+/* elbow to the node */
+.dsn-docs-tree-guide::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(var(--dsn-tree-row) / 2);
+  width: 0.95rem;
+  height: 1px;
+  background: var(--dsn-tree-rail);
+  transform: translateY(-50%);
+}
+
+.dsn-docs-tree-item:first-child .dsn-docs-tree-guide::before {
+  top: calc(var(--dsn-tree-row) / 2);
+}
+
+.dsn-docs-tree-item[data-last] .dsn-docs-tree-guide::before {
+  bottom: calc(100% - (var(--dsn-tree-row) / 2));
+}
+
+.dsn-docs-tree-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: var(--dsn-tree-row);
+  margin-inline-start: 0.2rem;
+  padding: 0 0.65rem 0 0.55rem;
+  border-radius: 0.5rem;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.dsn-docs-tree-link:hover {
+  color: var(--foreground);
+  background: color-mix(in oklab, var(--accent) 70%, transparent);
+}
+
+.dsn-docs-tree-link:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.dsn-docs-tree-link.is-disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  background: transparent;
+}
+
+.dsn-docs-tree-node {
+  width: 0.4375rem;
+  height: 0.4375rem;
+  margin-inline: 0.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--dsn-tree-rail);
+  background: var(--docs-sidebar, var(--background));
+  flex-shrink: 0;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    transform 140ms ease;
+}
+
+.dsn-docs-tree-link.is-active {
+  color: var(--foreground);
+  font-weight: 550;
+  background: color-mix(in oklab, var(--accent) 88%, transparent);
+}
+
+.dsn-docs-tree-link.is-active .dsn-docs-tree-node {
+  background: var(--foreground);
+  border-color: var(--foreground);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--foreground) 14%, transparent);
+  transform: scale(1.08);
+}
+
+.dsn-docs-tree-item[data-active] .dsn-docs-tree-guide::after {
+  background: color-mix(in oklab, var(--foreground) 55%, var(--dsn-tree-rail));
+}
+
+/*
+ * Hover fade scrollbars.
+ * Animate only alpha of muted-foreground — never keyword `transparent`
+ * (Chromium interpolates transparent as black → flash in dark theme).
+ */
+.dsn-scroll {
+  --dsn-scroll-a: 0;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: oklch(from var(--muted-foreground) l c h / var(--dsn-scroll-a)) transparent;
+  transition: scrollbar-color 180ms ease;
+}
+
+.dsn-scroll:hover,
+.dsn-scroll:focus-within {
+  --dsn-scroll-a: 0.45;
+}
+
+.dsn-scroll::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.dsn-scroll::-webkit-scrollbar-button,
+.dsn-scroll::-webkit-scrollbar-button:start:decrement,
+.dsn-scroll::-webkit-scrollbar-button:end:increment,
+.dsn-scroll::-webkit-scrollbar-button:vertical:start:decrement,
+.dsn-scroll::-webkit-scrollbar-button:vertical:end:increment,
+.dsn-scroll::-webkit-scrollbar-button:horizontal:start:decrement,
+.dsn-scroll::-webkit-scrollbar-button:horizontal:end:increment {
+  display: block;
+  width: 0;
+  height: 0;
+  background: transparent;
+  border: 0;
+}
+
+.dsn-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.dsn-scroll::-webkit-scrollbar-track {
+  background: transparent;
+  margin-block: 6px;
+  margin-inline: 2px;
+}
+
+.dsn-scroll::-webkit-scrollbar-thumb {
+  background-color: oklch(from var(--muted-foreground) l c h / var(--dsn-scroll-a));
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 180ms ease;
+}
+
+.dsn-scroll:hover::-webkit-scrollbar-thumb,
+.dsn-scroll:focus-within::-webkit-scrollbar-thumb {
+  --dsn-scroll-a: 0.45;
+}
+
+.dsn-scroll::-webkit-scrollbar-thumb:hover,
+.dsn-scroll::-webkit-scrollbar-thumb:active {
+  background-color: oklch(from var(--muted-foreground) l c h / 0.62);
+}
+
+/* Kill native arrow buttons everywhere in docs */
+*::-webkit-scrollbar-button {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+/* Subtle grid atmosphere — not flat */
+.dsn-grid-bg {
+  background-image:
+    linear-gradient(to right, color-mix(in oklch, var(--border) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklch, var(--border) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 20%, transparent 75%);
+}
+
+.dsn-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+.prose-dsn h1 {
+  font-size: 1.625rem;
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-tight);
+  line-height: var(--line-height-tight);
+  margin-bottom: 0.5rem;
+}
+
+.prose-dsn h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-tight);
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  scroll-margin-top: 5rem;
+}
+
+.prose-dsn h3 {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  scroll-margin-top: 6rem;
+}
+
+.prose-dsn p {
+  color: var(--muted-foreground);
+  margin-bottom: 1rem;
+}
+
+.prose-dsn ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--muted-foreground);
+}
+
+.prose-dsn code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--muted);
+  padding: 0.15rem 0.35rem;
+  border-radius: var(--radius-sm);
+}
+
+.prose-dsn a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Component preview canvas (VKUI-like dotted grid) */
+.dsn-preview-grid {
+  background-color: var(--docs-preview, var(--background));
+  background-image: radial-gradient(
+    color-mix(in oklch, var(--foreground) 12%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 16px 16px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

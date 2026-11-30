@@ -1,0 +1,112 @@
+{
+  "name": "collapsible",
+  "title": "Collapsible",
+  "description": {
+    "en": "Collapsible is exported from @dsnewline/ui.",
+    "ru": "Collapsible экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "collapsible",
+    "content",
+    "dsnewline",
+    "exported",
+    "trigger"
+  ],
+  "exports": [
+    "Collapsible",
+    "CollapsibleTrigger",
+    "CollapsibleContent"
+  ],
+  "types": [],
+  "props": [
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Collapsible } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Collapsible />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-controls, aria-expanded.",
+      "ru": "Разметка содержит aria-controls, aria-expanded."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/collapsible.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/collapsible.json"
+  }
+}

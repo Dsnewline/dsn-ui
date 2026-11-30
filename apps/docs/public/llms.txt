@@ -1,0 +1,149 @@
+# DSN UI
+> A React component library and design system by DSNewLine. Import components from @dsnewline/ui and use the design tokens.
+Do not invent components or props. Check the registry or MCP.
+## Docs
+- [Introduction](https://ui.dsnewline.ru/en/docs/introduction): DSN UI (DSNewLine UI) is a production-oriented React component library for SaaS, CRM, admin panels, messengers, and internal tools. It ships as npm packages and
+- [Installation](https://ui.dsnewline.ru/en/docs/installation): A CSS pipeline that can import package CSS (Next, Vite, etc.)
+- [Quick Start](https://ui.dsnewline.ru/en/docs/quick-start): Next: open any component page in the sidebar for API tables and live previews.
+- [CLI](https://ui.dsnewline.ru/en/docs/cli): dsn-ui copies component source into your app (shadcn-style) so you own the code. Use it with or instead of the npm package.
+- [Accessibility](https://ui.dsnewline.ru/en/docs/accessibility): DSN UI builds interactive surfaces on Radix primitives and keeps focus, labels, and keyboard paths first-class.
+- [Changelog](https://ui.dsnewline.ru/en/docs/changelog): Label: sizes, weight, variants, status, required/optional (en/ru), composition slots
+- [Button](https://ui.dsnewline.ru/en/docs/components/button): Button
+- [Input](https://ui.dsnewline.ru/en/docs/components/input): Input
+- [Label](https://ui.dsnewline.ru/en/docs/components/label): Label
+- [Textarea](https://ui.dsnewline.ru/en/docs/components/textarea): Textarea
+- [Checkbox](https://ui.dsnewline.ru/en/docs/components/checkbox): Checkbox
+- [Radio Group](https://ui.dsnewline.ru/en/docs/components/radio-group): Radio Group
+- [Switch](https://ui.dsnewline.ru/en/docs/components/switch): Switch
+- [Slider](https://ui.dsnewline.ru/en/docs/components/slider): Slider
+- [Select](https://ui.dsnewline.ru/en/docs/components/select): Select
+- [Combobox](https://ui.dsnewline.ru/en/docs/components/combobox): Combobox
+- [MultiSelect](https://ui.dsnewline.ru/en/docs/components/multi-select): MultiSelect
+- [Input OTP](https://ui.dsnewline.ru/en/docs/components/input-otp): Input OTP
+- [Form](https://ui.dsnewline.ru/en/docs/components/form): Form
+- [Badge](https://ui.dsnewline.ru/en/docs/components/badge): Badge
+- [Card](https://ui.dsnewline.ru/en/docs/components/card): Card
+- [Avatar](https://ui.dsnewline.ru/en/docs/components/avatar): Avatar
+- [Tabs](https://ui.dsnewline.ru/en/docs/components/tabs): Tabs
+- [Dialog](https://ui.dsnewline.ru/en/docs/components/dialog): Dialog
+- [Dropdown Menu](https://ui.dsnewline.ru/en/docs/components/dropdown-menu): Dropdown Menu
+- [Tooltip](https://ui.dsnewline.ru/en/docs/components/tooltip): Tooltip
+- [Calendar](https://ui.dsnewline.ru/en/docs/components/calendar): Calendar
+- [Date Picker](https://ui.dsnewline.ru/en/docs/components/date-picker): Date Picker
+- [Time Picker](https://ui.dsnewline.ru/en/docs/components/time-picker): Time Picker
+- [Toggle](https://ui.dsnewline.ru/en/docs/components/toggle): Toggle
+- [Toggle Group](https://ui.dsnewline.ru/en/docs/components/toggle-group): Toggle Group
+- [Carousel](https://ui.dsnewline.ru/en/docs/components/carousel): Carousel
+- [Image](https://ui.dsnewline.ru/en/docs/components/image): Image
+- [Separator](https://ui.dsnewline.ru/en/docs/components/separator): Separator
+- [Skeleton](https://ui.dsnewline.ru/en/docs/components/skeleton): Skeleton
+- [Toast](https://ui.dsnewline.ru/en/docs/components/toast): Toast
+- [Flag](https://ui.dsnewline.ru/en/docs/components/flag): Flag
+- [Icons](https://ui.dsnewline.ru/en/docs/icons): Import icons from @dsnewline/icons. Components keep icon sizing consistent via CSS.
+- [Country Select](https://ui.dsnewline.ru/en/docs/components/country-select): Country Select
+- [Phone Input](https://ui.dsnewline.ru/en/docs/components/phone-input): Phone Input
+- [Table](https://ui.dsnewline.ru/en/docs/components/table): Table
+- [Data Table](https://ui.dsnewline.ru/en/docs/components/data-table): Data Table
+- [Data Grid](https://ui.dsnewline.ru/en/docs/components/data-grid): Data Grid
+- [Introduction](https://ui.dsnewline.ru/en/docs/ai-elements): Introduction
+- [Chain of Thought](https://ui.dsnewline.ru/en/docs/ai-elements/chain-of-thought): Chain of Thought
+- [Chat](https://ui.dsnewline.ru/en/docs/ai-elements/chat): Chat
+- [Checkpoint](https://ui.dsnewline.ru/en/docs/ai-elements/checkpoint): Checkpoint
+- [Confirmation](https://ui.dsnewline.ru/en/docs/ai-elements/confirmation): Confirmation
+- [Context](https://ui.dsnewline.ru/en/docs/ai-elements/context): Context
+- [File Tree](https://ui.dsnewline.ru/en/docs/ai-elements/file-tree): File Tree
+- [Inline Citation](https://ui.dsnewline.ru/en/docs/ai-elements/inline-citation): Inline Citation
+- [Message](https://ui.dsnewline.ru/en/docs/ai-elements/message): Message
+- [Model Selector](https://ui.dsnewline.ru/en/docs/ai-elements/model-selector): Model Selector
+- [Plan](https://ui.dsnewline.ru/en/docs/ai-elements/plan): Plan
+- [Prompt Input](https://ui.dsnewline.ru/en/docs/ai-elements/prompt-input): Prompt Input
+- [Queue](https://ui.dsnewline.ru/en/docs/ai-elements/queue): Queue
+- [Reasoning](https://ui.dsnewline.ru/en/docs/ai-elements/reasoning): Reasoning
+- [Sources](https://ui.dsnewline.ru/en/docs/ai-elements/sources): Sources
+- [Stack Trace](https://ui.dsnewline.ru/en/docs/ai-elements/stack-trace): Stack Trace
+- [Subagent](https://ui.dsnewline.ru/en/docs/ai-elements/subagent): Subagent
+- [Suggestion](https://ui.dsnewline.ru/en/docs/ai-elements/suggestion): Suggestion
+- [Task](https://ui.dsnewline.ru/en/docs/ai-elements/task): Task
+- [Terminal](https://ui.dsnewline.ru/en/docs/ai-elements/terminal): Terminal
+- [Test Results](https://ui.dsnewline.ru/en/docs/ai-elements/test-results): Test Results
+- [Tool](https://ui.dsnewline.ru/en/docs/ai-elements/tool): Tool
+- [Tokens](https://ui.dsnewline.ru/en/docs/design-tokens): DSN UI is token-driven. Components read semantic CSS variables — swap the theme without rewriting JSX.
+- [Typography](https://ui.dsnewline.ru/en/docs/typography): Typography
+- [Theming](https://ui.dsnewline.ru/en/docs/theming): Wrap the app with ThemeProvider from @dsnewline/themes for light, dark, and system themes.
+- [Dark Mode](https://ui.dsnewline.ru/en/docs/dark-mode): Dark Mode
+- [Overview](https://ui.dsnewline.ru/en/docs/integrations): DSN UI works with the App Router. Install the packages, import CSS once, wrap the tree with ThemeProvider, then use components in Server or Client Components as
+- [Next.js](https://ui.dsnewline.ru/en/docs/integrations/nextjs): Next.js
+- [AI agents](https://ui.dsnewline.ru/en/docs/integrations/ai): AI agents
+- [Overview](https://ui.dsnewline.ru/en/docs/migrations): Detailed upgrade guides for future majors are marked Soon in the sidebar. For 0.1.x stay on the current docs.
+- [Overview](https://ui.dsnewline.ru/en/docs/pro): Pro sources will live in Dsnewline/dsn-ui-pro. Payments and licensing are not implemented in v0.1.0.
+## Components
+- [Aspect Ratio](https://ui.dsnewline.ru/registry/components/aspect-ratio.json): Aspect Ratio is exported from @dsnewline/ui.
+- [Avatar](https://ui.dsnewline.ru/en/docs/components/avatar): User avatars — photo, initials, status, groups, upload, rings.
+- [Badge](https://ui.dsnewline.ru/en/docs/components/badge): Status / tag: variants, sizes, soft, loading, icons, removable.
+- [Button](https://ui.dsnewline.ru/en/docs/components/button): Action button with variants, sizes, before/after icons, and loading.
+- [Calendar](https://ui.dsnewline.ru/en/docs/components/calendar): Day picker calendar surface.
+- [Card](https://ui.dsnewline.ru/en/docs/components/card): Cards + CardScroll — sizes, overlay/flip, arrows on hover.
+- [Card Scroll](https://ui.dsnewline.ru/registry/components/card-scroll.json): Card Scroll is exported from @dsnewline/ui.
+- [Carousel](https://ui.dsnewline.ru/en/docs/components/carousel): Embla-powered carousel — cards, gallery, autoplay, coverflow, marquee, stories.
+- [Chain Of Thought](https://ui.dsnewline.ru/en/docs/ai-elements/chain-of-thought): Chain Of Thought is exported from @dsnewline/ui.
+- [Chat](https://ui.dsnewline.ru/en/docs/ai-elements/chat): Composable chat, streaming transport, anchored transcript, message parts, and a pinned composer.
+- [Checkbox](https://ui.dsnewline.ru/en/docs/components/checkbox): Checkbox with sizes, indeterminate, disabled and locked.
+- [Checkpoint](https://ui.dsnewline.ru/en/docs/ai-elements/checkpoint): Checkpoint is exported from @dsnewline/ui.
+- [Code Block](https://ui.dsnewline.ru/registry/components/code-block.json): Code Block is exported from @dsnewline/ui.
+- [Collapsible](https://ui.dsnewline.ru/registry/components/collapsible.json): Collapsible is exported from @dsnewline/ui.
+- [Combobox](https://ui.dsnewline.ru/en/docs/components/combobox): Searchable single select.
+- [Confirmation](https://ui.dsnewline.ru/en/docs/ai-elements/confirmation): Confirmation is exported from @dsnewline/ui.
+- [Context](https://ui.dsnewline.ru/en/docs/ai-elements/context): Context is exported from @dsnewline/ui.
+- [Context Menu](https://ui.dsnewline.ru/registry/components/context-menu.json): Context Menu is a DSN UI component built on @radix-ui/react-context-menu.
+- [CountrySelect](https://ui.dsnewline.ru/en/docs/components/country-select): Searchable country picker with flags, dial codes, and localization.
+- [Data Grid](https://ui.dsnewline.ru/en/docs/components/data-grid): High-performance grid: virtualization, resize, reorder, hide columns, selection.
+- [Date Picker](https://ui.dsnewline.ru/en/docs/components/date-picker): Single dates and date ranges in a popover or inline calendar.
+- [Dialog](https://ui.dsnewline.ru/en/docs/components/dialog): Dialog / sheet / window: sides, overlay, scroll, drag, stack, native.
+- [Disclosure](https://ui.dsnewline.ru/registry/components/disclosure.json): Disclosure is exported from @dsnewline/ui.
+- [Dropdown Menu](https://ui.dsnewline.ru/en/docs/components/dropdown-menu): Displays a menu of actions or functions.
+- [Field](https://ui.dsnewline.ru/registry/components/field.json): Field is exported from @dsnewline/ui.
+- [File Tree](https://ui.dsnewline.ru/en/docs/ai-elements/file-tree): File Tree is exported from @dsnewline/ui.
+- [Flag](https://ui.dsnewline.ru/en/docs/components/flag): Local SVG country flag (flag-icons). No CDN, no emoji.
+- [Form](https://ui.dsnewline.ru/en/docs/components/form): Composable fields with optional async validation and error summaries.
+- [Image](https://ui.dsnewline.ru/en/docs/components/image): Photo mosaic with outer-only radius, +N overflow, and fullscreen viewer.
+- [Inline Citation](https://ui.dsnewline.ru/en/docs/ai-elements/inline-citation): Inline Citation is exported from @dsnewline/ui.
+- [Input](https://ui.dsnewline.ru/en/docs/components/input): Text field with icons, floating label, clear, loading and disabled.
+- [Input OTP](https://ui.dsnewline.ru/en/docs/components/input-otp): Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots.
+- [Label](https://ui.dsnewline.ru/en/docs/components/label): Field label with sizes, status, indicators, and Field composition.
+- [Message](https://ui.dsnewline.ru/en/docs/ai-elements/message): Message is exported from @dsnewline/ui.
+- [Model Selector](https://ui.dsnewline.ru/en/docs/ai-elements/model-selector): Model Selector is exported from @dsnewline/ui.
+- [Motion](https://ui.dsnewline.ru/registry/components/motion.json): Motion helpers exported from @dsnewline/ui: MotionProvider, transitions, and variants.
+- [MultiSelect](https://ui.dsnewline.ru/en/docs/components/multi-select): Searchable multi select with chips.
+- [PhoneInput](https://ui.dsnewline.ru/en/docs/components/phone-input): Phone field on top of libphonenumber-js. Install @dsnewline/ui — the metadata, formatting and validation ship with the package.
+- [Plan](https://ui.dsnewline.ru/en/docs/ai-elements/plan): Plan is exported from @dsnewline/ui.
+- [Popover](https://ui.dsnewline.ru/registry/components/popover.json): Popover is a DSN UI component built on @radix-ui/react-popover.
+- [Prompt Input](https://ui.dsnewline.ru/en/docs/ai-elements/prompt-input): Prompt Input is exported from @dsnewline/ui.
+- [Queue](https://ui.dsnewline.ru/en/docs/ai-elements/queue): Queue is exported from @dsnewline/ui.
+- [Radio Group](https://ui.dsnewline.ru/en/docs/components/radio-group): Single-choice radio set.
+- [Reasoning](https://ui.dsnewline.ru/en/docs/ai-elements/reasoning): Reasoning is exported from @dsnewline/ui.
+- [Select](https://ui.dsnewline.ru/en/docs/components/select): Radix Select + MultiSelect: filled, clear, locked, search, avatars, badges.
+- [Separator](https://ui.dsnewline.ru/en/docs/components/separator): A hairline, label, or chat divider between pieces of content.
+- [Skeleton](https://ui.dsnewline.ru/en/docs/components/skeleton): Universal loading placeholder with primitives, templates and synced animations.
+- [Slider](https://ui.dsnewline.ru/en/docs/components/slider): Single, range, or multi-thumb slider with sizes, steps, and vertical orientation.
+- [Sources](https://ui.dsnewline.ru/en/docs/ai-elements/sources): Sources is exported from @dsnewline/ui.
+- [Stack Trace](https://ui.dsnewline.ru/en/docs/ai-elements/stack-trace): Stack Trace is exported from @dsnewline/ui.
+- [Subagent](https://ui.dsnewline.ru/en/docs/ai-elements/subagent): Subagent is exported from @dsnewline/ui.
+- [Suggestion](https://ui.dsnewline.ru/en/docs/ai-elements/suggestion): Suggestion is exported from @dsnewline/ui.
+- [Switch](https://ui.dsnewline.ru/en/docs/components/switch): Toggle switch with sizes, disabled and locked.
+- [Tabs](https://ui.dsnewline.ru/en/docs/components/tabs): Unified tabs — segmented, underline, pill, outline, scrollable, closable, and more.
+- [Task](https://ui.dsnewline.ru/en/docs/ai-elements/task): Task is exported from @dsnewline/ui.
+- [Terminal](https://ui.dsnewline.ru/en/docs/ai-elements/terminal): Terminal is exported from @dsnewline/ui.
+- [Test Results](https://ui.dsnewline.ru/en/docs/ai-elements/test-results): Test Results is exported from @dsnewline/ui.
+- [Textarea](https://ui.dsnewline.ru/en/docs/components/textarea): Universal multiline field: variants, autosize, counters, Markdown/Code/Composer compositions.
+- [Textarea Compositions](https://ui.dsnewline.ru/registry/components/textarea-compositions.json): Textarea Compositions is exported from @dsnewline/ui.
+- [Time Picker](https://ui.dsnewline.ru/en/docs/components/time-picker): Hours and minutes selects.
+- [Toast](https://ui.dsnewline.ru/en/docs/components/toast): Notification system: types, positions, sizes, variants, animations and blocking overlay.
+- [Toggle](https://ui.dsnewline.ru/en/docs/components/toggle): Pressed/unpressed toggle button.
+- [Toggle Group](https://ui.dsnewline.ru/en/docs/components/toggle-group): Grouped toggles (single or multiple).
+- [Tool](https://ui.dsnewline.ru/en/docs/ai-elements/tool): Tool is exported from @dsnewline/ui.
+- [Tooltip](https://ui.dsnewline.ru/en/docs/components/tooltip): Hover/focus hints — arrow, rich, shortcuts, status, follow-cursor, truncated.
+- [Trace](https://ui.dsnewline.ru/registry/components/trace.json): Trace is exported from @dsnewline/ui.
+- [Use Textarea Autosize](https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json): Use Textarea Autosize is exported from @dsnewline/ui.
+## Optional
+- [Full documentation](https://ui.dsnewline.ru/llms-full.txt)
+- [registry.json](https://ui.dsnewline.ru/registry.json)

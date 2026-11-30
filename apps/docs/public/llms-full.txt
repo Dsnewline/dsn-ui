@@ -1,0 +1,2322 @@
+# DSN UI
+> A React component library and design system by DSNewLine. Import components from @dsnewline/ui and use the design tokens.
+Do not invent components or props. Check the registry or MCP.
+## Docs
+- [Introduction](https://ui.dsnewline.ru/en/docs/introduction): DSN UI (DSNewLine UI) is a production-oriented React component library for SaaS, CRM, admin panels, messengers, and internal tools. It ships as npm packages and
+- [Installation](https://ui.dsnewline.ru/en/docs/installation): A CSS pipeline that can import package CSS (Next, Vite, etc.)
+- [Quick Start](https://ui.dsnewline.ru/en/docs/quick-start): Next: open any component page in the sidebar for API tables and live previews.
+- [CLI](https://ui.dsnewline.ru/en/docs/cli): dsn-ui copies component source into your app (shadcn-style) so you own the code. Use it with or instead of the npm package.
+- [Accessibility](https://ui.dsnewline.ru/en/docs/accessibility): DSN UI builds interactive surfaces on Radix primitives and keeps focus, labels, and keyboard paths first-class.
+- [Changelog](https://ui.dsnewline.ru/en/docs/changelog): Label: sizes, weight, variants, status, required/optional (en/ru), composition slots
+- [Button](https://ui.dsnewline.ru/en/docs/components/button): Button
+- [Input](https://ui.dsnewline.ru/en/docs/components/input): Input
+- [Label](https://ui.dsnewline.ru/en/docs/components/label): Label
+- [Textarea](https://ui.dsnewline.ru/en/docs/components/textarea): Textarea
+- [Checkbox](https://ui.dsnewline.ru/en/docs/components/checkbox): Checkbox
+- [Radio Group](https://ui.dsnewline.ru/en/docs/components/radio-group): Radio Group
+- [Switch](https://ui.dsnewline.ru/en/docs/components/switch): Switch
+- [Slider](https://ui.dsnewline.ru/en/docs/components/slider): Slider
+- [Select](https://ui.dsnewline.ru/en/docs/components/select): Select
+- [Combobox](https://ui.dsnewline.ru/en/docs/components/combobox): Combobox
+- [MultiSelect](https://ui.dsnewline.ru/en/docs/components/multi-select): MultiSelect
+- [Input OTP](https://ui.dsnewline.ru/en/docs/components/input-otp): Input OTP
+- [Form](https://ui.dsnewline.ru/en/docs/components/form): Form
+- [Badge](https://ui.dsnewline.ru/en/docs/components/badge): Badge
+- [Card](https://ui.dsnewline.ru/en/docs/components/card): Card
+- [Avatar](https://ui.dsnewline.ru/en/docs/components/avatar): Avatar
+- [Tabs](https://ui.dsnewline.ru/en/docs/components/tabs): Tabs
+- [Dialog](https://ui.dsnewline.ru/en/docs/components/dialog): Dialog
+- [Dropdown Menu](https://ui.dsnewline.ru/en/docs/components/dropdown-menu): Dropdown Menu
+- [Tooltip](https://ui.dsnewline.ru/en/docs/components/tooltip): Tooltip
+- [Calendar](https://ui.dsnewline.ru/en/docs/components/calendar): Calendar
+- [Date Picker](https://ui.dsnewline.ru/en/docs/components/date-picker): Date Picker
+- [Time Picker](https://ui.dsnewline.ru/en/docs/components/time-picker): Time Picker
+- [Toggle](https://ui.dsnewline.ru/en/docs/components/toggle): Toggle
+- [Toggle Group](https://ui.dsnewline.ru/en/docs/components/toggle-group): Toggle Group
+- [Carousel](https://ui.dsnewline.ru/en/docs/components/carousel): Carousel
+- [Image](https://ui.dsnewline.ru/en/docs/components/image): Image
+- [Separator](https://ui.dsnewline.ru/en/docs/components/separator): Separator
+- [Skeleton](https://ui.dsnewline.ru/en/docs/components/skeleton): Skeleton
+- [Toast](https://ui.dsnewline.ru/en/docs/components/toast): Toast
+- [Flag](https://ui.dsnewline.ru/en/docs/components/flag): Flag
+- [Icons](https://ui.dsnewline.ru/en/docs/icons): Import icons from @dsnewline/icons. Components keep icon sizing consistent via CSS.
+- [Country Select](https://ui.dsnewline.ru/en/docs/components/country-select): Country Select
+- [Phone Input](https://ui.dsnewline.ru/en/docs/components/phone-input): Phone Input
+- [Table](https://ui.dsnewline.ru/en/docs/components/table): Table
+- [Data Table](https://ui.dsnewline.ru/en/docs/components/data-table): Data Table
+- [Data Grid](https://ui.dsnewline.ru/en/docs/components/data-grid): Data Grid
+- [Introduction](https://ui.dsnewline.ru/en/docs/ai-elements): Introduction
+- [Chain of Thought](https://ui.dsnewline.ru/en/docs/ai-elements/chain-of-thought): Chain of Thought
+- [Chat](https://ui.dsnewline.ru/en/docs/ai-elements/chat): Chat
+- [Checkpoint](https://ui.dsnewline.ru/en/docs/ai-elements/checkpoint): Checkpoint
+- [Confirmation](https://ui.dsnewline.ru/en/docs/ai-elements/confirmation): Confirmation
+- [Context](https://ui.dsnewline.ru/en/docs/ai-elements/context): Context
+- [File Tree](https://ui.dsnewline.ru/en/docs/ai-elements/file-tree): File Tree
+- [Inline Citation](https://ui.dsnewline.ru/en/docs/ai-elements/inline-citation): Inline Citation
+- [Message](https://ui.dsnewline.ru/en/docs/ai-elements/message): Message
+- [Model Selector](https://ui.dsnewline.ru/en/docs/ai-elements/model-selector): Model Selector
+- [Plan](https://ui.dsnewline.ru/en/docs/ai-elements/plan): Plan
+- [Prompt Input](https://ui.dsnewline.ru/en/docs/ai-elements/prompt-input): Prompt Input
+- [Queue](https://ui.dsnewline.ru/en/docs/ai-elements/queue): Queue
+- [Reasoning](https://ui.dsnewline.ru/en/docs/ai-elements/reasoning): Reasoning
+- [Sources](https://ui.dsnewline.ru/en/docs/ai-elements/sources): Sources
+- [Stack Trace](https://ui.dsnewline.ru/en/docs/ai-elements/stack-trace): Stack Trace
+- [Subagent](https://ui.dsnewline.ru/en/docs/ai-elements/subagent): Subagent
+- [Suggestion](https://ui.dsnewline.ru/en/docs/ai-elements/suggestion): Suggestion
+- [Task](https://ui.dsnewline.ru/en/docs/ai-elements/task): Task
+- [Terminal](https://ui.dsnewline.ru/en/docs/ai-elements/terminal): Terminal
+- [Test Results](https://ui.dsnewline.ru/en/docs/ai-elements/test-results): Test Results
+- [Tool](https://ui.dsnewline.ru/en/docs/ai-elements/tool): Tool
+- [Tokens](https://ui.dsnewline.ru/en/docs/design-tokens): DSN UI is token-driven. Components read semantic CSS variables — swap the theme without rewriting JSX.
+- [Typography](https://ui.dsnewline.ru/en/docs/typography): Typography
+- [Theming](https://ui.dsnewline.ru/en/docs/theming): Wrap the app with ThemeProvider from @dsnewline/themes for light, dark, and system themes.
+- [Dark Mode](https://ui.dsnewline.ru/en/docs/dark-mode): Dark Mode
+- [Overview](https://ui.dsnewline.ru/en/docs/integrations): DSN UI works with the App Router. Install the packages, import CSS once, wrap the tree with ThemeProvider, then use components in Server or Client Components as
+- [Next.js](https://ui.dsnewline.ru/en/docs/integrations/nextjs): Next.js
+- [AI agents](https://ui.dsnewline.ru/en/docs/integrations/ai): AI agents
+- [Overview](https://ui.dsnewline.ru/en/docs/migrations): Detailed upgrade guides for future majors are marked Soon in the sidebar. For 0.1.x stay on the current docs.
+- [Overview](https://ui.dsnewline.ru/en/docs/pro): Pro sources will live in Dsnewline/dsn-ui-pro. Payments and licensing are not implemented in v0.1.0.
+## Components
+- [Aspect Ratio](https://ui.dsnewline.ru/registry/components/aspect-ratio.json): Aspect Ratio is exported from @dsnewline/ui.
+- [Avatar](https://ui.dsnewline.ru/en/docs/components/avatar): User avatars — photo, initials, status, groups, upload, rings.
+- [Badge](https://ui.dsnewline.ru/en/docs/components/badge): Status / tag: variants, sizes, soft, loading, icons, removable.
+- [Button](https://ui.dsnewline.ru/en/docs/components/button): Action button with variants, sizes, before/after icons, and loading.
+- [Calendar](https://ui.dsnewline.ru/en/docs/components/calendar): Day picker calendar surface.
+- [Card](https://ui.dsnewline.ru/en/docs/components/card): Cards + CardScroll — sizes, overlay/flip, arrows on hover.
+- [Card Scroll](https://ui.dsnewline.ru/registry/components/card-scroll.json): Card Scroll is exported from @dsnewline/ui.
+- [Carousel](https://ui.dsnewline.ru/en/docs/components/carousel): Embla-powered carousel — cards, gallery, autoplay, coverflow, marquee, stories.
+- [Chain Of Thought](https://ui.dsnewline.ru/en/docs/ai-elements/chain-of-thought): Chain Of Thought is exported from @dsnewline/ui.
+- [Chat](https://ui.dsnewline.ru/en/docs/ai-elements/chat): Composable chat, streaming transport, anchored transcript, message parts, and a pinned composer.
+- [Checkbox](https://ui.dsnewline.ru/en/docs/components/checkbox): Checkbox with sizes, indeterminate, disabled and locked.
+- [Checkpoint](https://ui.dsnewline.ru/en/docs/ai-elements/checkpoint): Checkpoint is exported from @dsnewline/ui.
+- [Code Block](https://ui.dsnewline.ru/registry/components/code-block.json): Code Block is exported from @dsnewline/ui.
+- [Collapsible](https://ui.dsnewline.ru/registry/components/collapsible.json): Collapsible is exported from @dsnewline/ui.
+- [Combobox](https://ui.dsnewline.ru/en/docs/components/combobox): Searchable single select.
+- [Confirmation](https://ui.dsnewline.ru/en/docs/ai-elements/confirmation): Confirmation is exported from @dsnewline/ui.
+- [Context](https://ui.dsnewline.ru/en/docs/ai-elements/context): Context is exported from @dsnewline/ui.
+- [Context Menu](https://ui.dsnewline.ru/registry/components/context-menu.json): Context Menu is a DSN UI component built on @radix-ui/react-context-menu.
+- [CountrySelect](https://ui.dsnewline.ru/en/docs/components/country-select): Searchable country picker with flags, dial codes, and localization.
+- [Data Grid](https://ui.dsnewline.ru/en/docs/components/data-grid): High-performance grid: virtualization, resize, reorder, hide columns, selection.
+- [Date Picker](https://ui.dsnewline.ru/en/docs/components/date-picker): Single dates and date ranges in a popover or inline calendar.
+- [Dialog](https://ui.dsnewline.ru/en/docs/components/dialog): Dialog / sheet / window: sides, overlay, scroll, drag, stack, native.
+- [Disclosure](https://ui.dsnewline.ru/registry/components/disclosure.json): Disclosure is exported from @dsnewline/ui.
+- [Dropdown Menu](https://ui.dsnewline.ru/en/docs/components/dropdown-menu): Displays a menu of actions or functions.
+- [Field](https://ui.dsnewline.ru/registry/components/field.json): Field is exported from @dsnewline/ui.
+- [File Tree](https://ui.dsnewline.ru/en/docs/ai-elements/file-tree): File Tree is exported from @dsnewline/ui.
+- [Flag](https://ui.dsnewline.ru/en/docs/components/flag): Local SVG country flag (flag-icons). No CDN, no emoji.
+- [Form](https://ui.dsnewline.ru/en/docs/components/form): Composable fields with optional async validation and error summaries.
+- [Image](https://ui.dsnewline.ru/en/docs/components/image): Photo mosaic with outer-only radius, +N overflow, and fullscreen viewer.
+- [Inline Citation](https://ui.dsnewline.ru/en/docs/ai-elements/inline-citation): Inline Citation is exported from @dsnewline/ui.
+- [Input](https://ui.dsnewline.ru/en/docs/components/input): Text field with icons, floating label, clear, loading and disabled.
+- [Input OTP](https://ui.dsnewline.ru/en/docs/components/input-otp): Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots.
+- [Label](https://ui.dsnewline.ru/en/docs/components/label): Field label with sizes, status, indicators, and Field composition.
+- [Message](https://ui.dsnewline.ru/en/docs/ai-elements/message): Message is exported from @dsnewline/ui.
+- [Model Selector](https://ui.dsnewline.ru/en/docs/ai-elements/model-selector): Model Selector is exported from @dsnewline/ui.
+- [Motion](https://ui.dsnewline.ru/registry/components/motion.json): Motion helpers exported from @dsnewline/ui: MotionProvider, transitions, and variants.
+- [MultiSelect](https://ui.dsnewline.ru/en/docs/components/multi-select): Searchable multi select with chips.
+- [PhoneInput](https://ui.dsnewline.ru/en/docs/components/phone-input): Phone field on top of libphonenumber-js. Install @dsnewline/ui — the metadata, formatting and validation ship with the package.
+- [Plan](https://ui.dsnewline.ru/en/docs/ai-elements/plan): Plan is exported from @dsnewline/ui.
+- [Popover](https://ui.dsnewline.ru/registry/components/popover.json): Popover is a DSN UI component built on @radix-ui/react-popover.
+- [Prompt Input](https://ui.dsnewline.ru/en/docs/ai-elements/prompt-input): Prompt Input is exported from @dsnewline/ui.
+- [Queue](https://ui.dsnewline.ru/en/docs/ai-elements/queue): Queue is exported from @dsnewline/ui.
+- [Radio Group](https://ui.dsnewline.ru/en/docs/components/radio-group): Single-choice radio set.
+- [Reasoning](https://ui.dsnewline.ru/en/docs/ai-elements/reasoning): Reasoning is exported from @dsnewline/ui.
+- [Select](https://ui.dsnewline.ru/en/docs/components/select): Radix Select + MultiSelect: filled, clear, locked, search, avatars, badges.
+- [Separator](https://ui.dsnewline.ru/en/docs/components/separator): A hairline, label, or chat divider between pieces of content.
+- [Skeleton](https://ui.dsnewline.ru/en/docs/components/skeleton): Universal loading placeholder with primitives, templates and synced animations.
+- [Slider](https://ui.dsnewline.ru/en/docs/components/slider): Single, range, or multi-thumb slider with sizes, steps, and vertical orientation.
+- [Sources](https://ui.dsnewline.ru/en/docs/ai-elements/sources): Sources is exported from @dsnewline/ui.
+- [Stack Trace](https://ui.dsnewline.ru/en/docs/ai-elements/stack-trace): Stack Trace is exported from @dsnewline/ui.
+- [Subagent](https://ui.dsnewline.ru/en/docs/ai-elements/subagent): Subagent is exported from @dsnewline/ui.
+- [Suggestion](https://ui.dsnewline.ru/en/docs/ai-elements/suggestion): Suggestion is exported from @dsnewline/ui.
+- [Switch](https://ui.dsnewline.ru/en/docs/components/switch): Toggle switch with sizes, disabled and locked.
+- [Tabs](https://ui.dsnewline.ru/en/docs/components/tabs): Unified tabs — segmented, underline, pill, outline, scrollable, closable, and more.
+- [Task](https://ui.dsnewline.ru/en/docs/ai-elements/task): Task is exported from @dsnewline/ui.
+- [Terminal](https://ui.dsnewline.ru/en/docs/ai-elements/terminal): Terminal is exported from @dsnewline/ui.
+- [Test Results](https://ui.dsnewline.ru/en/docs/ai-elements/test-results): Test Results is exported from @dsnewline/ui.
+- [Textarea](https://ui.dsnewline.ru/en/docs/components/textarea): Universal multiline field: variants, autosize, counters, Markdown/Code/Composer compositions.
+- [Textarea Compositions](https://ui.dsnewline.ru/registry/components/textarea-compositions.json): Textarea Compositions is exported from @dsnewline/ui.
+- [Time Picker](https://ui.dsnewline.ru/en/docs/components/time-picker): Hours and minutes selects.
+- [Toast](https://ui.dsnewline.ru/en/docs/components/toast): Notification system: types, positions, sizes, variants, animations and blocking overlay.
+- [Toggle](https://ui.dsnewline.ru/en/docs/components/toggle): Pressed/unpressed toggle button.
+- [Toggle Group](https://ui.dsnewline.ru/en/docs/components/toggle-group): Grouped toggles (single or multiple).
+- [Tool](https://ui.dsnewline.ru/en/docs/ai-elements/tool): Tool is exported from @dsnewline/ui.
+- [Tooltip](https://ui.dsnewline.ru/en/docs/components/tooltip): Hover/focus hints — arrow, rich, shortcuts, status, follow-cursor, truncated.
+- [Trace](https://ui.dsnewline.ru/registry/components/trace.json): Trace is exported from @dsnewline/ui.
+- [Use Textarea Autosize](https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json): Use Textarea Autosize is exported from @dsnewline/ui.
+## Optional
+- [Full documentation](https://ui.dsnewline.ru/llms-full.txt)
+- [registry.json](https://ui.dsnewline.ru/registry.json)
+# Import rules
+```tsx
+import { Button } from "@dsnewline/ui";
+```
+```css
+@import "@dsnewline/ui/styles.css";
+```
+# Design tokens
+- `--background`: #f7f7f8
+- `--foreground`: #18181b
+- `--card`: #ffffff
+- `--card-foreground`: #18181b
+- `--popover`: #ffffff
+- `--popover-foreground`: #18181b
+- `--primary`: #18181b
+- `--primary-foreground`: #fafafa
+- `--secondary`: #f0f0f2
+- `--secondary-foreground`: #27272a
+- `--muted`: #f0f0f2
+- `--muted-foreground`: #71717a
+- `--accent`: #ececef
+- `--accent-foreground`: #18181b
+- `--destructive`: #dc2626
+- `--destructive-foreground`: #fafafa
+- `--success`: #16a34a
+- `--success-foreground`: #fafafa
+- `--warning`: #ca8a04
+- `--warning-foreground`: #18181b
+- `--info`: #2563eb
+- `--info-foreground`: #fafafa
+- `--border`: #e4e4e7
+- `--input`: #e4e4e7
+- `--ring`: #52525b
+- `--docs-canvas`: #f0f0f2
+- `--docs-bg`: #f7f7f8
+- `--docs-surface`: #ffffff
+- `--docs-preview`: #f7f7f8
+- `--docs-code`: #18181b
+- `--docs-code-foreground`: #e4e4e7
+- `--docs-nav-active`: #ececef
+- `--docs-sidebar`: #ffffff
+- `--docs-shell-radius`: 12px
+- `--font-sans`: "Geist", "Segoe UI", ui-sans-serif, system-ui, sans-serif
+- `--font-mono`: "Geist Mono", "Cascadia Code", ui-monospace, monospace
+- `--font-size-xs`: 0.75rem
+- `--font-size-sm`: 0.8125rem
+- `--font-size-base`: 0.875rem
+- `--font-size-lg`: 1rem
+## Aspect Ratio
+Aspect Ratio is exported from @dsnewline/ui.
+- Category: data-display
+- Availability: community
+- Version: 0.1.1
+- Exports: AspectRatio
+- Dependencies: @dsnewline/utils
+```tsx
+import { AspectRatio } from "@dsnewline/ui";
+
+export function Example() {
+  return <AspectRatio />;
+}
+```
+- `ratio`: number = 1 — width / height (e.g. `100 / 62`).
+## Avatar
+User avatars — photo, initials, status, groups, upload, rings.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Avatar, AvatarImage, AvatarFallback, AvatarPlaceholder, AvatarGroup, AvatarStatus, AvatarBadge, AvatarUpload, AvatarWithText, AvatarSkeleton, AvatarRing, AvatarInteractive, avatarVariants, getAvatarColorFromName, getAvatarInitials
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-avatar, class-variance-authority
+```tsx
+import {
+  Avatar,
+  AvatarImage,
+  AvatarFallback,
+  AvatarPlaceholder,
+  AvatarStatus,
+  AvatarBadge,
+  AvatarGroup,
+  AvatarUpload,
+  AvatarWithText,
+  AvatarSkeleton,
+  AvatarRing,
+  AvatarInteractive,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Avatar size="lg" name="Ada Lovelace" colorFromName>
+      <AvatarImage src="https://i.pravatar.cc/80?u=ada" alt="Ada Lovelace" />
+      <AvatarFallback name="Ada Lovelace" />
+      <AvatarStatus status="online" />
+    </Avatar>
+  );
+}
+```
+- `size`: "xs" | "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" = "md" [xs, sm, md, lg, xl, 2xl, 3xl] — Avatar size
+- `shape`: "circle" | "rounded" | "square" = "circle" [circle, rounded, square] — Corner shape
+- `name`: string — Seed for initials / colorFromName
+- `colorFromName`: boolean = false — Auto soft background from name
+- `ring`: boolean | "gradient" = false [gradient] — Story-style ring
+- `ringColor`: string — Custom solid ring color
+- `interactive`: boolean = false — Hover / press scale
+- `AvatarImage.src`: string — Photo URL
+- `AvatarFallback.name`: string — Auto initials when children omitted
+- `AvatarStatus.status`: "online" | "offline" | "away" | "busy" = "online" [online, offline, away, busy] — Presence indicator
+- `AvatarBadge.verified`: boolean = false — Built-in verified mark
+- `AvatarGroup.max`: number = 4 — Visible avatars before +N
+- `AvatarUpload.onFileChange`: (file: File | null) => void — Fired on pick / remove
+- `AvatarWithText.description`: ReactNode — Secondary line
+- `label`: string — label
+- `alt`: string — alt
+- `avatar`: React.ReactNode — avatar
+- `children`: React.ReactNode — children
+- `gradient`: boolean = true — gradient
+- `fallback`: React.ReactNode — fallback
+- `accept`: string = "image/*" — accept
+- `changeLabel`: string = "Change photo" — changeLabel
+## Badge
+Status / tag: variants, sizes, soft, loading, icons, removable.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Badge, badgeVariants
+- Dependencies: @dsnewline/icons, @dsnewline/utils, class-variance-authority
+```tsx
+import { Badge } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Badge variant="success">Online</Badge>
+      <Badge loading appearance="soft">Syncing</Badge>
+    </>
+  );
+}
+```
+- `variant`: "default" | "secondary" | "outline" | "success" | "warning" | "destructive" | "info" = "default" [default, secondary, outline, success, warning, destructive, info] — Color style
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Size
+- `appearance`: "solid" | "soft" = "solid" [solid, soft] — Filled or tinted
+- `loading`: boolean = false — Spinner instead of before
+- `dot`: boolean = false — Status dot
+- `before`: ReactNode — Leading icon
+- `after`: ReactNode — Trailing icon
+- `onRemove`: () => void — Shows remove (X) control
+- `removeLabel`: string = "Remove" — aria-label for remove
+- `children`: ReactNode — Label
+## Button
+Action button with variants, sizes, before/after icons, and loading.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Button, buttonVariants
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-slot, class-variance-authority, motion/react
+```tsx
+import { Button } from "@dsnewline/ui";
+import { Plus } from "@dsnewline/icons";
+
+export function Example() {
+  return <Button before={<Plus />}>Add</Button>;
+}
+```
+- `variant`: "default" | "secondary" | "outline" | "ghost" | "destructive" | "link" = "default" [default, secondary, outline, ghost, destructive, link] — Style
+- `size`: "sm" | "md" | "lg" | "icon" | "icon-sm" | "icon-lg" = "md" [sm, md, lg, icon, icon-sm, icon-lg] — Size
+- `before`: ReactNode — Leading icon
+- `after`: ReactNode — Trailing icon / badge
+- `loading`: boolean = false — Spinner replaces icon
+- `asChild`: boolean = false — Render as child (Slot)
+- `disabled`: boolean = false — Disable click
+- `type`: "button" | "submit" | "reset" = "button" [button, submit, reset] — Native button type
+- `className`: string — Extra classes
+- `onClick`: (e) => void — Click handler
+- `children`: ReactNode — Label
+- `...motion`: HTMLMotionProps — Motion props (hover/tap built-in)
+## Calendar
+Day picker calendar surface.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Calendar
+- Dependencies: @dsnewline/icons, @dsnewline/utils, react-day-picker
+```tsx
+import { Calendar } from "@dsnewline/ui";
+
+export function Example() {
+  return <Calendar mode="single" />;
+}
+```
+- `mode`: single | multiple | range — Selection mode
+## Card
+Cards + CardScroll — sizes, overlay/flip, arrows on hover.
+- Category: data-display
+- Availability: community
+- Version: 0.1.1
+- Exports: Card, CardHeader, CardTitle, CardDescription, CardAction, CardMedia, CardOverlay, CardFace, CardContent, CardFooter
+- Dependencies: @dsnewline/utils
+```tsx
+import {
+  Card,
+  CardScroll,
+  AspectRatio,
+  cardScrollRatios,
+  CardMedia,
+  CardOverlay,
+  CardFace,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <CardScroll size="s">
+      <Card effect="overlay">
+        <CardMedia>
+          <AspectRatio ratio={cardScrollRatios.s}>
+            <img src="…" alt="" />
+          </AspectRatio>
+          <CardOverlay>
+            <CardTitle>Alpha</CardTitle>
+            <CardDescription>Hover me</CardDescription>
+          </CardOverlay>
+        </CardMedia>
+      </Card>
+    </CardScroll>
+  );
+}
+```
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Card padding density
+- `variant`: "default" | "outline" | "soft" | "ghost" = "default" [default, outline, soft, ghost] — Surface style
+- `effect`: "overlay" | "flip" [overlay, flip] — Hover overlay or 3D flip
+- `hoverable`: boolean = false — Hover lift
+- `CardScroll.size`: "s" | "m" | "l" | false = "s" [s, m, l] — s≈3/row, m≈2/row, l≈1/row
+- `CardScroll.showArrows`: boolean | "always" = true [always] — Arrows over content on hover
+- `CardScroll.padding`: boolean = false — Edge padding
+- `CardScroll.listAs`: "ul" | "ol" | "div" = "ul" [ul, ol, div] — Track element
+- `CardMedia / Overlay / Face`: slots — Media + hover layers
+## Card Scroll
+Card Scroll is exported from @dsnewline/ui.
+- Category: data-display
+- Availability: community
+- Version: 0.1.1
+- Exports: CardScroll, cardScrollRatios
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { CardScroll } from "@dsnewline/ui";
+
+export function Example() {
+  return <CardScroll />;
+}
+```
+- `size`: CardScrollSize = "s" — Card width preset. `false` = content-driven width.
+- `padding`: boolean = false — Horizontal edge padding around the track.
+- `showArrows`: boolean | "always" = true [always] — Arrows over the content: - `true` — fade in on hover when scrollable - `"always"` — always visible when scrollable - `false` — never
+- `listAs`: "ul" | "ol" | "div" = "ul" [ul, ol, div] — List wrapper around cards (default `ul`).
+- `prevLabel`: string = "Previous" — prevLabel
+- `nextLabel`: string = "Next" — nextLabel
+## Carousel
+Embla-powered carousel — cards, gallery, autoplay, coverflow, marquee, stories.
+- Category: data-display
+- Availability: community
+- Version: 0.1.1
+- Exports: Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext, CarouselIndicators, CarouselThumbnails
+- Dependencies: @dsnewline/icons, @dsnewline/utils, embla-carousel-autoplay, embla-carousel-react
+```tsx
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+  CarouselIndicators,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Carousel loop arrows="hover">
+      <CarouselContent>
+        <CarouselItem>One</CarouselItem>
+        <CarouselItem>Two</CarouselItem>
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+      <CarouselIndicators />
+    </Carousel>
+  );
+}
+```
+- `orientation`: "horizontal" | "vertical" = "horizontal" [horizontal, vertical] — Scroll axis
+- `animation`: "slide" | "fade" | "scale" | "spring" | "coverflow" | "stack" | "marquee" | "none" = "slide" [slide, fade, scale, spring, coverflow, stack, marquee, none] — Motion style
+- `arrows`: "always" | "hover" | "never" = "hover" [always, hover, never] — Arrow visibility
+- `slidesPerView / slidesPerScroll`: number = 1 — Visible / scrolled slides
+- `gap`: number = 12 — Gap between slides (px)
+- `loop`: boolean = false — Infinite loop
+- `autoplay / autoplayDelay`: boolean / number = false / 4000 — Auto advance
+- `pauseOnHover / pauseOnFocus`: boolean = true — Pause autoplay
+- `draggable / swipe`: boolean = true — Pointer / touch drag
+- `centered`: boolean = false — Center active slide
+- `breakpoints`: Record<number, Breakpoint> — Responsive overrides
+- `CarouselIndicators.variant`: "dots" | "lines" | "numbers" | "progress" = "dots" [dots, lines, numbers, progress] — Indicator style
+- `CarouselThumbnails`: component — Thumbnail strip
+- `indicators`: Exclude<CarouselIndicatorVariant, "thumbnails"> | "none" = "dots" [thumbnails, none] — Preferred default indicator style for demos; render <CarouselIndicators /> yourself.
+- `opts`: Parameters<typeof useEmblaCarousel>[0] — opts
+- `setApi`: (api: CarouselApi) => void — setApi
+## Chain Of Thought
+Chain Of Thought is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: ChainOfThought, ChainOfThoughtHeader, ChainOfThoughtContent, ChainOfThoughtStep, ChainOfThoughtStepHeader, ChainOfThoughtStepContent, ChainOfThoughtStepDescription, ChainOfThoughtStepIcon, ChainOfThoughtStepBadge, ChainOfThoughtSources, ChainOfThoughtSource, ChainOfThoughtImage, ChainOfThoughtCode, ChainOfThoughtStatusIcon
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { ChainOfThought } from "@dsnewline/ui";
+
+export function Example() {
+  return <ChainOfThought />;
+}
+```
+- `title`: React.ReactNode — title
+- `status`: ChainOfThoughtStatus = "complete" — status
+- `defaultOpen`: boolean = false — defaultOpen
+- `open`: boolean — open
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `variant`: ChainOfThoughtVariant = "default" — variant
+- `size`: ChainOfThoughtSize = "md" — size
+- `statusVariant`: ChainOfThoughtStatusVariant = "neutral" — statusVariant
+- `shimmer`: boolean = false — shimmer
+- `autoOpenActive`: boolean = false — autoOpenActive
+- `autoCollapseOnComplete`: boolean = false — autoCollapseOnComplete
+- `expandAll`: boolean — expandAll
+- `collapseAll`: boolean — collapseAll
+- `icon`: React.ReactNode — icon
+- `children`: React.ReactNode — children
+- `className`: string — className
+- `id`: string — id
+- `description`: React.ReactNode — description
+- `duration`: React.ReactNode — duration
+- `badge`: React.ReactNode — badge
+- `onRetry`: () => void — onRetry
+- `onCancel`: () => void — onCancel
+- `retryLabel`: string = "Retry" — retryLabel
+- `cancelLabel`: string = "Cancel" — cancelLabel
+## Chat
+Composable chat, streaming transport, anchored transcript, message parts, and a pinned composer.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Chat, ChatHeader, ChatBody, ChatContent, ChatFooter, ChatEmptyState, MessageScroller, MessageScrollerProvider, MessageScrollerViewport, MessageScrollerContent, MessageScrollerItem, MessageScrollerButton, useMessageScroller, ChatComposer, ChatProvider, useChatContext, createAiSdkChatTransport, ChatPart, ChatMessageView
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import {
+  Chat, ChatContent, ChatFooter, ChatComposer, ChatMessageView, ChatProvider,
+  MessageScroller, MessageScrollerItem, useChatContext, type ChatTransport,
+} from "@dsnewline/ui";
+
+export function Example({ transport }: { transport: ChatTransport }) {
+  return <ChatProvider transport={transport}><Conversation /></ChatProvider>;
+}
+
+function Conversation() {
+  const { messages, send, status, stop } = useChatContext();
+  return (
+    <Chat style={{ height: 480 }}>
+      <ChatContent>
+        <MessageScroller>
+          {messages.map((message) => (
+            <MessageScrollerItem key={message.id} id={message.id} role={message.role}>
+              <ChatMessageView message={message} />
+            </MessageScrollerItem>
+          ))}
+        </MessageScroller>
+      </ChatContent>
+      <ChatFooter>
+        <ChatComposer onSubmit={send} status={status} onStop={stop} />
+      </ChatFooter>
+    </Chat>
+  );
+}
+```
+- `transport`: ChatTransport — ChatProvider transport returns an async stream of text deltas or typed message parts and receives an AbortSignal.
+- `messages`: readonly ChatMessage[] — Controlled transcript for ChatProvider.
+- `defaultMessages`: readonly ChatMessage[] = [] — Initial transcript when ChatProvider manages its own state.
+- `onMessagesChange`: (messages: ChatMessage[]) => void — Receives transcript updates, including streamed content.
+- `anchorOffset`: number = 16 — Distance in pixels from a new user message to the top of MessageScrollerViewport.
+- `id`: string — Stable message ID for MessageScrollerItem.
+- `role`: MessageRole — MessageScrollerItem role. New user messages become scroll anchors.
+- `scrollToLatestLabel`: string = "Jump to latest message" — Accessible label for the MessageScroller jump button.
+- `webSearch`: boolean = false — Controlled value for the ChatComposer web-search toggle.
+- `deepResearch`: boolean = false — Controlled value for the ChatComposer deep-research toggle.
+- `autoScroll`: boolean = false — autoScroll
+- `alwaysVisible`: boolean = false — alwaysVisible
+- `viewportProps`: Omit<MessageScrollerViewportProps, "children" | "anchorOffset"> [children, anchorOffset] — viewportProps
+- `defaultWebSearch`: boolean = false — defaultWebSearch
+- `onWebSearchChange`: (enabled: boolean) => void — onWebSearchChange
+- `webSearchLabel`: string = "Web search" — webSearchLabel
+- `defaultDeepResearch`: boolean = false — defaultDeepResearch
+- `onDeepResearchChange`: (enabled: boolean) => void — onDeepResearchChange
+- `deepResearchLabel`: string = "Deep research" — deepResearchLabel
+- `errorMessage`: React.ReactNode — errorMessage
+- `onSubmit`: (payload: ChatComposerSubmitPayload) => void — onSubmit
+- `children`: React.ReactNode — children
+- `part`: ChatMessagePart — part
+- `renderTool`: (tool: ChatToolPart) => ReactNode — renderTool
+- `onSuggestion`: (text: string) => void — onSuggestion
+- `onDecision`: (id: string, approved: boolean) => void — onDecision
+- `onRestore`: (id: string) => void — onRestore
+- `labels`: {
+    approve?: string;
+    reject?: string;
+    restore?: string;
+    files?: string;
+    reasoning?: string;
+    context?: string;
+  } — labels
+- `message`: ChatMessage — message
+- `renderMessage`: (message: ChatMessage) => ReactNode — renderMessage
+## Checkbox
+Checkbox with sizes, indeterminate, disabled and locked.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: Checkbox
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-checkbox
+```tsx
+import { Checkbox, Label } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <div className="flex items-center gap-2">
+      <Checkbox id="terms" />
+      <Label htmlFor="terms">Accept terms</Label>
+    </div>
+  );
+}
+```
+- `checked`: boolean | 'indeterminate' [indeterminate] — Controlled state
+- `defaultChecked`: boolean — Initial state
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Control size
+- `disabled`: boolean = false — Faded, non-interactive
+- `locked`: boolean = false — Value visible, toggle blocked (dashed)
+- `onCheckedChange`: (checked) => void — Change handler
+- `id`: string — For Label htmlFor
+## Checkpoint
+Checkpoint is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Checkpoint
+- Dependencies: @dsnewline/utils
+```tsx
+import { Checkpoint } from "@dsnewline/ui";
+
+export function Example() {
+  return <Checkpoint />;
+}
+```
+## Code Block
+Code Block is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: CodeBlock, CodeBlockHeader, CodeBlockActions, CodeBlockCopyButton, CodeBlockContent
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { CodeBlock } from "@dsnewline/ui";
+
+export function Example() {
+  return <CodeBlock />;
+}
+```
+- `size`: CodeBlockSize = "md" — size
+- `variant`: CodeBlockVariant = "default" — variant
+- `copyable`: boolean = false — copyable
+- `copyLabel`: string = "Copy" — copyLabel
+- `copiedLabel`: string = "Copied" — copiedLabel
+- `value`: string — value
+## Collapsible
+Collapsible is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Collapsible, CollapsibleTrigger, CollapsibleContent
+- Dependencies: @dsnewline/utils
+```tsx
+import { Collapsible } from "@dsnewline/ui";
+
+export function Example() {
+  return <Collapsible />;
+}
+```
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `disabled`: boolean = false — disabled
+## Combobox
+Searchable single select.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Combobox
+- Dependencies: —
+```tsx
+import { Combobox } from "@dsnewline/ui";
+
+export function Example() {
+  return <Combobox options={[{ value: "a", label: "Ada" }]} />;
+}
+```
+- `options`: ComboboxOption[] — Items
+- `value / onValueChange`: string — Controlled value
+- `defaultValue`: string — defaultValue
+## Confirmation
+Confirmation is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Confirmation
+- Dependencies: @dsnewline/utils
+```tsx
+import { Confirmation } from "@dsnewline/ui";
+
+export function Example() {
+  return <Confirmation />;
+}
+```
+## Context
+Context is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Context
+- Dependencies: @dsnewline/utils
+```tsx
+import { Context } from "@dsnewline/ui";
+
+export function Example() {
+  return <Context />;
+}
+```
+## Context Menu
+Context Menu is a DSN UI component built on @radix-ui/react-context-menu.
+- Category: overlay
+- Availability: community
+- Version: 0.1.1
+- Exports: ContextMenu, ContextMenuTrigger, ContextMenuContent, ContextMenuItem, ContextMenuCheckboxItem, ContextMenuRadioItem, ContextMenuLabel, ContextMenuSeparator, ContextMenuShortcut, ContextMenuGroup, ContextMenuPortal, ContextMenuSub, ContextMenuSubContent, ContextMenuSubTrigger, ContextMenuRadioGroup
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-context-menu
+```tsx
+import { ContextMenu } from "@dsnewline/ui";
+
+export function Example() {
+  return <ContextMenu />;
+}
+```
+## CountrySelect
+Searchable country picker with flags, dial codes, and localization.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: CountrySelect
+- Dependencies: @dsnewline/flags, @dsnewline/icons, @dsnewline/utils
+```tsx
+import { CountrySelect } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <CountrySelect
+      defaultValue="RU"
+      locale="ru"
+      searchable
+      showFlag
+      showDialCode
+      priorityCountries={["RU", "BY", "KZ"]}
+    />
+  );
+}
+```
+- `value / defaultValue`: string — ISO country
+- `locale`: string = "en" — DisplayNames locale
+- `searchable`: boolean = true — Enable search
+- `showFlag`: boolean = true — Show flag
+- `showDialCode`: boolean = true — Show dial code
+- `priorityCountries`: string[] = [] — Pinned list
+- `excludeCountries`: string[] = [] — Hidden list
+- `onValueChange`: (country) => void — Selection callback
+- `showCountryName`: boolean = true — showCountryName
+- `showChevron`: boolean = true — showChevron
+- `allowedCountries`: string[] = [] — allowedCountries
+- `disabled`: boolean — disabled
+- `readOnly`: boolean — readOnly
+- `required`: boolean — required
+- `error`: boolean — error
+- `placeholder`: string — placeholder
+- `className`: string — className
+- `id`: string — id
+- `name`: string — name
+- `size`: CountrySelectSize = "md" — size
+- `variant`: CountrySelectVariant = "default" — variant
+## Data Grid
+High-performance grid: virtualization, resize, reorder, hide columns, selection.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, TableCaption, DataTable, DataGrid, DataGridToolbar, DataGridPagination, DataGridSearch, DataGridColumnManager, DataGridColumnHeader, DataGridEmpty, DataGridSkeleton, useDataGrid, TextCell, NumberCell, CurrencyCell, PercentageCell, DateCell, DateTimeCell, PhoneCell, EmailCell, LinkCell, AvatarCell, ImageCell, BadgeCell, StatusCell, CheckboxCell, SwitchCell, SelectCell, MultiSelectCell, ProgressCell, RatingCell, IconCell, ColorCell, FileCell, ActionsCell, DropdownCell, CustomCell
+- Dependencies: @tanstack/react-table
+```tsx
+import { DataGrid, AvatarCell, StatusCell } from "@dsnewline/ui";
+
+export function Example({ data, columns }) {
+  return (
+    <DataGrid
+      data={data}
+      columns={columns}
+      virtualized
+      selectable
+      hideableColumns
+      reorderableColumns
+      height={480}
+    />
+  );
+}
+```
+- `virtualized`: boolean = true — Row virtualization
+- `hideableColumns`: boolean = true — Show/hide columns
+- `reorderableColumns`: boolean = true — Drag column order
+- `selectable`: boolean = true — Row selection
+- `height / overscan`: number — Viewport + virtual overscan
+## Date Picker
+Single dates and date ranges in a popover or inline calendar.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: DatePicker, DateRangePicker, MultiDatePicker, parseDatePickerValue
+- Dependencies: @dsnewline/icons, @dsnewline/utils, date-fns, date-fns/locale, react-day-picker
+```tsx
+import { DatePicker } from "@dsnewline/ui";
+
+export function Example() {
+  return <DatePicker />;
+}
+```
+- `trigger`: input | button = "input" — Trigger look
+- `presentation`: popover | inline = "popover" — Display the calendar in a popover or directly in the layout.
+- `formatString`: string = "PPP" — date-fns format
+- `value / onChange`: Date | null / (date?: Date) => void — Controlled date. Pass null for a controlled empty value.
+- `editable`: boolean = false — Allow typed dates to be applied on blur or Enter.
+- `readOnly`: boolean = false — Prevent typing and calendar selection.
+- `minDate / maxDate`: Date — Inclusive date limits for input and calendar selection.
+- `calendarProps`: Pick<CalendarProps, …> — Pass calendar options. Locale and time zone also apply to manual input.
+- `DateRangePicker.value / onChange`: DatePickerRange | null / (range?: DatePickerRange) => void — A range with from and to dates. Intermediate selection can have an undefined to date.
+- `DateRangePicker.calendarProps.min / max`: number — Minimum and maximum nights between range endpoints.
+- `DateRangePicker.closeOnSelect`: boolean = true — Close the popover when both ends of the range are selected.
+- `MultiDatePicker.value / onChange`: Date[] / (dates: Date[]) => void — Selected independent dates.
+- `MultiDatePicker.dimBackground`: boolean = false — Dim the background while the calendar is open.
+- `MultiDatePicker.editable`: boolean = true — Enter successive dates inside the calendar.
+- `defaultValue`: Date = [] — defaultValue
+- `onInputChange`: (text: string) => void — onInputChange
+- `placeholder`: string = "Pick dates" — placeholder
+- `disabled`: boolean = false — disabled
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — size
+- `className`: string — className
+- `id`: string — id
+- `align`: React.ComponentProps<typeof PopoverContent>["align"] = "start" [align] — align
+- `dateInputLabel`: string = "Date to add" — dateInputLabel
+- `addLabel`: string = "Add" — addLabel
+- `doneLabel`: string = "Done" — doneLabel
+- `invalidDateLabel`: string = "Enter an available date." — invalidDateLabel
+## Dialog
+Dialog / sheet / window: sides, overlay, scroll, drag, stack, native.
+- Category: overlay
+- Availability: community
+- Version: 0.1.1
+- Exports: Dialog, DialogTrigger, DialogContent, DialogContentBase, DialogHeader, DialogFooter, DialogTitle, DialogDescription, DialogClose, DialogPortal, DialogOverlay, NativeDialog
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-dialog
+```tsx
+import { Button, Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <Button>Open</Button>
+      </DialogTrigger>
+      <DialogContent side="right">
+        <DialogHeader>
+          <DialogTitle>Panel</DialogTitle>
+        </DialogHeader>
+      </DialogContent>
+    </Dialog>
+  );
+}
+```
+- `modal`: boolean = true — false = stack windows
+- `side`: "center" | "left" | "right" | "top" | "bottom" = "center" [center, left, right, top, bottom] — Placement + animation
+- `size`: "sm" | "md" | "lg" | "xl" | "full" = "md" [sm, md, lg, xl, full] — Width for center dialogs
+- `overlay`: boolean — Dim overlay (default: center only)
+- `inset`: boolean = true — Edge padding for sides
+- `compact`: boolean = false — Less padding
+- `scrollable`: boolean = false — Inner scroll
+- `draggable`: boolean = false — Drag window
+- `showClose`: boolean = true — Close button
+- `dismissible`: boolean = true — false = no X / Esc / outside click
+- `variant (NativeDialog)`: "default" | "alert" | "confirm" | "error" | "loading" = "default" [default, alert, confirm, error, loading] — Preset: alert / confirm / error / preloader
+## Disclosure
+Disclosure is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: 
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Disclosure } from "@dsnewline/ui";
+
+export function Example() {
+  return <Disclosure />;
+}
+```
+## Dropdown Menu
+Displays a menu of actions or functions.
+- Category: overlay
+- Availability: community
+- Version: 0.1.1
+- Exports: DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuCheckboxItem, DropdownMenuRadioItem, DropdownMenuSwitchItem, DropdownMenuColorItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuShortcut, DropdownMenuGroup, DropdownMenuPortal, DropdownMenuSub, DropdownMenuSubContent, DropdownMenuSubTrigger, DropdownMenuRadioGroup, DropdownMenuSearch, DropdownMenuEmpty, DropdownMenuLoading, DropdownMenuFooter, DropdownMenuAccount
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-dropdown-menu
+```tsx
+import {
+  Button,
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="outline">Open</Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent>
+        <DropdownMenuItem icon={<User />}>Profile</DropdownMenuItem>
+        <DropdownMenuItem shortcut="⌘K">Search</DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+```
+- `open`: boolean — Controlled open
+- `onOpenChange`: (open: boolean) => void — Open change
+- `DropdownMenuContent.scrollable`: boolean | number = true — Max height / enable scroll
+- `DropdownMenuContent.mobileSheet`: boolean = false — Bottom sheet under ~640px
+- `DropdownMenuItem.icon`: ReactNode — Leading icon
+- `DropdownMenuItem.shortcut`: ReactNode — Trailing shortcut
+- `DropdownMenuItem.description`: ReactNode — Secondary text
+- `DropdownMenuItem.destructive`: boolean — Danger styling
+- `DropdownMenuItem.avatarSrc / avatarFallback`: string — Avatar item
+- `DropdownMenuSwitchItem.checked`: boolean = false — Switch state
+- `DropdownMenuColorItem.color`: string — Swatch color
+- `DropdownMenuSearch.value / onValueChange`: string / (v) => void — Search field
+- `DropdownMenuFooter.onApply / onReset / count`: () => void / number — Action footer
+- `DropdownMenuAccount.name / email / src`: string — Account header
+- `ContextMenu*`: Radix Context Menu — Same item styles via ContextMenu exports
+- `disablePortal`: boolean = false — Render without Portal (useful for docs / inline previews).
+- `inset`: boolean — inset
+- `onCheckedChange`: (checked: boolean) => void — onCheckedChange
+- `selected`: boolean — selected
+- `onClear`: () => void — onClear
+- `applyLabel`: string = "Apply" — applyLabel
+- `resetLabel`: string = "Reset" — resetLabel
+- `fallback`: string — fallback
+## Field
+Field is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Field, FieldLabel, FieldControl, FieldDescription, FieldError, FieldSuccess, FieldWarning, FieldCounter, FieldAction, FieldGroup, Fieldset, FieldLegend, useField
+- Dependencies: @dsnewline/utils
+```tsx
+import { Field } from "@dsnewline/ui";
+
+export function Example() {
+  return <Field />;
+}
+```
+- `required`: boolean = false — required
+- `disabled`: boolean = false — disabled
+- `readOnly`: boolean = false — readOnly
+- `invalid`: boolean = false — invalid
+- `status`: FieldStatus = "default" — status
+- `size`: FieldSize = "md" — size
+- `orientation`: FieldOrientation = "vertical" — orientation
+- `locale`: string = "en" — locale
+- `floating`: boolean = false — floating
+- `floatingAnimation`: FieldFloatingAnimation = "slide" — floatingAnimation
+- `labelWidth`: number | string — labelWidth
+- `gap`: number | string — gap
+- `children`: React.ReactElement — children
+- `className`: string — className
+- `value`: number — value
+- `max`: number — max
+## File Tree
+File Tree is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: FileTree, FileTreeFolder, FileTreeFile
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { FileTree } from "@dsnewline/ui";
+
+export function Example() {
+  return <FileTree />;
+}
+```
+## Flag
+Local SVG country flag (flag-icons). No CDN, no emoji.
+- Category: data-display
+- Availability: community
+- Version: 0.1.1
+- Exports: Flag, FlagsProvider, useFlagsConfig, FLAG_CODES, FLAG_ICONS_VERSION
+- Dependencies: —
+```tsx
+import { Flag } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Flag country="RU" />
+      <Flag country="US" size={24} />
+      <Flag country="GB" variant="square" />
+    </>
+  );
+}
+```
+- `country`: string — ISO alpha-2
+- `size`: number = 20 — Width px
+- `variant`: "rectangle" | "square" = "rectangle" [rectangle, square] — 4:3 or 1:1
+- `rounded`: boolean | number | string = true — Radius
+- `title`: string — a11y label
+- `assetBase`: string — SVG base path
+- `className`: string — className
+## Form
+Composable fields with optional async validation and error summaries.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Form, FormField, FormItem, FormLabel, FormControl, FormDescription, FormMessage, FormErrorSummary, FormSubmit, FormReset, useFormField
+- Dependencies: @dsnewline/utils, @radix-ui/react-slot
+```tsx
+import { Form, FormField, FormItem, FormLabel, FormControl, Input } from "@dsnewline/ui";
+```
+- `FormField.error`: string — Field error text
+- `Form.errors`: FormErrors — External errors keyed by field name
+- `Form.validate`: (data: FormData) => FormErrors | Promise<FormErrors> — Runs when the form is submitted
+- `Form.onValidSubmit`: (data: FormData) => void | Promise<void> — Receives form data after successful validation
+- `Form.onSubmissionError`: (error: unknown) => void — Handles exceptions from validation or submission
+- `Form.focusFirstError`: boolean = true — Focuses the first invalid named control
+- `name`: string — name
+- `children`: React.ReactNode — children
+## Image
+Photo mosaic with outer-only radius, +N overflow, and fullscreen viewer.
+- Category: data-display
+- Availability: community
+- Version: 0.1.1
+- Exports: Image, ImageViewer
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Image } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Image
+      gap={3}
+      radius="lg"
+      maxHeight={420}
+      items={[
+        { src: "https://…/a.jpg", width: 1200, height: 800, alt: "A" },
+        { src: "https://…/b.jpg", width: 800, height: 1200, alt: "B" },
+      ]}
+    />
+  );
+}
+```
+- `items`: ImageSource[] — Photos (src, alt, width/height)
+- `max`: number = 4 — Visible tiles before +N
+- `gap`: number = 3 — Gap between tiles (px)
+- `radius`: number | "none" | "sm" | "md" | "lg" | "xl" = "md" [none, sm, md, lg, xl] — Outer corners only
+- `maxHeight / maxWidth`: number | string = 420 / 100% — Composition bounds
+- `layout`: "auto" | "row" | "column" | "grid" = "auto" [auto, row, column, grid] — Layout strategy
+- `lazy / viewer`: boolean = true / true — Lazy load + fullscreen viewer
+- `ImageViewer`: component — Swipe, zoom, keyboard navigation
+- `onItemClick`: (index: number, item: ImageSource) => void — onItemClick
+- `open`: boolean — open
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `index`: number — index
+- `onIndexChange`: (index: number) => void — onIndexChange
+- `className`: string — className
+## Inline Citation
+Inline Citation is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: InlineCitation
+- Dependencies: @dsnewline/utils
+```tsx
+import { InlineCitation } from "@dsnewline/ui";
+
+export function Example() {
+  return <InlineCitation />;
+}
+```
+## Input
+Text field with icons, floating label, clear, loading and disabled.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: Input
+- Dependencies: @dsnewline/icons, @dsnewline/utils, motion/react
+```tsx
+import { Input } from "@dsnewline/ui";
+import { Search } from "@dsnewline/icons";
+
+export function Example() {
+  return <Input before={<Search />} clearable placeholder="Search" />;
+}
+```
+- `before`: ReactNode — Leading icon
+- `after`: ReactNode — Trailing icon
+- `label`: string — Label text
+- `floating`: boolean = false — Floating label mode
+- `clearable`: boolean = false — Show clear (X)
+- `onClear`: () => void — Clear callback
+- `loading`: boolean = false — Spinner + disable
+- `defaultFileName`: string — Initial file label
+- `defaultPreviewSrc`: string — Initial image thumb
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Field size
+- `type`: string = "text" — Native input type
+- `placeholder`: string — Placeholder
+- `disabled`: boolean = false — Disable input
+- `aria-invalid`: boolean — Invalid state
+- `value / defaultValue`: string — Controlled / uncontrolled
+- `onChange`: (e) => void — Change handler
+- `className`: string — Extra classes
+## Input OTP
+Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator, InputOTPCountdown, InputOTPResend, REGEXP_ONLY_CHARS, REGEXP_ONLY_DIGITS, REGEXP_ONLY_DIGITS_AND_CHARS
+- Dependencies: @dsnewline/icons, @dsnewline/utils, input-otp
+```tsx
+import { InputOTP, InputOTPCountdown, InputOTPResend } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <InputOTP length={6} groups={[3, 3]} pattern="numeric" label="Code" onComplete={console.log} />
+      <InputOTPCountdown seconds={60} />
+      <InputOTPResend cooldown={60} onResend={async () => {}} />
+    </>
+  );
+}
+```
+- `length / maxLength`: number = 6 — Slot count (aliases)
+- `value / defaultValue / onChange / onComplete`: string / fn — Controlled API; onComplete when filled
+- `size`: xs | sm | md | lg | xl = "md" — Slot size
+- `variant`: default | outline | filled | underline | ghost = "default" — Surface
+- `status / invalid / errorMessage`: default|success|warning|error|info / boolean / node = "default" — Validation visuals
+- `layout`: segmented | grouped | connected | separated = "segmented" — Slot arrangement
+- `pattern`: numeric | alphabetic | alphanumeric | string | RegExp — Allowed characters
+- `groups / separator`: number[] / ReactNode — Grouped slots with separator
+- `mask / maskChar`: boolean / string = false / "•" — Password-style masking
+- `autoFocus / autoSubmit / selectOnFocus / allowPaste / pasteTransformer`: boolean / fn = false — Focus, paste, form submit helpers
+- `clearOnError / clearOnComplete / loading / disabled / readOnly / required`: boolean = false — State helpers
+- `label / description / helperText`: ReactNode — Field copy
+- `gap / spacing / radius / slotClassName / renderSlot`: number|string / fn — Visual tuning
+- `inputMode / autoComplete`: string = numeric* / "one-time-code" — Mobile keyboard + SMS autofill
+- `children`: React.ReactNode — children
+- `onPaste`: React.ClipboardEventHandler<HTMLInputElement> — onPaste
+- `onFocus`: React.FocusEventHandler<HTMLInputElement> — onFocus
+- `onBlur`: React.FocusEventHandler<HTMLInputElement> — onBlur
+- `onInvalid`: (value: string) => void — onInvalid
+- `onClear`: () => void — onClear
+- `placeholder`: string — placeholder
+- `autoAdvance`: boolean = true — Library always advances; kept for API symmetry (default true).
+- `className`: string — className
+- `containerClassName`: string — containerClassName
+- `id`: string — id
+- `index`: number — index
+- `seconds`: number = 60 — seconds
+- `running`: boolean = true — running
+- `onExpire`: () => void — onExpire
+- `format`: (remaining: number) => React.ReactNode — format
+- `cooldown`: number = 60 — cooldown
+- `onResend`: () => void | Promise<void> — onResend
+- `cooldownLabel`: (remaining: number) => React.ReactNode — cooldownLabel
+- `locale`: string — locale
+## Label
+Field label with sizes, status, indicators, and Field composition.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: Label
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-label
+```tsx
+import { Label, Input, Field, FieldLabel, FieldControl } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Field required>
+      <FieldLabel>Email</FieldLabel>
+      <FieldControl>
+        <Input type="email" />
+      </FieldControl>
+    </Field>
+  );
+}
+```
+- `htmlFor`: string — Control id
+- `size`: xs | sm | md | lg | xl | 2xl = "md" — Type size
+- `weight`: normal | medium | semibold | bold = "medium" — Font weight
+- `variant`: default | muted | subtle | strong | uppercase = "default" — Visual tone
+- `status`: default | success | warning | error | info = "default" — Status color
+- `required / optional`: boolean = false — Required / optional indicators
+- `locale`: "en" | "ru" [en, ru] — Indicator localization
+- `icon / endIcon / tooltip / badge / action / counter`: ReactNode — Composition slots (interactive outside <label>)
+- `orientation`: vertical | horizontal | inline = "vertical" — Layout
+- `truncate / maxLines / visuallyHidden`: boolean / number = false — Overflow and SR-only
+- `disabled`: boolean = false — disabled
+- `readOnly`: boolean = false — readOnly
+- `loading`: boolean = false — loading
+- `requiredIndicator`: React.ReactNode — requiredIndicator
+- `optionalText`: React.ReactNode — optionalText
+- `indicatorPosition`: LabelIndicatorPosition = "end" — indicatorPosition
+- `hideRequiredIndicator`: boolean = false — hideRequiredIndicator
+- `description`: React.ReactNode — description
+- `help`: React.ReactNode — help
+- `statusIcon`: boolean | React.ReactNode — statusIcon
+- `startContent`: React.ReactNode — startContent
+- `endContent`: React.ReactNode — endContent
+- `align`: LabelAlign = "start" — align
+- `justify`: LabelJustify = "start" — justify
+- `gap`: number | string — gap
+- `fullWidth`: boolean = false — fullWidth
+- `labelWidth`: number | string — labelWidth
+- `descriptionPosition`: "below" | "end" = "below" [below, end] — descriptionPosition
+- `floating`: boolean = false — floating
+## Message
+Message is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Message, MessageContent, Bubble
+- Dependencies: @dsnewline/utils
+```tsx
+import { Message } from "@dsnewline/ui";
+
+export function Example() {
+  return <Message />;
+}
+```
+## Model Selector
+Model Selector is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: ModelSelector, ModelSelectorProvider, ModelSelectorLogo, ModelSelectorPanel, ModelSelectorTrigger, normalizeModelOption, formatContextWindow, formatModelPrice, modelMatchesQuery, groupModelsByProvider
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { ModelSelector } from "@dsnewline/ui";
+
+export function Example() {
+  return <ModelSelector />;
+}
+```
+- `models`: Array<AiModelOption | ModelOption> — models
+- `children`: React.ReactNode — children
+- `value`: string — value
+- `defaultValue`: string — defaultValue
+- `onValueChange`: (id: string) => void — onValueChange
+- `onModelSelect`: (model: AiModelOption) => void — onModelSelect
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `variant`: ModelSelectorVariant = "dropdown" — variant
+- `label`: string = "Model" — label
+- `placeholder`: string = "Select model" — placeholder
+- `searchPlaceholder`: string = "Search models…" — searchPlaceholder
+- `emptyText`: string = "No models found" — emptyText
+- `favoritesLabel`: string = "Favorites" — favoritesLabel
+- `recentLabel`: string = "Recently used" — recentLabel
+- `favorites`: string[] — favorites
+- `defaultFavorites`: string[] — defaultFavorites
+- `onFavoritesChange`: (ids: string[]) => void — onFavoritesChange
+- `recent`: string[] — recent
+- `defaultRecent`: string[] — defaultRecent
+- `onRecentChange`: (ids: string[]) => void — onRecentChange
+- `recentLimit`: number = 5 — recentLimit
+- `groupByProvider`: boolean = true — groupByProvider
+- `showSearch`: boolean = true — showSearch
+- `showFavorites`: boolean = true — showFavorites
+- `showRecent`: boolean = true — showRecent
+- `showPricing`: boolean = true — showPricing
+- `showCapabilities`: boolean = true — showCapabilities
+- `showContextWindow`: boolean = true — showContextWindow
+- `showUnavailable`: boolean = true — showUnavailable
+- `persistKey`: string — persistKey
+- `disabled`: boolean — disabled
+- `className`: string — className
+- `triggerClassName`: string — triggerClassName
+- `contentClassName`: string — contentClassName
+- `align`: "start" | "center" | "end" = "start" [start, center, end] — align
+- `side`: "top" | "right" | "bottom" | "left" = "bottom" [top, right, bottom, left] — side
+- `renderLogo`: (model: AiModelOption) => React.ReactNode — renderLogo
+- `renderMeta`: (model: AiModelOption) => React.ReactNode — renderMeta
+- `filterFn`: (model: AiModelOption, query: string) => boolean = modelMatchesQuery — filterFn
+- `model`: AiModelOption | null — model
+- `selectedId`: string — selectedId
+- `onSelect`: (id: string) => void — onSelect
+- `query`: string — query
+- `onQueryChange`: (q: string) => void — onQueryChange
+- `onToggleFavorite`: (id: string) => void — onToggleFavorite
+- `listId`: string — listId
+## Motion
+Motion helpers exported from @dsnewline/ui: MotionProvider, transitions, and variants.
+- Category: utilities
+- Availability: community
+- Version: 0.1.1
+- Exports: MotionProvider, dsnTransition, fadeVariants, scaleInVariants, slideUpVariants, popoverVariants, m, AnimatePresence, useReducedMotion, motion
+- Dependencies: motion/react
+```tsx
+import { MotionProvider } from "@dsnewline/ui";
+
+export function Example() {
+  return <MotionProvider />;
+}
+```
+## MultiSelect
+Searchable multi select with chips.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: MultiSelect
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { MultiSelect } from "@dsnewline/ui";
+
+export function Example() {
+  return <MultiSelect options={[{ value: "a", label: "Ada" }]} />;
+}
+```
+- `multiple`: boolean = true — Multi mode
+- `searchable / clearable`: boolean = true — Search & clear
+- `options`: MultiSelectOption[] — options
+- `value`: string[] — Multi values. Ignored when `multiple={false}`.
+- `defaultValue`: string[] — defaultValue
+- `onValueChange`: (value: string[]) => void — onValueChange
+- `filled`: boolean = false — filled
+- `locked`: boolean = false — locked
+- `disabled`: boolean = false — disabled
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — size
+- `placeholder`: string = "Select…" — placeholder
+- `searchPlaceholder`: string = "Search…" — searchPlaceholder
+- `emptyText`: string = "Nothing found" — emptyText
+- `before`: React.ReactNode — Leading icon on trigger
+- `defaultOpen`: boolean = false — Start with the dropdown open (demos).
+- `className`: string — className
+- `id`: string — id
+- `name`: string — name
+## PhoneInput
+Phone field on top of libphonenumber-js. Install @dsnewline/ui — the metadata, formatting and validation ship with the package.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: PhoneInput
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { PhoneInput } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <PhoneInput
+      defaultCountry="RU"
+      locale="ru"
+      label="Телефон"
+      onValueChange={(value) => console.log(value.e164, value.isValid)}
+    />
+  );
+}
+```
+- `layout`: "default" | "compact" | "minimal" | "separated" = "default" [default, compact, minimal, separated] — How the country and number are arranged
+- `variant`: "default" | "outline" | "filled" | "ghost" | "floating" = "default" [default, outline, filled, ghost, floating] — Visual style. floating uses label
+- `size`: "xs" | "sm" | "md" | "lg" = "md" [xs, sm, md, lg] — Control height
+- `format`: "international" | "national" = "international" [international, national] — Number format. Wins over international
+- `international`: boolean = true — Legacy alias: false selects national
+- `placeholderMode`: "example" | "custom" | "none" [example, custom, none] — example from metadata, custom, or empty. Defaults to custom when placeholder is set
+- `placeholderFormat`: "international" | "national" [international, national] — Which example to show. Calling code is omitted if it is already visible
+- `placeholder`: string — Used when placeholderMode is custom
+- `showFlag`: boolean = true — Local SVG flag via CountrySelect
+- `showCountryName`: boolean — Country name. On for default and separated
+- `showDialCode`: boolean — Calling code. Off for minimal. Hidden from the field when shown here
+- `defaultCountry`: string = "US" — Initial ISO country
+- `country`: string — Controlled ISO country
+- `fixedCountry`: boolean | string — Lock the selector. A string locks that country
+- `autoDetectCountry`: boolean = false — Detect while typing. Shared codes such as +7 and +1 do not force a country
+- `allowedCountries`: string[] = [] — ISO allow-list
+- `excludedCountries`: string[] — ISO block-list. excludeCountries is an alias
+- `priorityCountries`: string[] — Pinned at the top of CountrySelect
+- `value / defaultValue`: string = "" — Field text or E.164. Formatted for display
+- `showExtension`: boolean = false — Extension field. Returned separately from E.164
+- `extension / defaultExtension`: string = "" — Extension digits
+- `clearable`: boolean = false — Clear button. Country stays
+- `searchable`: boolean = true — Search inside CountrySelect
+- `showValidation`: boolean = false — Show format validity. Not proof the number exists
+- `validationMode`: "blur" | "change" | "submit" = "blur" [blur, change, submit] — When a finished number may show an error. Incomplete numbers stay quiet while typing
+- `label`: string — Field label. Floats when variant is floating
+- `helperText`: string — Hint under the field
+- `error`: boolean — Force the error style
+- `success`: boolean — Force the success style
+- `disabled / readOnly / required`: boolean = false — Field state
+- `locale`: string = "en" — Country names and messages
+- `onValueChange`: (value: PhoneInputValue) => void — display, e164, country, dialCode, extension, national, international, isValid, isPossible, status
+- `onCountryChange`: (country) => void — CountrySelect value. Same callback as before
+- `onValidationChange`: (state) => void — isValid, isPossible, e164, country, extension, status
+- `excludeCountries`: string[] = [] — Alias of `excludedCountries`, matching CountrySelect.
+- `className`: string — className
+- `id`: string — id
+- `name`: string — name
+## Plan
+Plan is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Plan, PlanStep, PlanProgress, PlanActions, PlanTitle, PlanDescription, PlanStepDescription, PlanSteps
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Plan } from "@dsnewline/ui";
+
+export function Example() {
+  return <Plan />;
+}
+```
+- `id`: string — id
+- `title`: React.ReactNode — title
+- `description`: React.ReactNode — description
+- `status`: PlanStepStatus | PlanPhase = "ready" — status
+- `progress`: number — progress
+- `completedCount`: number — completedCount
+- `totalCount`: number — totalCount
+- `open`: boolean — open
+- `defaultOpen`: boolean = true — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `size`: PlanSize = "md" — size
+- `variant`: PlanVariant = "default" — variant
+- `showProgress`: boolean = true — showProgress
+- `showStatus`: boolean = true — showStatus
+- `editable`: boolean = false — editable
+- `onConfirm`: () => void — onConfirm
+- `onCancel`: () => void — onCancel
+- `confirmLabel`: string = "Confirm" — confirmLabel
+- `cancelLabel`: string = "Cancel" — cancelLabel
+- `confirmed`: boolean = false — confirmed
+- `cancelled`: boolean = false — cancelled
+- `onStepChange`: (change: PlanStepChange) => void — onStepChange
+- `onToggle`: (id: string, open: boolean) => void — onToggle
+- `onAddStep`: (parentId?: string) => void — onAddStep
+- `checked`: boolean — checked
+- `defaultChecked`: boolean — defaultChecked
+- `onCheckedChange`: (checked: boolean) => void — onCheckedChange
+- `dependsOn`: string[] — dependsOn
+- `onRename`: (title: string) => void — onRename
+- `onRemove`: () => void — onRemove
+- `onAddChild`: () => void — onAddChild
+- `showCheckbox`: boolean = true — showCheckbox
+## Popover
+Popover is a DSN UI component built on @radix-ui/react-popover.
+- Category: overlay
+- Availability: community
+- Version: 0.1.1
+- Exports: Popover, PopoverTrigger, PopoverContent, PopoverAnchor, PopoverPortal
+- Dependencies: @dsnewline/utils, @radix-ui/react-popover
+```tsx
+import { Popover } from "@dsnewline/ui";
+
+export function Example() {
+  return <Popover />;
+}
+```
+## Prompt Input
+Prompt Input is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: PromptInput
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { PromptInput } from "@dsnewline/ui";
+
+export function Example() {
+  return <PromptInput />;
+}
+```
+- `value`: string — value
+- `defaultValue`: string = "" — defaultValue
+- `onValueChange`: (value: string) => void — onValueChange
+- `attachments`: PromptAttachment[] — attachments
+- `defaultAttachments`: PromptAttachment[] = [] — defaultAttachments
+- `onAttachmentsChange`: (attachments: PromptAttachment[]) => void — onAttachmentsChange
+- `modelId`: string — modelId
+- `defaultModelId`: string — defaultModelId
+- `onModelChange`: (modelId: string) => void — onModelChange
+- `models`: AiModelOption[] = [] — models
+- `modelSelector`: React.ReactNode | ((ctx: PromptModelSelectorContext) => React.ReactNode) — Slot or render prop for ModelSelector / custom picker.
+- `tools`: PromptToolOption[] — tools
+- `onToolSelect`: (toolId: string) => void — onToolSelect
+- `toolsLabel`: string = "Tools" — toolsLabel
+- `voiceAdapter`: PromptVoiceAdapter — voiceAdapter
+- `onVoiceTranscript`: (transcript: string) => void — onVoiceTranscript
+- `onSubmit`: (payload: PromptSubmitPayload) => void — onSubmit
+- `onStop`: () => void — onStop
+- `status`: PromptInputStatus = "ready" — status
+- `submitMode`: PromptSubmitMode = "enter" — submitMode
+- `placeholder`: string — placeholder
+- `disabled`: boolean = false — disabled
+- `loading`: boolean = false — loading
+- `clearOnSubmit`: boolean = true — clearOnSubmit
+- `accept`: string — accept
+- `attachOnPaste`: boolean = false — attachOnPaste
+- `multiple`: boolean = true — multiple
+- `maxAttachments`: number — maxAttachments
+- `minRows`: number = 1 — minRows
+- `maxRows`: number = 8 — maxRows
+- `submitLabel`: string = "Send" — submitLabel
+- `submitIconOnly`: boolean = false — submitIconOnly
+- `stopLabel`: string = "Stop" — stopLabel
+- `stopIconOnly`: boolean = false — stopIconOnly
+- `attachLabel`: string = "Attach" — attachLabel
+- `voiceLabel`: string = "Voice input" — voiceLabel
+- `header`: React.ReactNode — header
+- `footer`: React.ReactNode — footer
+- `before`: React.ReactNode — before
+- `after`: React.ReactNode — after
+- `toolbarStart`: React.ReactNode — toolbarStart
+- `textareaProps`: Omit<
+    React.ComponentProps<"textarea">,
+    "value" | "defaultValue" | "disabled" | "placeholder"
+  > [textarea, value, defaultValue, disabled, placeholder] — textareaProps
+## Queue
+Queue is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Queue, QueueItem, QueueSection, QueueAttachments, QueueEmpty, createQueueItem, queueItemFromSubmit
+- Dependencies: @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Queue } from "@dsnewline/ui";
+
+export function Example() {
+  return <Queue items={[]} />;
+}
+```
+- `items`: QueueItemData[] — items
+- `defaultItems`: QueueItemData[] = [] — defaultItems
+- `onItemsChange`: (items: QueueItemData[]) => void — onItemsChange
+- `onAdd`: (item: QueueItemData) => void — onAdd
+- `onRemove`: (id: string) => void — onRemove
+- `onEdit`: (id: string, content: string) => void — onEdit
+- `onReorder`: (items: QueueItemData[]) => void — onReorder
+- `onPause`: (id: string) => void — onPause
+- `onResume`: (id: string) => void — onResume
+- `onCancel`: (id: string) => void — onCancel
+- `onRetry`: (id: string) => void — onRetry
+- `title`: React.ReactNode — title
+- `emptyLabel`: React.ReactNode = "Queue is empty" — emptyLabel
+- `addPlaceholder`: string = "Add to queue…" — addPlaceholder
+- `reorderable`: boolean = true — reorderable
+- `editable`: boolean = true — editable
+- `showAdd`: boolean = true — showAdd
+- `maxHeight`: number | string = 280 — maxHeight
+- `labels`: QueueActionLabels — Accessible labels for icon-only actions and drag handles.
+- `children`: React.ReactNode — children
+- `item`: QueueItemData — item
+- `content`: React.ReactNode — content
+- `status`: QueueItemStatus — status
+- `priority`: QueueItemPriority — priority
+- `attachments`: QueueAttachment[] — attachments
+- `detail`: React.ReactNode — detail
+- `dragHandle`: boolean — dragHandle
+- `sortable`: boolean — sortable
+- `editing`: boolean — editing
+- `onEditStart`: () => void — onEditStart
+- `onEditCommit`: (content: string) => void — onEditCommit
+- `onEditCancel`: () => void — onEditCancel
+- `className`: string — className
+- `style`: React.CSSProperties — style
+- `count`: number — count
+- `dragListeners`: React.HTMLAttributes<HTMLButtonElement> — dragListeners
+- `dragAttributes`: React.HTMLAttributes<HTMLButtonElement> — dragAttributes
+## Radio Group
+Single-choice radio set.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: RadioGroup, RadioGroupItem
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-radio-group
+```tsx
+import { Label, RadioGroup, RadioGroupItem } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <RadioGroup defaultValue="a">
+      <div className="flex items-center gap-2">
+        <RadioGroupItem value="a" id="a" />
+        <Label htmlFor="a">A</Label>
+      </div>
+    </RadioGroup>
+  );
+}
+```
+- `RadioGroupItem.size`: sm | md | lg = "md" — Item size
+## Reasoning
+Reasoning is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Reasoning, ReasoningHeader, ReasoningContent, ReasoningTimer
+- Dependencies: @dsnewline/utils
+```tsx
+import { Reasoning } from "@dsnewline/ui";
+
+export function Example() {
+  return <Reasoning />;
+}
+```
+- `id`: string — id
+- `title`: React.ReactNode — title
+- `summary`: React.ReactNode — summary
+- `status`: ReasoningStatus = "complete" — status
+- `duration`: React.ReactNode — duration
+- `startedAt`: number | Date — startedAt
+- `completedAt`: number | Date — completedAt
+- `streaming`: boolean = false — streaming
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `autoCollapseOnComplete`: boolean = true — autoCollapseOnComplete
+- `size`: AiTraceSize = "md" — size
+- `variant`: AiTraceVariant = "default" — variant
+## Select
+Radix Select + MultiSelect: filled, clear, locked, search, avatars, badges.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: Select, SelectGroup, SelectValue, SelectTrigger, SelectContent, SelectLabel, SelectItem, SelectSeparator, SelectScrollUpButton, SelectScrollDownButton
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-select
+```tsx
+import { MultiSelect, Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Select defaultValue="apple">
+        <SelectTrigger filled className="w-56">
+          <SelectValue placeholder="Fruit" />
+        </SelectTrigger>
+        <SelectContent>
+          <SelectItem value="apple">Apple</SelectItem>
+        </SelectContent>
+      </Select>
+      <MultiSelect
+        multiple
+        searchable
+        options={[{ value: "a", label: "Ada", avatarFallback: "A" }]}
+      />
+    </>
+  );
+}
+```
+- `SelectTrigger.filled`: boolean = false — Muted background
+- `SelectTrigger.clearable`: boolean = false — Show clear (X)
+- `SelectTrigger.locked`: boolean = false — Block open, keep look
+- `SelectTrigger.before`: ReactNode — Leading icon / avatar
+- `SelectTrigger.size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Trigger size
+- `MultiSelect.multiple`: boolean = true — Multi with badges
+- `MultiSelect.searchable`: boolean = true — Search field in panel
+- `MultiSelect.emptyText`: string — No results label
+- `MultiSelect.options`: MultiSelectOption[] — label, avatar, icon, description
+- `onClear`: () => void — onClear
+- `clearLabel`: string = "Clear" — clearLabel
+## Separator
+A hairline, label, or chat divider between pieces of content.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Separator, separatorVariants
+- Dependencies: @dsnewline/utils, @radix-ui/react-separator
+```tsx
+import { Separator } from "@dsnewline/ui";
+import { Star } from "@dsnewline/icons";
+
+export function Example() {
+  return (
+    <div className="space-y-4">
+      <Separator />
+      <Separator variant="text" label="or" />
+      <Separator variant="icon" icon={<Star />} label="Favorite" />
+      <Separator variant="date" label="Today" />
+    </div>
+  );
+}
+```
+- `variant`: "default" | "vertical" | "dashed" | "dotted" | "double" | "gradient" | "fade" | "text" | "icon" | "badge" | "section" | "date" | "unread" | "inset" | "glow" = "default" [default, vertical, dashed, dotted, double, gradient, fade, text, icon, badge, section, date, unread, inset, glow] — Visual style
+- `orientation`: "horizontal" | "vertical" = "horizontal" [horizontal, vertical] — Axis. Line styles such as dashed and glow follow it. variant="vertical" forces a solid vertical rule.
+- `label`: ReactNode — Content for text, badge, section, date, and unread. A string is the accessible name. On the default variant it is shown as text.
+- `icon`: ReactNode — Icon for the icon variant. On default, switches the separator to icon.
+- `count`: number — Counter for badge and unread.
+- `decorative`: boolean = true for lines — Hide from assistive tech. Labelled variants default to false.
+- `className`: string — Extra classes
+## Skeleton
+Universal loading placeholder with primitives, templates and synced animations.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Skeleton, SkeletonText, SkeletonHeading, SkeletonAvatar, SkeletonImage, SkeletonButton, SkeletonInput, SkeletonBadge, SkeletonIcon, SkeletonGroup, SkeletonCard, SkeletonProfile, SkeletonTable, SkeletonList, SkeletonChat, SkeletonMessage, SkeletonPost, SkeletonArticle, SkeletonProduct, SkeletonGallery, SkeletonCarousel, SkeletonForm, SkeletonSettings, SkeletonSidebar, SkeletonNavbar, SkeletonDashboard, SkeletonChart, SkeletonCalendar, SkeletonFile, SkeletonNotification, SkeletonPage
+- Dependencies: @dsnewline/utils
+```tsx
+import { SkeletonCard, SkeletonGroup, SkeletonText } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <SkeletonGroup animation="wave">
+      <SkeletonCard />
+      <SkeletonText lines={3} />
+    </SkeletonGroup>
+  );
+}
+```
+- `variant`: "rectangle" | "rounded" | "circle" | "text" = "rounded" [rectangle, rounded, circle, text] — Shape
+- `size`: "xs" | "sm" | "md" | "lg" | "xl" | "2xl" = "md" [xs, sm, md, lg, xl, 2xl] — Preset size
+- `animation`: "pulse" | "shimmer" | "wave" | "fade" | "breathing" | "none" = "pulse" [pulse, shimmer, wave, fade, breathing, none] — CSS animation
+- `width / height / minWidth / maxWidth`: number | string = level <= 2 ? "55%" : "40%" — Box size
+- `radius / aspectRatio`: number | string = "var(--radius-md, 0.5rem)" — Radius and ratio
+- `duration / delay / intensity`: number | string / number — Motion tuning
+- `SkeletonText.lines / lineHeight / lastLineWidth`: number / size / size = 3 — Text lines
+- `count / rows / columns / gap`: number = 4 — Template density
+- `loading / children`: boolean / ReactNode = true — Show children when loaded
+- `SkeletonGroup.animation`: SkeletonAnimation = "wave" — Synced animation for children
+- `level`: 1 | 2 | 3 | 4 | 5 | 6 = 2 — level
+- `withImage`: boolean = true — withImage
+- `withAvatar`: boolean = false — withAvatar
+- `side`: "in" | "out" = "in" [in, out] — side
+- `fields`: number = 4 — fields
+- `items`: number = 7 — items
+- `type`: "bar" | "line" | "pie" = "bar" [bar, line, pie] — type
+## Slider
+Single, range, or multi-thumb slider with sizes, steps, and vertical orientation.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Slider
+- Dependencies: @dsnewline/utils, @radix-ui/react-slider
+```tsx
+import { Slider } from "@dsnewline/ui";
+
+export function Example() {
+  return <Slider defaultValue={[40]} max={100} step={1} />;
+}
+```
+- `size`: sm | md | lg = "md" — Thumb/track size
+- `value / defaultValue`: number[] — 1+ thumbs (range when length ≥ 2)
+- `min / max / step`: number = 0 / 100 / 1 — Bounds and increment
+- `minStepsBetweenThumbs`: number — Gap between thumbs in steps
+- `orientation`: horizontal | vertical = "horizontal" — Axis
+- `inverted / disabled`: boolean — Invert fill / disable
+- `onValueChange / onValueCommit`: (value: number[]) => void — Live and commit callbacks
+## Sources
+Sources is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Sources, Source, SourcesCitation
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Sources } from "@dsnewline/ui";
+
+export function Example() {
+  return <Sources />;
+}
+```
+## Stack Trace
+Stack Trace is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: StackTrace, StackTraceFrame, StackTraceCode
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { StackTrace } from "@dsnewline/ui";
+
+export function Example() {
+  return <StackTrace />;
+}
+```
+- `className`: string — className
+- `title`: React.ReactNode — title
+- `message`: React.ReactNode — message
+- `file`: string — file
+- `line`: number — line
+- `column`: number — column
+- `stack`: StackTraceFrameData[] — stack
+- `open`: boolean — open
+- `defaultOpen`: boolean = true — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `size`: StackTraceSize = "md" — size
+- `variant`: StackTraceVariant = "default" — variant
+- `children`: React.ReactNode — children
+- `onCopy`: () => void — onCopy
+- `systemLabel`: (count: number) => React.ReactNode — systemLabel
+## Subagent
+Subagent is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Subagent, SubagentGroup, SubagentTask, SubagentActions
+- Dependencies: @dsnewline/utils
+```tsx
+import { Subagent } from "@dsnewline/ui";
+
+export function Example() {
+  return <Subagent />;
+}
+```
+- `id`: string — id
+- `name`: React.ReactNode — name
+- `task`: React.ReactNode — task
+- `status`: SubagentStatus = "complete" — status
+- `duration`: React.ReactNode — duration
+- `startedAt`: number | Date — startedAt
+- `completedAt`: number | Date — completedAt
+- `progress`: number — progress
+- `streaming`: boolean = false — streaming
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `onCancel`: () => void — onCancel
+- `onRetry`: () => void — onRetry
+- `cancelLabel`: string = "Cancel" — cancelLabel
+- `retryLabel`: string = "Retry" — retryLabel
+- `size`: AiTraceSize = "md" — size
+- `variant`: AiTraceVariant = "default" — variant
+- `children`: React.ReactNode — children
+- `parallel`: boolean — parallel
+## Suggestion
+Suggestion is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Suggestions, Suggestion, SuggestionSkeleton, SuggestionCategory, suggestionPrompt
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Suggestion } from "@dsnewline/ui";
+
+export function Example() {
+  return <Suggestion items={[]} />;
+}
+```
+- `root`: React.ComponentProps<"div"> [div] — root
+- `title`: React.ComponentProps<"div"> [div] — title
+- `viewport`: React.ComponentProps<"div"> [div] — viewport
+- `list`: React.ComponentProps<"div"> [div] — list
+- `category`: React.ComponentProps<"div"> [div] — category
+- `item`: Omit<React.ComponentProps<"button">, "onClick" | "disabled"> [button, onClick, disabled] — item
+- `icon`: React.ComponentProps<"span"> [span] — icon
+- `body`: React.ComponentProps<"span"> [span] — body
+- `items`: SuggestionItem[] — items
+- `children`: React.ReactNode — children
+- `label`: string — Accessible name for the suggestion group.
+- `variant`: SuggestionsVariant = "chips" — `empty` = starter prompts; `chips` = post-answer follow-ups.
+- `appearance`: SuggestionsAppearance = "chip" — appearance
+- `layout`: SuggestionsLayout — layout
+- `groupByCategory`: boolean = false — Group items that share `category`.
+- `loading`: boolean = false — loading
+- `skeletonCount`: number = 4 — skeletonCount
+- `value`: string | null — Controlled selected item id.
+- `defaultValue`: string | null — defaultValue
+- `onValueChange`: (id: string | null) => void — onValueChange
+- `onSelect`: (item: SuggestionItem) => void — Always fired with the full item when activated.
+- `onFill`: (prompt: string) => void — Fill Prompt Input text (`item.prompt ?? item.label`).
+- `onSend`: (item: SuggestionItem) => void — Send immediately (parent submits to the model).
+- `action`: SuggestionAction = "fill" — Default activation mode when both fill/send handlers exist. - `fill` → `onSelect` + `onFill` - `send` → `onSelect` + `onSend` - `select` → `onSelect` only
+- `disabled`: boolean = false — disabled
+- `slotProps`: SuggestionSlotProps — Optional native props for the structural slots.
+- `id`: string — id
+- `description`: React.ReactNode — description
+- `prompt`: string — prompt
+- `selected`: boolean — selected
+- `count`: number = 4 — count
+## Switch
+Toggle switch with sizes, disabled and locked.
+- Category: forms
+- Availability: community
+- Version: 0.1.1
+- Exports: Switch
+- Dependencies: @dsnewline/utils, @radix-ui/react-switch
+```tsx
+import { Switch, Label } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <div className="flex items-center gap-2">
+      <Switch id="airplane" />
+      <Label htmlFor="airplane">Airplane mode</Label>
+    </div>
+  );
+}
+```
+- `checked`: boolean — Controlled state
+- `defaultChecked`: boolean — Initial state
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Control size
+- `disabled`: boolean = false — Faded, non-interactive
+- `locked`: boolean = false — Value visible, toggle blocked (striped)
+- `onCheckedChange`: (checked: boolean) => void — Change handler
+- `id`: string — For Label htmlFor
+## Tabs
+Unified tabs — segmented, underline, pill, outline, scrollable, closable, and more.
+- Category: navigation
+- Availability: community
+- Version: 0.1.1
+- Exports: Tabs, TabsList, TabsTrigger, TabsContent
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-tabs, motion/react
+```tsx
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Tabs defaultValue="one" variant="segmented" animation="spring">
+      <TabsList>
+        <TabsTrigger value="one">Account</TabsTrigger>
+        <TabsTrigger value="two">Password</TabsTrigger>
+      </TabsList>
+      <TabsContent value="one">Account settings</TabsContent>
+      <TabsContent value="two">Password settings</TabsContent>
+    </Tabs>
+  );
+}
+```
+- `variant`: "segmented" | "underline" | "pill" | "outline" = "segmented" [segmented, underline, pill, outline] — Visual style
+- `size`: "xs" | "sm" | "md" | "lg" = "md" [xs, sm, md, lg] — Control size
+- `animation`: "spring" | "slide" | "fade" | "scale" | "none" = "spring" [spring, slide, fade, scale, none] — Indicator + panel motion
+- `orientation`: "horizontal" | "vertical" = "horizontal" [horizontal, vertical] — Layout direction
+- `fullWidth`: boolean = false — Stretch triggers evenly
+- `loading`: boolean = false — Disable all + spinner on active
+- `value / defaultValue`: string — Controlled / initial tab
+- `onValueChange`: (value: string) => void — Selection change
+- `onReorder`: (order: string[]) => void — After drag reorder
+- `TabsList.scrollable`: boolean = false — Overflow + hover arrows
+- `TabsTrigger.icon`: ReactNode — Leading / icon-only
+- `TabsTrigger.badge`: ReactNode — Count / notification
+- `TabsTrigger.closable`: boolean = false — Show close button
+- `TabsTrigger.draggableTab`: boolean = false — Enable drag reorder
+- `TabsTrigger.asChild`: boolean = false — Compose with Link / <a> for routing
+- `TabsTrigger.disabled / loading`: boolean = false — Per-tab states
+- `showArrows`: boolean | "always" = true [always] — showArrows
+- `prevLabel`: string = "Previous tabs" — prevLabel
+- `nextLabel`: string = "Next tabs" — nextLabel
+- `onClose`: (event: React.SyntheticEvent) => void — onClose
+- `closeLabel`: string = "Close tab" — closeLabel
+## Task
+Task is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Task, TaskItem
+- Dependencies: @dsnewline/utils
+```tsx
+import { Task } from "@dsnewline/ui";
+
+export function Example() {
+  return <Task />;
+}
+```
+## Terminal
+Terminal is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Terminal, TerminalLine, TerminalGroup
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Terminal } from "@dsnewline/ui";
+
+export function Example() {
+  return <Terminal />;
+}
+```
+- `command`: string — Shell command label, e.g. `pnpm lint`.
+- `output`: string — Streamed or final stdout/stderr text (ANSI supported).
+- `status`: TerminalStatus — status
+- `open`: boolean — open
+- `defaultOpen`: boolean — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `streaming`: boolean = false — streaming
+- `autoScroll`: boolean = true — autoScroll
+- `maxHeight`: number | string = 256 — maxHeight
+- `copyable`: boolean = true — copyable
+- `exitCode`: number — exitCode
+- `duration`: React.ReactNode — duration
+- `title`: React.ReactNode — title
+- `children`: React.ReactNode — @deprecated Prefer `command` + `output`. Kept for older docs.
+## Test Results
+Test Results is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: TestResults, TestGroup, TestResult, TestError
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { TestResults } from "@dsnewline/ui";
+
+export function Example() {
+  return <TestResults />;
+}
+```
+- `title`: React.ReactNode — title
+- `summary`: React.ReactNode — summary
+- `status`: TestStatus = "passed" — status
+- `passed`: number — passed
+- `failed`: number — failed
+- `skipped`: number — skipped
+- `duration`: React.ReactNode — duration
+- `open`: boolean — open
+- `defaultOpen`: boolean = true — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `size`: TestSize = "md" — size
+- `variant`: TestVariant = "default" — variant
+- `name`: React.ReactNode — name
+- `className`: string — className
+- `children`: React.ReactNode — children
+- `label`: React.ReactNode — label
+- `error`: React.ReactNode — error
+- `stack`: React.ReactNode — stack
+## Textarea
+Universal multiline field: variants, autosize, counters, Markdown/Code/Composer compositions.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Textarea, TextareaGroup, TextareaCounter, TextareaToolbar, TextareaActions, TextareaFooter, TextareaSkeleton, AutoResizeTextarea, copyTextareaValue
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import {
+  Textarea,
+  AutoResizeTextarea,
+  MarkdownTextarea,
+  MessageComposer,
+  PromptTextarea,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Textarea
+      label="Bio"
+      autoResize
+      showCharacterCount
+      maxLength={240}
+      placeholder="Tell us…"
+    />
+  );
+}
+```
+- `size`: xs | sm | md | lg | xl | 2xl = "md" — Typography / padding / min-height
+- `variant`: default | outline | filled | ghost | underline | minimal | floating = "default" — Surface style
+- `status`: default | success | warning | error | info = "default" — Visual status
+- `label / floating`: ReactNode / boolean = false — Label and floating mode
+- `description / helperText / error / errorMessage / warning / success`: ReactNode = false — Field copy and messages
+- `autoResize / minRows / maxRows / animateResize`: boolean / number = false — Autosize (forces resize=none)
+- `resize / showResizeHandle`: none | vertical | horizontal | both / boolean = "vertical" — Manual resize; disabled while autoResize
+- `maxLength / maxWords / maxLines / limitMode / countMode`: number / hard|soft / utf16|codepoints|grapheme = "hard" — Limits and Unicode counting
+- `showCharacterCount / showWordCount / showLineCount / counterFormatter`: boolean / fn = false — Counters
+- `clearable / loading / required / optional / expandable`: boolean = false — Common field affordances
+- `startContent / endContent / prefix / suffix / header / footer / toolbar / actions`: ReactNode — Slots
+- `onValueChange / onSubmit / onClear / onResize / onLimitReached`: fn — Callbacks
+- `value / defaultValue / onChange / className / style / ref`: native — Controlled / uncontrolled + HTML attrs
+- `minHeight`: number | string — minHeight
+- `maxHeight`: number | string — maxHeight
+- `width`: number | string — width
+- `height`: number | string — height
+- `fullWidth`: boolean = true — fullWidth
+- `radius`: string — radius
+- `minWords`: number — minWords
+- `counterPosition`: TextareaCounterPosition = "outside-end" — counterPosition
+- `onExpand`: () => void — onExpand
+- `locale`: string — locale
+## Textarea Compositions
+Textarea Compositions is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: ExpandableTextarea, MarkdownTextarea, CodeTextarea, MessageComposer, PromptTextarea, renderSafeMarkdown
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { ExpandableTextarea } from "@dsnewline/ui";
+
+export function Example() {
+  return <ExpandableTextarea />;
+}
+```
+- `dialogTitle`: React.ReactNode — dialogTitle
+- `mode`: "write" | "preview" | "split" [write, preview, split] — mode
+- `onModeChange`: (mode: "write" | "preview" | "split") => void [write, preview, split] — onModeChange
+- `tabSize`: number = 2 — tabSize
+- `showLineNumbers`: boolean = true — showLineNumbers
+- `language`: string = "text" — language
+- `onLanguageChange`: (language: string) => void — onLanguageChange
+- `indentOnTab`: boolean = true — indentOnTab
+- `autoIndent`: boolean = true — autoIndent
+- `onAttach`: (files: FileList) => void — onAttach
+- `onEmojiClick`: () => void — onEmojiClick
+- `submitMode`: "enter" | "mod+enter" = "enter" [enter, mod+enter] — submitMode
+- `sending`: boolean = false — sending
+- `submitLabel`: React.ReactNode — submitLabel
+- `extraActions`: React.ReactNode — extraActions
+- `onStop`: () => void — onStop
+- `processing`: boolean = false — processing
+- `modelSlot`: React.ReactNode — modelSlot
+- `toolsSlot`: React.ReactNode — toolsSlot
+- `tokenCount`: number | string — tokenCount
+- `getTokenCount`: (value: string) => number | string | Promise<number | string> — getTokenCount
+## Time Picker
+Hours and minutes selects.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: TimePicker
+- Dependencies: @dsnewline/utils
+```tsx
+import { TimePicker } from "@dsnewline/ui";
+
+export function Example() {
+  return <TimePicker defaultValue="09:30" minuteStep={5} />;
+}
+```
+- `minuteStep`: number = 1 — Minute step
+- `hourStep / secondStep`: number = 1 — Steps for the hour and second columns.
+- `showSeconds`: boolean = false — Show seconds and return HH:mm:ss values.
+- `use24Hour`: boolean = true — Display 24-hour time or separate AM and PM controls. Values use HH:mm in both modes.
+- `hoursLabel / minutesLabel / secondsLabel / periodLabel`: string = "Hours" — Accessible labels for the time controls.
+- `value`: string — value
+- `defaultValue`: string = "00:00" — defaultValue
+- `onValueChange`: (value: string) => void — onValueChange
+- `disabled`: boolean = false — disabled
+- `locked`: boolean = false — locked
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — size
+- `className`: string — className
+- `id`: string — id
+## Toast
+Notification system: types, positions, sizes, variants, animations and blocking overlay.
+- Category: feedback
+- Availability: community
+- Version: 0.1.1
+- Exports: Toaster, toast, blockingToast, BlockingLoadingProvider, LoadingOverlay, useBlockingLoading
+- Dependencies: @dsnewline/icons, @dsnewline/utils, sonner
+```tsx
+import { Button, toast, blockingToast } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Button onClick={() => toast.success("Saved")}>Toast</Button>
+      <Button onClick={() => blockingToast.open({ title: "Syncing…" })}>Block</Button>
+    </>
+  );
+}
+```
+- `toast.*`: success | error | warning | info | loading | promise | … — Typed helpers
+- `position`: 9 positions incl. center-* = "bottom-right" — Per-toast or Toaster default
+- `size`: "xs" | "sm" | "md" | "lg" | "xl" | "full" = "md" [xs, sm, md, lg, xl, full] — Density
+- `variant`: default | solid | soft | outline | glass | … | ios = "default" — Look
+- `animation / enterAnimation`: fade | slide | scale | pop | spring | … = "slide" — Motion
+- `Toaster.offset / gap / zIndex / safeArea`: number | boolean = 16 — Global layout
+- `blockingToast.open / update / success / error`: imperative API = false — Blocking overlay
+- `mobileOffset`: number | string — mobileOffset
+- `container`: HTMLElement | null — container
+- `className`: string — className
+## Toggle
+Pressed/unpressed toggle button.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: Toggle
+- Dependencies: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-toggle
+```tsx
+import { Toggle } from "@dsnewline/ui";
+
+export function Example() {
+  return <Toggle aria-label="Bold">B</Toggle>;
+}
+```
+- `variant`: default | outline = "default" — Look
+- `size`: sm | md | lg = "md" — Size
+- `loading / fullWidth`: boolean — Show the pending state or fill available width.
+- `startContent / endContent`: ReactNode — Content before or after the label.
+## Toggle Group
+Grouped toggles (single or multiple).
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: ToggleGroup, ToggleGroupItem
+- Dependencies: @dsnewline/utils, @radix-ui/react-toggle-group
+```tsx
+import { ToggleGroup, ToggleGroupItem } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <ToggleGroup type="multiple">
+      <ToggleGroupItem value="a">A</ToggleGroupItem>
+      <ToggleGroupItem value="b">B</ToggleGroupItem>
+    </ToggleGroup>
+  );
+}
+```
+- `type`: single | multiple — Selection model
+- `variant / size`: outline | default / sm|md|lg = "default" — Shared look
+- `allowEmpty`: boolean = true — Permit clearing the last selection.
+- `minSelected / maxSelected`: number = 0 — Bound the number of selected items in multiple mode.
+## Tool
+Tool is exported from @dsnewline/ui.
+- Category: ai
+- Availability: community
+- Version: 0.1.1
+- Exports: Tool, ToolGroup, ToolHeader, ToolIcon, ToolTitle, ToolStatus, ToolTrigger, ToolContent, ToolInput, ToolOutput, ToolError, ToolDuration, ToolActions, ToolApproval, toolStateFromAiSdk, toolPropsFromAiSdk
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Tool } from "@dsnewline/ui";
+
+export function Example() {
+  return <Tool />;
+}
+```
+- `id`: string — id
+- `name`: React.ReactNode — name
+- `title`: React.ReactNode — title
+- `description`: React.ReactNode — description
+- `type`: ToolType = "custom" — type
+- `status`: ToolCallStatus = "success" — status
+- `input`: unknown — input
+- `output`: unknown — output
+- `error`: React.ReactNode — error
+- `icon`: React.ReactNode — icon
+- `size`: ToolSize = "md" — size
+- `variant`: ToolVariant = "default" — variant
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `streaming`: boolean = false — streaming
+- `duration`: React.ReactNode — duration
+- `startedAt`: number | Date — startedAt
+- `completedAt`: number | Date — completedAt
+- `showInput`: boolean = true — showInput
+- `showOutput`: boolean = true — showOutput
+- `showStatus`: boolean = true — showStatus
+- `showDuration`: boolean = true — showDuration
+- `autoExpandOnError`: boolean = true — autoExpandOnError
+- `autoCollapseOnComplete`: boolean = false — autoCollapseOnComplete
+- `copyable`: boolean = false — copyable
+- `retryable`: boolean = false — retryable
+- `cancellable`: boolean = false — cancellable
+- `onRetry`: () => void — onRetry
+- `onCancel`: () => void — onCancel
+- `onApprove`: () => void — onApprove
+- `onReject`: () => void — onReject
+- `renderInput`: (input: unknown) => React.ReactNode — renderInput
+- `renderOutput`: (output: unknown) => React.ReactNode — renderOutput
+- `renderError`: (error: React.ReactNode) => React.ReactNode — renderError
+- `approveLabel`: string = "Approve" — approveLabel
+- `rejectLabel`: string = "Reject" — rejectLabel
+- `copyLabel`: string = "Copy" — copyLabel
+- `retryLabel`: string = "Retry" — retryLabel
+- `cancelLabel`: string = "Cancel" — cancelLabel
+## Tooltip
+Hover/focus hints — arrow, rich, shortcuts, status, follow-cursor, truncated.
+- Category: overlay
+- Availability: community
+- Version: 0.1.1
+- Exports: Tooltip, TooltipTrigger, TooltipContent, TooltipProvider, TooltipShortcut, TruncatedTooltip
+- Dependencies: @dsnewline/utils, @radix-ui/react-tooltip
+```tsx
+import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Tooltip>
+      <TooltipTrigger asChild>
+        <Button variant="outline">Hover</Button>
+      </TooltipTrigger>
+      <TooltipContent showArrow side="top">
+        Hint
+      </TooltipContent>
+    </Tooltip>
+  );
+}
+```
+- `delayDuration`: number = Provider 200 — Open delay (ms)
+- `closeDelay`: number = 0 — Close delay (ms)
+- `followCursor`: boolean = false — Follow pointer
+- `side`: "top" | "right" | "bottom" | "left" = "top" [top, right, bottom, left] — Preferred side
+- `align`: "start" | "center" | "end" = "center" [start, center, end] — Alignment
+- `sideOffset`: number = 8 — Distance from trigger
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Content size
+- `variant`: "default" | "inverted" | "glass" | "outline" = "default" [default, inverted, glass, outline] — Visual style
+- `animation`: "fade" | "scale" | "slide" | "spring" | "none" = "scale" [fade, scale, slide, spring, none] — Enter animation
+- `showArrow`: boolean = false — Show arrow
+- `maxWidth`: number | string = 240 — Max width
+- `status`: "success" | "warning" | "error" | "info" [success, warning, error, info] — Status accent
+- `title / description / icon / shortcut`: ReactNode — Rich content slots
+- `TruncatedTooltip`: component — Opens only when text overflows
+- `children`: React.ReactNode — children
+- `content`: React.ReactNode — content
+- `className`: string — className
+- `contentProps`: TooltipContentProps — contentProps
+## Trace
+Trace is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: AiTrace, AiTraceRow, Trace, TraceLine, TraceIcon, TraceTitle, TraceDescription, TraceCollapsible, TraceCollapsibleTrigger, TraceCollapsibleContent
+- Dependencies: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Trace } from "@dsnewline/ui";
+
+export function Example() {
+  return <Trace />;
+}
+```
+- `size`: AiTraceSize = "md" — size
+- `variant`: AiTraceVariant = "default" — variant
+- `title`: React.ReactNode — title
+- `meta`: React.ReactNode — meta
+- `icon`: React.ReactNode — icon
+- `status`: AiTraceStatus = "idle" — status
+- `streaming`: boolean = false — streaming
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `actions`: React.ReactNode — actions
+- `className`: string — className
+- `children`: React.ReactNode — children
+## Use Textarea Autosize
+Use Textarea Autosize is exported from @dsnewline/ui.
+- Category: general
+- Availability: community
+- Version: 0.1.1
+- Exports: useTextareaAutosize
+- Dependencies: —
+```tsx
+import { useTextareaAutosize } from "@dsnewline/ui";
+
+export function Example() {
+  return <useTextareaAutosize />;
+}
+```

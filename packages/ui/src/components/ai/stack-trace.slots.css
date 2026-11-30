@@ -1,0 +1,80 @@
+/* Stack trace-specific rules. They are appended to styles.css. Use tokens only. */
+
+[data-slot="stack-trace"] {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+}
+
+[data-slot="stack-trace"] .stack-trace-root {
+  background: transparent;
+}
+
+[data-slot="stack-trace-copy"] {
+  width: 1.5rem;
+  height: 1.5rem;
+  min-height: 1.5rem;
+  padding: 0;
+}
+
+[data-slot="stack-trace-copy"] svg {
+  width: 14px;
+  height: 14px;
+}
+
+[data-slot="stack-trace-frames"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+[data-slot="stack-trace"] [data-slot="ai-trace-code"] {
+  margin: 0;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+[data-slot="stack-frame-line"] {
+  display: block;
+  padding-inline: 0.375rem;
+  border-radius: var(--radius-sm, 0.25rem);
+}
+
+[data-slot="stack-frame-line"][data-active="true"] {
+  background: color-mix(in srgb, var(--destructive) 18%, transparent);
+}
+
+[data-slot="stack-trace-error-name"],
+[data-slot="stack-trace-error-message"] {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+}
+
+[data-slot="stack-trace"] [data-slot="ai-trace-row"]:not([data-status="error"]) [data-slot="ai-trace-title"] {
+  color: var(--muted-foreground);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+}
+
+[data-slot="stack-trace"] [data-slot="ai-trace-meta"] {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+}
+
+[data-slot="stack-trace"][data-variant="card"] {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg, 0.75rem);
+  background: var(--card);
+  padding: 0.75rem;
+}
+
+[data-slot="stack-trace"][data-size="sm"] [data-slot="ai-trace-code"],
+[data-slot="stack-trace"][data-size="sm"] [data-slot="stack-trace-error-name"],
+[data-slot="stack-trace"][data-size="sm"] [data-slot="stack-trace-error-message"],
+[data-slot="stack-trace"][data-size="sm"] [data-slot="ai-trace-row"]:not([data-status="error"]) [data-slot="ai-trace-title"],
+[data-slot="stack-trace"][data-size="sm"] [data-slot="ai-trace-meta"] {
+  font-size: 11px;
+}

@@ -1,0 +1,423 @@
+{
+  "name": "plan",
+  "title": "Plan",
+  "description": {
+    "en": "Plan is exported from @dsnewline/ui.",
+    "ru": "Plan экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "actions",
+    "change",
+    "data",
+    "description",
+    "dsnewline",
+    "exported",
+    "phase",
+    "plan",
+    "progress",
+    "props",
+    "size",
+    "status",
+    "step",
+    "steps",
+    "title",
+    "variant"
+  ],
+  "exports": [
+    "Plan",
+    "PlanStep",
+    "PlanProgress",
+    "PlanActions",
+    "PlanTitle",
+    "PlanDescription",
+    "PlanStepDescription",
+    "PlanSteps"
+  ],
+  "types": [
+    "PlanStepStatus",
+    "PlanVariant",
+    "PlanSize",
+    "PlanPhase",
+    "PlanStepChange",
+    "PlanStepData",
+    "PlanProps",
+    "PlanStepProps"
+  ],
+  "props": [
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "title",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      }
+    },
+    {
+      "name": "description",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "description",
+        "ru": "description"
+      }
+    },
+    {
+      "name": "status",
+      "type": "PlanStepStatus | PlanPhase",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"ready\""
+    },
+    {
+      "name": "progress",
+      "type": "number",
+      "description": {
+        "en": "progress",
+        "ru": "progress"
+      }
+    },
+    {
+      "name": "completedCount",
+      "type": "number",
+      "description": {
+        "en": "completedCount",
+        "ru": "completedCount"
+      }
+    },
+    {
+      "name": "totalCount",
+      "type": "number",
+      "description": {
+        "en": "totalCount",
+        "ru": "totalCount"
+      }
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "true"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "description": {
+        "en": "collapsible",
+        "ru": "collapsible"
+      },
+      "default": "true"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "size",
+      "type": "PlanSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "PlanVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "showProgress",
+      "type": "boolean",
+      "description": {
+        "en": "showProgress",
+        "ru": "showProgress"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showStatus",
+      "type": "boolean",
+      "description": {
+        "en": "showStatus",
+        "ru": "showStatus"
+      },
+      "default": "true"
+    },
+    {
+      "name": "editable",
+      "type": "boolean",
+      "description": {
+        "en": "editable",
+        "ru": "editable"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onConfirm",
+      "type": "() => void",
+      "description": {
+        "en": "onConfirm",
+        "ru": "onConfirm"
+      }
+    },
+    {
+      "name": "onCancel",
+      "type": "() => void",
+      "description": {
+        "en": "onCancel",
+        "ru": "onCancel"
+      }
+    },
+    {
+      "name": "confirmLabel",
+      "type": "string",
+      "description": {
+        "en": "confirmLabel",
+        "ru": "confirmLabel"
+      },
+      "default": "\"Confirm\""
+    },
+    {
+      "name": "cancelLabel",
+      "type": "string",
+      "description": {
+        "en": "cancelLabel",
+        "ru": "cancelLabel"
+      },
+      "default": "\"Cancel\""
+    },
+    {
+      "name": "confirmed",
+      "type": "boolean",
+      "description": {
+        "en": "confirmed",
+        "ru": "confirmed"
+      },
+      "default": "false"
+    },
+    {
+      "name": "cancelled",
+      "type": "boolean",
+      "description": {
+        "en": "cancelled",
+        "ru": "cancelled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onStepChange",
+      "type": "(change: PlanStepChange) => void",
+      "description": {
+        "en": "onStepChange",
+        "ru": "onStepChange"
+      }
+    },
+    {
+      "name": "onToggle",
+      "type": "(id: string, open: boolean) => void",
+      "description": {
+        "en": "onToggle",
+        "ru": "onToggle"
+      }
+    },
+    {
+      "name": "onAddStep",
+      "type": "(parentId?: string) => void",
+      "description": {
+        "en": "onAddStep",
+        "ru": "onAddStep"
+      }
+    },
+    {
+      "name": "checked",
+      "type": "boolean",
+      "description": {
+        "en": "checked",
+        "ru": "checked"
+      }
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "description": {
+        "en": "defaultChecked",
+        "ru": "defaultChecked"
+      }
+    },
+    {
+      "name": "onCheckedChange",
+      "type": "(checked: boolean) => void",
+      "description": {
+        "en": "onCheckedChange",
+        "ru": "onCheckedChange"
+      }
+    },
+    {
+      "name": "dependsOn",
+      "type": "string[]",
+      "description": {
+        "en": "dependsOn",
+        "ru": "dependsOn"
+      }
+    },
+    {
+      "name": "onRename",
+      "type": "(title: string) => void",
+      "description": {
+        "en": "onRename",
+        "ru": "onRename"
+      }
+    },
+    {
+      "name": "onRemove",
+      "type": "() => void",
+      "description": {
+        "en": "onRemove",
+        "ru": "onRemove"
+      }
+    },
+    {
+      "name": "onAddChild",
+      "type": "() => void",
+      "description": {
+        "en": "onAddChild",
+        "ru": "onAddChild"
+      }
+    },
+    {
+      "name": "showCheckbox",
+      "type": "boolean",
+      "description": {
+        "en": "showCheckbox",
+        "ru": "showCheckbox"
+      },
+      "default": "true"
+    }
+  ],
+  "variants": [
+    {
+      "name": "stepStatus",
+      "values": [
+        "pending",
+        "running",
+        "completed",
+        "complete",
+        "error",
+        "cancelled",
+        "skipped"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "minimal",
+        "timeline",
+        "card"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "checked",
+      "description": {
+        "en": "checked",
+        "ru": "checked"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Plan } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Plan />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-busy, aria-controls, aria-expanded, aria-hidden, aria-label, aria-labelledby, aria-valuemax, aria-valuemin, aria-valuenow.",
+      "ru": "Разметка содержит aria-busy, aria-controls, aria-expanded, aria-hidden, aria-label, aria-labelledby, aria-valuemax, aria-valuemin, aria-valuenow."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/plan",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/plan"
+  }
+}

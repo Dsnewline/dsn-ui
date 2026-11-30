@@ -1,0 +1,276 @@
+{
+  "name": "textarea-compositions",
+  "title": "Textarea Compositions",
+  "description": {
+    "en": "Textarea Compositions is exported from @dsnewline/ui.",
+    "ru": "Textarea Compositions экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "code",
+    "composer",
+    "compositions",
+    "dsnewline",
+    "expandable",
+    "exported",
+    "markdown",
+    "message",
+    "prompt",
+    "props",
+    "render",
+    "safe",
+    "textarea",
+    "textarea-compositions"
+  ],
+  "exports": [
+    "ExpandableTextarea",
+    "MarkdownTextarea",
+    "CodeTextarea",
+    "MessageComposer",
+    "PromptTextarea",
+    "renderSafeMarkdown"
+  ],
+  "types": [
+    "ExpandableTextareaProps",
+    "MarkdownTextareaProps",
+    "CodeTextareaProps",
+    "MessageComposerProps",
+    "PromptTextareaProps"
+  ],
+  "props": [
+    {
+      "name": "dialogTitle",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "dialogTitle",
+        "ru": "dialogTitle"
+      }
+    },
+    {
+      "name": "mode",
+      "type": "\"write\" | \"preview\" | \"split\"",
+      "description": {
+        "en": "mode",
+        "ru": "mode"
+      },
+      "allowedValues": [
+        "write",
+        "preview",
+        "split"
+      ]
+    },
+    {
+      "name": "onModeChange",
+      "type": "(mode: \"write\" | \"preview\" | \"split\") => void",
+      "description": {
+        "en": "onModeChange",
+        "ru": "onModeChange"
+      },
+      "allowedValues": [
+        "write",
+        "preview",
+        "split"
+      ]
+    },
+    {
+      "name": "tabSize",
+      "type": "number",
+      "description": {
+        "en": "tabSize",
+        "ru": "tabSize"
+      },
+      "default": "2"
+    },
+    {
+      "name": "showLineNumbers",
+      "type": "boolean",
+      "description": {
+        "en": "showLineNumbers",
+        "ru": "showLineNumbers"
+      },
+      "default": "true"
+    },
+    {
+      "name": "language",
+      "type": "string",
+      "description": {
+        "en": "language",
+        "ru": "language"
+      },
+      "default": "\"text\""
+    },
+    {
+      "name": "onLanguageChange",
+      "type": "(language: string) => void",
+      "description": {
+        "en": "onLanguageChange",
+        "ru": "onLanguageChange"
+      }
+    },
+    {
+      "name": "indentOnTab",
+      "type": "boolean",
+      "description": {
+        "en": "indentOnTab",
+        "ru": "indentOnTab"
+      },
+      "default": "true"
+    },
+    {
+      "name": "autoIndent",
+      "type": "boolean",
+      "description": {
+        "en": "autoIndent",
+        "ru": "autoIndent"
+      },
+      "default": "true"
+    },
+    {
+      "name": "onAttach",
+      "type": "(files: FileList) => void",
+      "description": {
+        "en": "onAttach",
+        "ru": "onAttach"
+      }
+    },
+    {
+      "name": "onEmojiClick",
+      "type": "() => void",
+      "description": {
+        "en": "onEmojiClick",
+        "ru": "onEmojiClick"
+      }
+    },
+    {
+      "name": "submitMode",
+      "type": "\"enter\" | \"mod+enter\"",
+      "description": {
+        "en": "submitMode",
+        "ru": "submitMode"
+      },
+      "allowedValues": [
+        "enter",
+        "mod+enter"
+      ],
+      "default": "\"enter\""
+    },
+    {
+      "name": "sending",
+      "type": "boolean",
+      "description": {
+        "en": "sending",
+        "ru": "sending"
+      },
+      "default": "false"
+    },
+    {
+      "name": "submitLabel",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "submitLabel",
+        "ru": "submitLabel"
+      }
+    },
+    {
+      "name": "extraActions",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "extraActions",
+        "ru": "extraActions"
+      }
+    },
+    {
+      "name": "onStop",
+      "type": "() => void",
+      "description": {
+        "en": "onStop",
+        "ru": "onStop"
+      }
+    },
+    {
+      "name": "processing",
+      "type": "boolean",
+      "description": {
+        "en": "processing",
+        "ru": "processing"
+      },
+      "default": "false"
+    },
+    {
+      "name": "modelSlot",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "modelSlot",
+        "ru": "modelSlot"
+      }
+    },
+    {
+      "name": "toolsSlot",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "toolsSlot",
+        "ru": "toolsSlot"
+      }
+    },
+    {
+      "name": "tokenCount",
+      "type": "number | string",
+      "description": {
+        "en": "tokenCount",
+        "ru": "tokenCount"
+      }
+    },
+    {
+      "name": "getTokenCount",
+      "type": "(value: string) => number | string | Promise<number | string>",
+      "description": {
+        "en": "getTokenCount",
+        "ru": "getTokenCount"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "button",
+    "dialog",
+    "textarea"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { ExpandableTextarea } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <ExpandableTextarea />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden, aria-label.",
+      "ru": "Разметка содержит aria-hidden, aria-label."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/textarea-compositions.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/textarea-compositions.json"
+  }
+}

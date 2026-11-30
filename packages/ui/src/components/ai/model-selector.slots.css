@@ -1,0 +1,284 @@
+/* Append to styles.css via coordinator */
+
+[data-slot="model-selector"] {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+}
+
+[data-slot="model-selector-trigger"] {
+  max-width: 100%;
+}
+
+[data-slot="model-selector-trigger-value"],
+[data-slot="model-selector-trigger-placeholder"] {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+[data-slot="model-selector-trigger-name"] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="model-selector-chevron"] {
+  width: 0.875rem;
+  height: 0.875rem;
+  flex: none;
+  color: var(--muted-foreground);
+  transition: transform 150ms ease;
+}
+
+[data-slot="model-selector-chevron"][data-state="open"] {
+  transform: rotate(180deg);
+}
+
+[dir="rtl"] [data-slot="model-selector-chevron"][data-state="open"] {
+  transform: rotate(-180deg);
+}
+
+.dsn-model-selector-content {
+  width: min(20rem, calc(100vw - 1.5rem)) !important;
+  min-width: min(18rem, calc(100vw - 1.5rem)) !important;
+  max-width: min(22rem, calc(100vw - 1.5rem));
+  padding: 0;
+  overflow: hidden;
+}
+
+.dsn-model-selector-content[data-density="compact"] {
+  width: min(18rem, calc(100vw - 1.5rem)) !important;
+  min-width: min(16rem, calc(100vw - 1.5rem)) !important;
+}
+
+.dsn-model-selector-dialog [data-slot="model-selector-panel"] {
+  margin-inline: -0.25rem;
+}
+
+[data-slot="model-selector-dialog-description"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[data-slot="model-selector-panel"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+  background: var(--popover, var(--background));
+  color: var(--popover-foreground, var(--foreground));
+}
+
+[data-slot="model-selector-search"] {
+  padding: 0.5rem 0.5rem 0.375rem;
+}
+
+[data-slot="model-selector-list"] {
+  max-height: min(20rem, 50vh);
+  overflow: auto;
+  padding: 0.25rem 0.375rem 0.5rem;
+}
+
+[data-slot="model-selector-empty"] {
+  padding: 1rem 0.75rem;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+[data-slot="model-selector-section"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding-block: 0.25rem;
+}
+
+[data-slot="model-selector-section-label"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.5rem;
+  color: var(--muted-foreground);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+[data-slot="model-selector-section-label"] svg {
+  width: 0.75rem;
+  height: 0.75rem;
+  flex: none;
+}
+
+[data-slot="model-selector-section-list"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.0625rem;
+}
+
+[data-slot="model-selector-separator"] {
+  margin-block: 0.25rem;
+}
+
+[data-slot="model-selector-item"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: stretch;
+  gap: 0.125rem;
+  border-radius: var(--radius-md, 0.5rem);
+}
+
+[data-slot="model-selector-item"]:hover,
+[data-slot="model-selector-item"][data-active="true"] {
+  background: var(--accent);
+}
+
+[data-slot="model-selector-item-button"] {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0;
+  border: 0;
+  border-radius: var(--radius-md, 0.5rem);
+  background: transparent;
+  color: inherit;
+  padding: 0.4375rem 0.5rem;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+[data-slot="model-selector-item-button"]:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+[data-slot="model-selector-item"]:focus-visible,
+[data-slot="model-selector-item-button"]:focus-visible,
+[data-slot="model-selector-favorite"]:focus-visible,
+[data-slot="model-selector-trigger"]:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+[data-slot="model-selector-logo"],
+[data-slot="model-selector-logo-fallback"] {
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.125rem;
+  border-radius: var(--radius-sm, 0.25rem);
+  object-fit: cover;
+}
+
+[data-slot="model-selector-logo-fallback"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font-size: 0.625rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+[data-slot="model-selector-item-copy"] {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+[data-slot="model-selector-label"] {
+  overflow: hidden;
+  color: var(--foreground);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="model-selector-item-meta"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+[data-slot="model-selector-item-description"] {
+  overflow: hidden;
+  color: var(--muted-foreground);
+  font-size: 0.6875rem;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="model-selector-item-tags"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+[data-slot="model-selector-item-tags"] .dsn-badge {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="model-selector-check"],
+[data-slot="model-selector-check-spacer"] {
+  width: 0.875rem;
+  height: 0.875rem;
+  flex: none;
+  margin-top: 0.1875rem;
+  color: var(--foreground);
+}
+
+[data-slot="model-selector-favorite"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  margin: 0.125rem 0.125rem 0.125rem 0;
+  border: 0;
+  border-radius: var(--radius-md, 0.5rem);
+  background: transparent;
+  color: var(--muted-foreground);
+  cursor: pointer;
+}
+
+[dir="rtl"] [data-slot="model-selector-favorite"] {
+  margin: 0.125rem 0 0.125rem 0.125rem;
+}
+
+[data-slot="model-selector-favorite"]:hover {
+  background: var(--muted);
+  color: var(--foreground);
+}
+
+[data-slot="model-selector-favorite"][data-active="true"] {
+  color: var(--warning, var(--primary));
+}
+
+[data-slot="model-selector-favorite"] svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+[data-slot="model-selector-favorite"] svg[data-filled="true"] {
+  fill: currentColor;
+}

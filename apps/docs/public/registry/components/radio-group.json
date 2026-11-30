@@ -1,0 +1,79 @@
+{
+  "name": "radio-group",
+  "title": "Radio Group",
+  "description": {
+    "en": "Single-choice radio set.",
+    "ru": "Группа одиночного выбора."
+  },
+  "category": "general",
+  "keywords": [
+    "выбора",
+    "группа",
+    "одиночного",
+    "group",
+    "item",
+    "props",
+    "radio",
+    "radio-group",
+    "set",
+    "single-choice"
+  ],
+  "exports": [
+    "RadioGroup",
+    "RadioGroupItem"
+  ],
+  "types": [
+    "RadioGroupItemProps"
+  ],
+  "props": [
+    {
+      "name": "RadioGroupItem.size",
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Item size",
+        "ru": "Размер"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-radio-group"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add radio-group"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Label, RadioGroup, RadioGroupItem } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <RadioGroup defaultValue=\"a\">\n      <div className=\"flex items-center gap-2\">\n        <RadioGroupItem value=\"a\" id=\"a\" />\n        <Label htmlFor=\"a\">A</Label>\n      </div>\n    </RadioGroup>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/radio-group",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/radio-group"
+  }
+}

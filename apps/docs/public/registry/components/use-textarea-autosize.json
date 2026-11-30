@@ -1,0 +1,57 @@
+{
+  "name": "use-textarea-autosize",
+  "title": "Use Textarea Autosize",
+  "description": {
+    "en": "Use Textarea Autosize is exported from @dsnewline/ui.",
+    "ru": "Use Textarea Autosize экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "autosize",
+    "dsnewline",
+    "exported",
+    "options",
+    "textarea",
+    "use",
+    "use-textarea-autosize"
+  ],
+  "exports": [
+    "useTextareaAutosize"
+  ],
+  "types": [
+    "UseTextareaAutosizeOptions"
+  ],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { useTextareaAutosize } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <useTextareaAutosize />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json"
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "name": "model-selector",
+  "title": "Model Selector",
+  "description": {
+    "en": "Model Selector is exported from @dsnewline/ui.",
+    "ru": "Model Selector экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "capability",
+    "context",
+    "dsnewline",
+    "exported",
+    "format",
+    "group",
+    "logo",
+    "matches",
+    "model",
+    "model-selector",
+    "models",
+    "normalize",
+    "option",
+    "panel",
+    "price",
+    "props",
+    "provider",
+    "query",
+    "selector",
+    "trigger",
+    "variant",
+    "window"
+  ],
+  "exports": [
+    "ModelSelector",
+    "ModelSelectorProvider",
+    "ModelSelectorLogo",
+    "ModelSelectorPanel",
+    "ModelSelectorTrigger",
+    "normalizeModelOption",
+    "formatContextWindow",
+    "formatModelPrice",
+    "modelMatchesQuery",
+    "groupModelsByProvider"
+  ],
+  "types": [
+    "AiModelCapability",
+    "AiModelOption",
+    "ModelOption",
+    "ModelSelectorVariant",
+    "ModelSelectorProps",
+    "ModelSelectorProviderProps"
+  ],
+  "props": [
+    {
+      "name": "models",
+      "type": "Array<AiModelOption | ModelOption>",
+      "description": {
+        "en": "models",
+        "ru": "models"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "description": {
+        "en": "value",
+        "ru": "value"
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      }
+    },
+    {
+      "name": "onValueChange",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onValueChange",
+        "ru": "onValueChange"
+      }
+    },
+    {
+      "name": "onModelSelect",
+      "type": "(model: AiModelOption) => void",
+      "description": {
+        "en": "onModelSelect",
+        "ru": "onModelSelect"
+      }
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "variant",
+      "type": "ModelSelectorVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"dropdown\""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": {
+        "en": "label",
+        "ru": "label"
+      },
+      "default": "\"Model\""
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      },
+      "default": "\"Select model\""
+    },
+    {
+      "name": "searchPlaceholder",
+      "type": "string",
+      "description": {
+        "en": "searchPlaceholder",
+        "ru": "searchPlaceholder"
+      },
+      "default": "\"Search models…\""
+    },
+    {
+      "name": "emptyText",
+      "type": "string",
+      "description": {
+        "en": "emptyText",
+        "ru": "emptyText"
+      },
+      "default": "\"No models found\""
+    },
+    {
+      "name": "favoritesLabel",
+      "type": "string",
+      "description": {
+        "en": "favoritesLabel",
+        "ru": "favoritesLabel"
+      },
+      "default": "\"Favorites\""
+    },
+    {
+      "name": "recentLabel",
+      "type": "string",
+      "description": {
+        "en": "recentLabel",
+        "ru": "recentLabel"
+      },
+      "default": "\"Recently used\""
+    },
+    {
+      "name": "favorites",
+      "type": "string[]",
+      "description": {
+        "en": "favorites",
+        "ru": "favorites"
+      }
+    },
+    {
+      "name": "defaultFavorites",
+      "type": "string[]",
+      "description": {
+        "en": "defaultFavorites",
+        "ru": "defaultFavorites"
+      }
+    },
+    {
+      "name": "onFavoritesChange",
+      "type": "(ids: string[]) => void",
+      "description": {
+        "en": "onFavoritesChange",
+        "ru": "onFavoritesChange"
+      }
+    },
+    {
+      "name": "recent",
+      "type": "string[]",
+      "description": {
+        "en": "recent",
+        "ru": "recent"
+      }
+    },
+    {
+      "name": "defaultRecent",
+      "type": "string[]",
+      "description": {
+        "en": "defaultRecent",
+        "ru": "defaultRecent"
+      }
+    },
+    {
+      "name": "onRecentChange",
+      "type": "(ids: string[]) => void",
+      "description": {
+        "en": "onRecentChange",
+        "ru": "onRecentChange"
+      }
+    },
+    {
+      "name": "recentLimit",
+      "type": "number",
+      "description": {
+        "en": "recentLimit",
+        "ru": "recentLimit"
+      },
+      "default": "5"
+    },
+    {
+      "name": "groupByProvider",
+      "type": "boolean",
+      "description": {
+        "en": "groupByProvider",
+        "ru": "groupByProvider"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showSearch",
+      "type": "boolean",
+      "description": {
+        "en": "showSearch",
+        "ru": "showSearch"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showFavorites",
+      "type": "boolean",
+      "description": {
+        "en": "showFavorites",
+        "ru": "showFavorites"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showRecent",
+      "type": "boolean",
+      "description": {
+        "en": "showRecent",
+        "ru": "showRecent"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showPricing",
+      "type": "boolean",
+      "description": {
+        "en": "showPricing",
+        "ru": "showPricing"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showCapabilities",
+      "type": "boolean",
+      "description": {
+        "en": "showCapabilities",
+        "ru": "showCapabilities"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showContextWindow",
+      "type": "boolean",
+      "description": {
+        "en": "showContextWindow",
+        "ru": "showContextWindow"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showUnavailable",
+      "type": "boolean",
+      "description": {
+        "en": "showUnavailable",
+        "ru": "showUnavailable"
+      },
+      "default": "true"
+    },
+    {
+      "name": "persistKey",
+      "type": "string",
+      "description": {
+        "en": "persistKey",
+        "ru": "persistKey"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "triggerClassName",
+      "type": "string",
+      "description": {
+        "en": "triggerClassName",
+        "ru": "triggerClassName"
+      }
+    },
+    {
+      "name": "contentClassName",
+      "type": "string",
+      "description": {
+        "en": "contentClassName",
+        "ru": "contentClassName"
+      }
+    },
+    {
+      "name": "align",
+      "type": "\"start\" | \"center\" | \"end\"",
+      "description": {
+        "en": "align",
+        "ru": "align"
+      },
+      "allowedValues": [
+        "start",
+        "center",
+        "end"
+      ],
+      "default": "\"start\""
+    },
+    {
+      "name": "side",
+      "type": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+      "description": {
+        "en": "side",
+        "ru": "side"
+      },
+      "allowedValues": [
+        "top",
+        "right",
+        "bottom",
+        "left"
+      ],
+      "default": "\"bottom\""
+    },
+    {
+      "name": "renderLogo",
+      "type": "(model: AiModelOption) => React.ReactNode",
+      "description": {
+        "en": "renderLogo",
+        "ru": "renderLogo"
+      }
+    },
+    {
+      "name": "renderMeta",
+      "type": "(model: AiModelOption) => React.ReactNode",
+      "description": {
+        "en": "renderMeta",
+        "ru": "renderMeta"
+      }
+    },
+    {
+      "name": "filterFn",
+      "type": "(model: AiModelOption, query: string) => boolean",
+      "description": {
+        "en": "filterFn",
+        "ru": "filterFn"
+      },
+      "default": "modelMatchesQuery"
+    },
+    {
+      "name": "model",
+      "type": "AiModelOption | null",
+      "description": {
+        "en": "model",
+        "ru": "model"
+      }
+    },
+    {
+      "name": "selectedId",
+      "type": "string",
+      "description": {
+        "en": "selectedId",
+        "ru": "selectedId"
+      }
+    },
+    {
+      "name": "onSelect",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onSelect",
+        "ru": "onSelect"
+      }
+    },
+    {
+      "name": "query",
+      "type": "string",
+      "description": {
+        "en": "query",
+        "ru": "query"
+      }
+    },
+    {
+      "name": "onQueryChange",
+      "type": "(q: string) => void",
+      "description": {
+        "en": "onQueryChange",
+        "ru": "onQueryChange"
+      }
+    },
+    {
+      "name": "onToggleFavorite",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onToggleFavorite",
+        "ru": "onToggleFavorite"
+      }
+    },
+    {
+      "name": "listId",
+      "type": "string",
+      "description": {
+        "en": "listId",
+        "ru": "listId"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "selector",
+      "values": [
+        "dropdown",
+        "popover",
+        "dialog"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { ModelSelector } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <ModelSelector />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-controls, aria-describedby, aria-disabled, aria-expanded, aria-haspopup, aria-hidden, aria-label, aria-pressed, aria-selected.",
+      "ru": "Разметка содержит aria-controls, aria-describedby, aria-disabled, aria-expanded, aria-haspopup, aria-hidden, aria-label, aria-pressed, aria-selected."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/model-selector",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/model-selector"
+  }
+}

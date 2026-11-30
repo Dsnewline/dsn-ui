@@ -1,0 +1,49 @@
+{
+  "name": "dsn-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSN UI — Beautiful components. Powerful design system. Built for developers.",
+  "license": "MIT",
+  "author": "DSNewLine",
+  "homepage": "https://ui.dsnewline.ru",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dsnewline/dsn-ui.git"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:e2e": "pnpm --filter @dsnewline/docs test:e2e",
+    "storybook": "pnpm --filter @dsnewline/storybook storybook",
+    "build-storybook": "pnpm --filter @dsnewline/storybook build-storybook",
+    "format": "prettier --write \"**/*.{ts,tsx,md,mdx,json,css,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,md,mdx,json,css,yml,yaml}\"",
+    "clean": "turbo run clean && rimraf node_modules",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "turbo run build --filter=./packages/* && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.7",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.7.1",
+    "rimraf": "^6.0.1",
+    "turbo": "^2.5.8",
+    "typescript": "^5.9.3",
+    "eslint": "^9.39.1",
+    "@dsnewline/eslint-config": "workspace:*"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  }
+}

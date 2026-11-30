@@ -1,0 +1,263 @@
+{
+  "name": "input",
+  "title": "Input",
+  "description": {
+    "en": "Text field with icons, floating label, clear, loading and disabled.",
+    "ru": "Поле с иконками, floating label, clear, loading и disabled."
+  },
+  "category": "forms",
+  "keywords": [
+    "иконками",
+    "поле",
+    "clear",
+    "disabled",
+    "field",
+    "floating",
+    "forms",
+    "icons",
+    "input",
+    "label",
+    "loading",
+    "props",
+    "text"
+  ],
+  "exports": [
+    "Input"
+  ],
+  "types": [
+    "InputProps"
+  ],
+  "props": [
+    {
+      "name": "before",
+      "type": "ReactNode",
+      "description": {
+        "en": "Leading icon",
+        "ru": "Иконка слева"
+      }
+    },
+    {
+      "name": "after",
+      "type": "ReactNode",
+      "description": {
+        "en": "Trailing icon",
+        "ru": "Иконка справа"
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": {
+        "en": "Label text",
+        "ru": "Текст лейбла"
+      }
+    },
+    {
+      "name": "floating",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Floating label mode",
+        "ru": "Floating label"
+      }
+    },
+    {
+      "name": "clearable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Show clear (X)",
+        "ru": "Крестик очистки"
+      }
+    },
+    {
+      "name": "onClear",
+      "type": "() => void",
+      "description": {
+        "en": "Clear callback",
+        "ru": "Колбэк очистки"
+      }
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Spinner + disable",
+        "ru": "Спиннер + блок"
+      }
+    },
+    {
+      "name": "defaultFileName",
+      "type": "string",
+      "description": {
+        "en": "Initial file label",
+        "ru": "Начальное имя файла"
+      }
+    },
+    {
+      "name": "defaultPreviewSrc",
+      "type": "string",
+      "description": {
+        "en": "Initial image thumb",
+        "ru": "Начальное превью фото"
+      }
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Field size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "type",
+      "type": "string",
+      "default": "\"text\"",
+      "description": {
+        "en": "Native input type",
+        "ru": "Тип input"
+      }
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "Placeholder",
+        "ru": "Плейсхолдер"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Disable input",
+        "ru": "Блокирует поле"
+      }
+    },
+    {
+      "name": "aria-invalid",
+      "type": "boolean",
+      "description": {
+        "en": "Invalid state",
+        "ru": "Ошибка"
+      }
+    },
+    {
+      "name": "value / defaultValue",
+      "type": "string",
+      "description": {
+        "en": "Controlled / uncontrolled",
+        "ru": "Контроль / без"
+      }
+    },
+    {
+      "name": "onChange",
+      "type": "(e) => void",
+      "description": {
+        "en": "Change handler",
+        "ru": "Обработчик"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "Extra classes",
+        "ru": "Доп. классы"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "Disable input",
+        "ru": "Блокирует поле"
+      }
+    },
+    {
+      "name": "loading",
+      "description": {
+        "en": "Spinner + disable",
+        "ru": "Спиннер + блок"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "en": "Floating label moves on focus / value",
+      "ru": "Floating label двигается на focus / value"
+    },
+    {
+      "en": "Clear button appears when value exists",
+      "ru": "Крестик появляется при наличии значения"
+    },
+    {
+      "en": "Loading spinner uses animate-spin",
+      "ru": "Спиннер loading — animate-spin"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "motion/react"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add input"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Input } from \"@dsnewline/ui\";\nimport { Search } from \"@dsnewline/icons\";\n\nexport function Example() {\n  return <Input before={<Search />} clearable placeholder=\"Search\" />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    },
+    {
+      "en": "disabled lowers opacity and blocks pointer",
+      "ru": "disabled снижает opacity и блокирует клик"
+    },
+    {
+      "en": "Clear has aria-label",
+      "ru": "Clear с aria-label"
+    },
+    {
+      "en": "Floating label uses htmlFor",
+      "ru": "Floating label связан через htmlFor"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/input",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/input"
+  }
+}

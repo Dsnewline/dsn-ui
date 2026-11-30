@@ -1,0 +1,409 @@
+/* Plan-specific rules. They are appended to styles.css. Use tokens only. */
+
+[data-slot="plan"] {
+  --plan-icon: 16px;
+  --plan-line: color-mix(in srgb, var(--foreground) 18%, var(--border));
+  position: relative;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted-foreground);
+  padding: 0;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+[data-slot="plan"][data-size="sm"] {
+  --plan-icon: 14px;
+  font-size: 0.75rem;
+}
+
+[data-slot="plan"][data-size="lg"] {
+  --plan-icon: 18px;
+  font-size: 1rem;
+}
+
+[data-slot="plan"][data-variant="card"] {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg, 0.75rem);
+  background: var(--card);
+  color: var(--card-foreground, var(--foreground));
+  padding: 0.625rem 0.75rem;
+}
+
+[data-slot="plan"][data-variant="timeline"] {
+  --plan-line: color-mix(in srgb, var(--foreground) 28%, var(--border));
+}
+
+[data-slot="plan-header"] {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.375rem 0.5rem;
+  min-height: var(--plan-icon);
+}
+
+[data-slot="plan-trigger"] {
+  display: flex;
+  width: auto;
+  max-width: 100%;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.125rem;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+  text-align: start;
+  cursor: pointer;
+}
+
+[data-slot="plan-trigger"][data-static="true"] {
+  cursor: default;
+}
+
+[data-slot="plan-trigger"]:hover {
+  color: var(--foreground);
+}
+
+[data-slot="plan-trigger"]:focus-visible,
+[data-slot="plan-step-trigger"]:focus-visible,
+[data-slot="plan-actions"] :focus-visible,
+[data-slot="plan-step-edit"] :focus-visible,
+[data-slot="plan-add"]:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm, 0.25rem);
+}
+
+[data-slot="plan-trigger"]:disabled,
+[data-slot="plan-step-trigger"]:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+[data-slot="plan-label"] {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+[data-slot="plan-title"] {
+  margin: 0;
+  color: var(--foreground);
+  font-size: inherit;
+  font-weight: 500;
+}
+
+[data-slot="plan-description"] {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+[data-slot="plan-badge"] {
+  text-transform: capitalize;
+}
+
+[data-slot="plan-count"] {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-slot="plan-progress"] {
+  height: 2px;
+  width: 100%;
+  margin-block: 0.5rem 0.375rem;
+  overflow: hidden;
+  border-radius: var(--radius-sm, 0.25rem);
+  background: var(--muted);
+}
+
+[data-slot="plan-progress-bar"] {
+  display: block;
+  height: 100%;
+  background: color-mix(in srgb, var(--foreground) 36%, transparent);
+  transition: width 240ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-slot="plan"][data-status="error"] [data-slot="plan-progress-bar"] {
+  background: var(--destructive);
+}
+
+[data-slot="plan"][data-status="executing"] [data-slot="plan-progress-bar"],
+[data-slot="plan"][data-status="running"] [data-slot="plan-progress-bar"] {
+  background: color-mix(in srgb, var(--foreground) 55%, transparent);
+}
+
+[data-slot="plan-steps"] {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-slot="plan-step"] {
+  position: relative;
+  display: block;
+  align-items: unset;
+  gap: 0;
+  animation: dsn-tool-in 240ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-slot="plan-connector"] {
+  display: none;
+}
+
+[data-slot="plan"][data-variant="timeline"] [data-slot="plan-steps"] > [data-slot="plan-step"] > [data-slot="plan-connector"],
+[data-slot="plan"]:not([data-variant="minimal"]) [data-slot="plan-steps"] > [data-slot="plan-step"] > [data-slot="plan-connector"] {
+  display: block;
+  position: absolute;
+  inset-inline-start: calc(var(--plan-icon) / 2);
+  top: calc(var(--plan-icon) + 0.2rem);
+  bottom: 0;
+  width: 1px;
+  background: var(--plan-line);
+  transform-origin: top;
+  pointer-events: none;
+}
+
+[data-slot="plan-steps"] > [data-slot="plan-step"]:last-child > [data-slot="plan-connector"] {
+  display: none;
+}
+
+[data-slot="plan-step-header"] {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--plan-icon);
+}
+
+[data-slot="plan-grip"] {
+  display: inline-flex;
+  flex: none;
+  color: var(--muted-foreground);
+  opacity: 0.55;
+}
+
+[data-slot="plan-grip"] svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+[data-slot="plan-status-icon"] {
+  display: inline-flex;
+  width: var(--plan-icon);
+  height: var(--plan-icon);
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--background);
+  box-shadow: 0 0 0 3px var(--background);
+  color: var(--muted-foreground);
+}
+
+[data-slot="plan-status-icon"] svg,
+[data-slot="plan-chevron"] svg {
+  width: var(--plan-icon);
+  height: var(--plan-icon);
+}
+
+[data-slot="plan-status-icon"][data-status="running"] {
+  color: var(--foreground);
+}
+
+[data-slot="plan-status-icon"][data-status="running"] svg {
+  animation: dsn-ai-spin 0.8s linear infinite;
+}
+
+[data-slot="plan-status-icon"][data-status="completed"],
+[data-slot="plan-status-icon"][data-status="complete"] {
+  color: var(--muted-foreground);
+}
+
+[data-slot="plan-status-icon"][data-status="error"] {
+  color: var(--destructive);
+}
+
+[data-slot="plan-status-icon"][data-status="cancelled"],
+[data-slot="plan-status-icon"][data-status="skipped"] {
+  color: var(--muted-foreground);
+}
+
+[data-slot="plan-step-trigger"] {
+  display: inline-flex;
+  width: auto;
+  max-width: 100%;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+  text-align: start;
+  cursor: pointer;
+}
+
+[data-slot="plan-step-trigger"][data-static="true"] {
+  cursor: default;
+}
+
+[data-slot="plan-step-trigger"]:hover {
+  color: var(--foreground);
+}
+
+[data-slot="plan-step-label"] {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+[data-slot="plan-step-title"] {
+  margin: 0;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+[data-slot="plan-step"][data-status="pending"] [data-slot="plan-step-title"],
+[data-slot="plan-step"][data-status="skipped"] [data-slot="plan-step-title"],
+[data-slot="plan-step"][data-status="cancelled"] [data-slot="plan-step-title"] {
+  color: var(--muted-foreground);
+}
+
+[data-slot="plan-step"][data-status="error"] [data-slot="plan-step-title"] {
+  color: var(--destructive);
+}
+
+[data-slot="plan-step"][data-status="completed"] [data-slot="plan-step-title"],
+[data-slot="plan-step"][data-status="complete"] [data-slot="plan-step-title"],
+[data-slot="plan-step"][data-checked="true"][data-status="completed"] [data-slot="plan-step-title"] {
+  color: var(--muted-foreground);
+}
+
+[data-slot="plan-step-meta"] {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+[data-slot="plan-step-meta"][data-status="error"] {
+  color: var(--destructive);
+}
+
+[data-slot="plan-chevron"] {
+  display: inline-flex;
+  flex: none;
+  color: var(--muted-foreground);
+  transition: transform 240ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-slot="plan-chevron"][data-state="open"] {
+  transform: rotate(90deg);
+}
+
+[dir="rtl"] [data-slot="plan-chevron"][data-state="closed"] {
+  transform: rotate(180deg);
+}
+
+[data-slot="plan-nested"] {
+  margin-inline-start: calc(var(--plan-icon) / 2);
+  margin-top: 0.125rem;
+  margin-bottom: 0.25rem;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 1px solid var(--plan-line);
+}
+
+[data-slot="plan"][data-variant="minimal"] [data-slot="plan-panel"],
+[data-slot="plan"][data-variant="minimal"] [data-slot="plan-chevron"],
+[data-slot="plan"][data-variant="minimal"] [data-slot="plan-connector"] {
+  display: none;
+}
+
+[data-slot="plan-step-body"] {
+  margin: 0.25rem 0;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+[data-slot="plan-step-deps"] {
+  margin: 0.125rem 0 0.375rem;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+}
+
+[data-slot="plan-step-rename"] {
+  min-width: 8rem;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm, 0.25rem);
+  background: var(--background);
+  color: var(--foreground);
+  font: inherit;
+  padding: 0.125rem 0.375rem;
+}
+
+[data-slot="plan-step-edit"],
+[data-slot="plan-edit-bar"],
+[data-slot="plan-actions"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+[data-slot="plan-step-edit"] {
+  margin-inline-start: auto;
+}
+
+[data-slot="plan-edit-bar"],
+[data-slot="plan-actions"] {
+  margin-top: 0.625rem;
+}
+
+[data-slot="plan-actions-result"] {
+  margin: 0.5rem 0 0;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+
+[data-slot="plan-add"] {
+  gap: 0.25rem;
+}
+
+[data-slot="plan-nested"] [data-slot="plan-steps"] {
+  margin-top: 0.25rem;
+}
+
+[data-slot="plan-nested"] [data-slot="plan-steps"] > [data-slot="plan-step"] > [data-slot="plan-connector"] {
+  inset-inline-start: calc(var(--plan-icon) / 2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="plan-status-icon"][data-status="running"] svg,
+  [data-slot="plan-step"],
+  [data-slot="plan-connector"],
+  [data-slot="plan-progress-bar"] {
+    animation: none;
+    transition: none;
+  }
+
+  [data-slot="plan-chevron"] {
+    transition: none;
+  }
+}

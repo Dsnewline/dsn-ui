@@ -1,0 +1,72 @@
+{
+  "name": "sources",
+  "title": "Sources",
+  "description": {
+    "en": "Sources is exported from @dsnewline/ui.",
+    "ru": "Sources экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "citation",
+    "dsnewline",
+    "exported",
+    "item",
+    "size",
+    "source",
+    "sources",
+    "variant"
+  ],
+  "exports": [
+    "Sources",
+    "Source",
+    "SourcesCitation"
+  ],
+  "types": [
+    "SourceItem",
+    "SourcesSize",
+    "SourcesVariant"
+  ],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "trace"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Sources } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Sources />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden, aria-label.",
+      "ru": "Разметка содержит aria-hidden, aria-label."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/sources",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/sources"
+  }
+}

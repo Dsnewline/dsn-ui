@@ -1,0 +1,519 @@
+{
+  "name": "phone-input",
+  "title": "PhoneInput",
+  "description": {
+    "en": "Phone field on top of libphonenumber-js. Install @dsnewline/ui — the metadata, formatting and validation ship with the package.",
+    "ru": "Поле телефона поверх libphonenumber-js. Достаточно @dsnewline/ui: метаданные, формат и проверка идут вместе с пакетом."
+  },
+  "category": "forms",
+  "keywords": [
+    "вместе",
+    "достаточно",
+    "идут",
+    "метаданные",
+    "пакетом",
+    "поверх",
+    "поле",
+    "проверка",
+    "телефона",
+    "формат",
+    "dsnewline",
+    "field",
+    "format",
+    "formatting",
+    "input",
+    "install",
+    "layout",
+    "libphonenumber-js",
+    "metadata",
+    "mode",
+    "package",
+    "phone",
+    "phone-input",
+    "placeholder",
+    "props",
+    "ship",
+    "size",
+    "state",
+    "status",
+    "top",
+    "validation",
+    "value",
+    "variant"
+  ],
+  "exports": [
+    "PhoneInput"
+  ],
+  "types": [
+    "PhoneInputProps",
+    "PhoneInputValue",
+    "PhoneInputSize",
+    "PhoneInputVariant",
+    "PhoneInputLayout",
+    "PhoneInputFormat",
+    "PhonePlaceholderMode",
+    "PhoneValidationMode",
+    "PhoneValidationState",
+    "PhoneFieldStatus"
+  ],
+  "props": [
+    {
+      "name": "layout",
+      "type": "\"default\" | \"compact\" | \"minimal\" | \"separated\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "How the country and number are arranged",
+        "ru": "Как расположены страна и номер"
+      },
+      "allowedValues": [
+        "default",
+        "compact",
+        "minimal",
+        "separated"
+      ]
+    },
+    {
+      "name": "variant",
+      "type": "\"default\" | \"outline\" | \"filled\" | \"ghost\" | \"floating\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Visual style. floating uses label",
+        "ru": "Стиль. floating использует label"
+      },
+      "allowedValues": [
+        "default",
+        "outline",
+        "filled",
+        "ghost",
+        "floating"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "\"xs\" | \"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Control height",
+        "ru": "Высота"
+      },
+      "allowedValues": [
+        "xs",
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "format",
+      "type": "\"international\" | \"national\"",
+      "default": "\"international\"",
+      "description": {
+        "en": "Number format. Wins over international",
+        "ru": "Формат номера. Важнее international"
+      },
+      "allowedValues": [
+        "international",
+        "national"
+      ]
+    },
+    {
+      "name": "international",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Legacy alias: false selects national",
+        "ru": "Совместимость: false — национальный формат"
+      }
+    },
+    {
+      "name": "placeholderMode",
+      "type": "\"example\" | \"custom\" | \"none\"",
+      "description": {
+        "en": "example from metadata, custom, or empty. Defaults to custom when placeholder is set",
+        "ru": "Пример из метаданных, свой текст или пусто"
+      },
+      "allowedValues": [
+        "example",
+        "custom",
+        "none"
+      ]
+    },
+    {
+      "name": "placeholderFormat",
+      "type": "\"international\" | \"national\"",
+      "description": {
+        "en": "Which example to show. Calling code is omitted if it is already visible",
+        "ru": "Какой пример показать. Код не дублируется, если он уже виден"
+      },
+      "allowedValues": [
+        "international",
+        "national"
+      ]
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "Used when placeholderMode is custom",
+        "ru": "Текст при placeholderMode=custom"
+      }
+    },
+    {
+      "name": "showFlag",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Local SVG flag via CountrySelect",
+        "ru": "Локальный SVG-флаг через CountrySelect"
+      }
+    },
+    {
+      "name": "showCountryName",
+      "type": "boolean",
+      "description": {
+        "en": "Country name. On for default and separated",
+        "ru": "Название страны. Включено для default и separated"
+      }
+    },
+    {
+      "name": "showDialCode",
+      "type": "boolean",
+      "description": {
+        "en": "Calling code. Off for minimal. Hidden from the field when shown here",
+        "ru": "Телефонный код. Выключен у minimal. Не повторяется в поле"
+      }
+    },
+    {
+      "name": "defaultCountry",
+      "type": "string",
+      "default": "\"US\"",
+      "description": {
+        "en": "Initial ISO country",
+        "ru": "Начальная страна ISO"
+      }
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": {
+        "en": "Controlled ISO country",
+        "ru": "Управляемая страна ISO"
+      }
+    },
+    {
+      "name": "fixedCountry",
+      "type": "boolean | string",
+      "description": {
+        "en": "Lock the selector. A string locks that country",
+        "ru": "Запретить смену. Строка фиксирует страну"
+      }
+    },
+    {
+      "name": "autoDetectCountry",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Detect while typing. Shared codes such as +7 and +1 do not force a country",
+        "ru": "Определять при вводе. Общие коды вроде +7 и +1 страну не навязывают"
+      }
+    },
+    {
+      "name": "allowedCountries",
+      "type": "string[]",
+      "default": "[]",
+      "description": {
+        "en": "ISO allow-list",
+        "ru": "Разрешённые ISO"
+      }
+    },
+    {
+      "name": "excludedCountries",
+      "type": "string[]",
+      "description": {
+        "en": "ISO block-list. excludeCountries is an alias",
+        "ru": "Скрытые ISO. excludeCountries — то же самое"
+      }
+    },
+    {
+      "name": "priorityCountries",
+      "type": "string[]",
+      "description": {
+        "en": "Pinned at the top of CountrySelect",
+        "ru": "Закреплены сверху CountrySelect"
+      }
+    },
+    {
+      "name": "value / defaultValue",
+      "type": "string",
+      "default": "\"\"",
+      "description": {
+        "en": "Field text or E.164. Formatted for display",
+        "ru": "Текст поля или E.164. Показывается отформатированным"
+      }
+    },
+    {
+      "name": "showExtension",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Extension field. Returned separately from E.164",
+        "ru": "Поле добавочного. В ответе отдельно от E.164"
+      }
+    },
+    {
+      "name": "extension / defaultExtension",
+      "type": "string",
+      "default": "\"\"",
+      "description": {
+        "en": "Extension digits",
+        "ru": "Цифры добавочного"
+      }
+    },
+    {
+      "name": "clearable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Clear button. Country stays",
+        "ru": "Кнопка очистки. Страна остаётся"
+      }
+    },
+    {
+      "name": "searchable",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Search inside CountrySelect",
+        "ru": "Поиск в CountrySelect"
+      }
+    },
+    {
+      "name": "showValidation",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Show format validity. Not proof the number exists",
+        "ru": "Показать корректность формата. Не доказательство, что номер существует"
+      }
+    },
+    {
+      "name": "validationMode",
+      "type": "\"blur\" | \"change\" | \"submit\"",
+      "default": "\"blur\"",
+      "description": {
+        "en": "When a finished number may show an error. Incomplete numbers stay quiet while typing",
+        "ru": "Когда показывать ошибку. Незавершённый номер молчит во время ввода"
+      },
+      "allowedValues": [
+        "blur",
+        "change",
+        "submit"
+      ]
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": {
+        "en": "Field label. Floats when variant is floating",
+        "ru": "Подпись. Плавает при variant=floating"
+      }
+    },
+    {
+      "name": "helperText",
+      "type": "string",
+      "description": {
+        "en": "Hint under the field",
+        "ru": "Подсказка под полем"
+      }
+    },
+    {
+      "name": "error",
+      "type": "boolean",
+      "description": {
+        "en": "Force the error style",
+        "ru": "Принудительная ошибка"
+      }
+    },
+    {
+      "name": "success",
+      "type": "boolean",
+      "description": {
+        "en": "Force the success style",
+        "ru": "Принудительный успех"
+      }
+    },
+    {
+      "name": "disabled / readOnly / required",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Field state",
+        "ru": "Состояние поля"
+      }
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "default": "\"en\"",
+      "description": {
+        "en": "Country names and messages",
+        "ru": "Названия стран и сообщения"
+      }
+    },
+    {
+      "name": "onValueChange",
+      "type": "(value: PhoneInputValue) => void",
+      "description": {
+        "en": "display, e164, country, dialCode, extension, national, international, isValid, isPossible, status",
+        "ru": "display, e164, country, dialCode, extension, national, international, isValid, isPossible, status"
+      }
+    },
+    {
+      "name": "onCountryChange",
+      "type": "(country) => void",
+      "description": {
+        "en": "CountrySelect value. Same callback as before",
+        "ru": "Значение CountrySelect. Прежний колбэк"
+      }
+    },
+    {
+      "name": "onValidationChange",
+      "type": "(state) => void",
+      "description": {
+        "en": "isValid, isPossible, e164, country, extension, status",
+        "ru": "isValid, isPossible, e164, country, extension, status"
+      }
+    },
+    {
+      "name": "excludeCountries",
+      "type": "string[]",
+      "description": {
+        "en": "Alias of `excludedCountries`, matching CountrySelect.",
+        "ru": "Alias of `excludedCountries`, matching CountrySelect."
+      },
+      "default": "[]"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "input",
+      "values": [
+        "default",
+        "outline",
+        "filled",
+        "ghost",
+        "floating"
+      ]
+    },
+    {
+      "name": "inputLayout",
+      "values": [
+        "default",
+        "compact",
+        "minimal",
+        "separated"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "outline",
+        "filled",
+        "ghost",
+        "floating"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled"
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "country-select",
+    "input",
+    "label"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { PhoneInput } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <PhoneInput\n      defaultCountry=\"RU\"\n      locale=\"ru\"\n      label=\"Телефон\"\n      onValueChange={(value) => console.log(value.e164, value.isValid)}\n    />\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    },
+    {
+      "en": "type=tel and inputMode=tel open a phone keypad",
+      "ru": "type=tel и inputMode=tel открывают телефонную клавиатуру"
+    },
+    {
+      "en": "autoComplete=tel / tel-national / tel-extension",
+      "ru": "autoComplete=tel / tel-national / tel-extension"
+    },
+    {
+      "en": "Country button is a listbox trigger; the number field is labelled",
+      "ru": "Кнопка страны — listbox, поле номера подписано"
+    },
+    {
+      "en": "aria-invalid is set only when validation is allowed to show",
+      "ru": "aria-invalid ставится только когда ошибку уже можно показать"
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/phone-input",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/phone-input"
+  }
+}

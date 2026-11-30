@@ -1,0 +1,38 @@
+{
+  "name": "@dsnewline/storybook",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "dev": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "build": "storybook build",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf storybook-static"
+  },
+  "dependencies": {
+    "@dsnewline/icons": "workspace:*",
+    "@dsnewline/themes": "workspace:*",
+    "@dsnewline/tokens": "workspace:*",
+    "@dsnewline/ui": "workspace:*",
+    "motion": "12.23.24",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@dsnewline/typescript-config": "workspace:*",
+    "@storybook/addon-a11y": "^9.1.16",
+    "@storybook/addon-docs": "^9.1.16",
+    "@storybook/react": "^9.1.16",
+    "@storybook/react-vite": "^9.1.16",
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "rimraf": "^6.0.1",
+    "storybook": "^9.1.16",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "name": "tool",
+  "title": "Tool",
+  "description": {
+    "en": "Tool is exported from @dsnewline/ui.",
+    "ru": "Tool экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "actions",
+    "approval",
+    "call",
+    "content",
+    "dsnewline",
+    "duration",
+    "error",
+    "exported",
+    "group",
+    "header",
+    "icon",
+    "input",
+    "output",
+    "part",
+    "props",
+    "sdk",
+    "size",
+    "state",
+    "status",
+    "title",
+    "tool",
+    "trigger",
+    "type",
+    "variant"
+  ],
+  "exports": [
+    "Tool",
+    "ToolGroup",
+    "ToolHeader",
+    "ToolIcon",
+    "ToolTitle",
+    "ToolStatus",
+    "ToolTrigger",
+    "ToolContent",
+    "ToolInput",
+    "ToolOutput",
+    "ToolError",
+    "ToolDuration",
+    "ToolActions",
+    "ToolApproval",
+    "toolStateFromAiSdk",
+    "toolPropsFromAiSdk"
+  ],
+  "types": [
+    "ToolCallStatus",
+    "ToolType",
+    "ToolVariant",
+    "ToolSize",
+    "ToolProps",
+    "AiSdkToolPart"
+  ],
+  "props": [
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "name",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    },
+    {
+      "name": "title",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      }
+    },
+    {
+      "name": "description",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "description",
+        "ru": "description"
+      }
+    },
+    {
+      "name": "type",
+      "type": "ToolType",
+      "description": {
+        "en": "type",
+        "ru": "type"
+      },
+      "default": "\"custom\""
+    },
+    {
+      "name": "status",
+      "type": "ToolCallStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"success\""
+    },
+    {
+      "name": "input",
+      "type": "unknown",
+      "description": {
+        "en": "input",
+        "ru": "input"
+      }
+    },
+    {
+      "name": "output",
+      "type": "unknown",
+      "description": {
+        "en": "output",
+        "ru": "output"
+      }
+    },
+    {
+      "name": "error",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "error",
+        "ru": "error"
+      }
+    },
+    {
+      "name": "icon",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "icon",
+        "ru": "icon"
+      }
+    },
+    {
+      "name": "size",
+      "type": "ToolSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "ToolVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "description": {
+        "en": "collapsible",
+        "ru": "collapsible"
+      },
+      "default": "true"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "streaming",
+      "type": "boolean",
+      "description": {
+        "en": "streaming",
+        "ru": "streaming"
+      },
+      "default": "false"
+    },
+    {
+      "name": "duration",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "duration",
+        "ru": "duration"
+      }
+    },
+    {
+      "name": "startedAt",
+      "type": "number | Date",
+      "description": {
+        "en": "startedAt",
+        "ru": "startedAt"
+      }
+    },
+    {
+      "name": "completedAt",
+      "type": "number | Date",
+      "description": {
+        "en": "completedAt",
+        "ru": "completedAt"
+      }
+    },
+    {
+      "name": "showInput",
+      "type": "boolean",
+      "description": {
+        "en": "showInput",
+        "ru": "showInput"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showOutput",
+      "type": "boolean",
+      "description": {
+        "en": "showOutput",
+        "ru": "showOutput"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showStatus",
+      "type": "boolean",
+      "description": {
+        "en": "showStatus",
+        "ru": "showStatus"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showDuration",
+      "type": "boolean",
+      "description": {
+        "en": "showDuration",
+        "ru": "showDuration"
+      },
+      "default": "true"
+    },
+    {
+      "name": "autoExpandOnError",
+      "type": "boolean",
+      "description": {
+        "en": "autoExpandOnError",
+        "ru": "autoExpandOnError"
+      },
+      "default": "true"
+    },
+    {
+      "name": "autoCollapseOnComplete",
+      "type": "boolean",
+      "description": {
+        "en": "autoCollapseOnComplete",
+        "ru": "autoCollapseOnComplete"
+      },
+      "default": "false"
+    },
+    {
+      "name": "copyable",
+      "type": "boolean",
+      "description": {
+        "en": "copyable",
+        "ru": "copyable"
+      },
+      "default": "false"
+    },
+    {
+      "name": "retryable",
+      "type": "boolean",
+      "description": {
+        "en": "retryable",
+        "ru": "retryable"
+      },
+      "default": "false"
+    },
+    {
+      "name": "cancellable",
+      "type": "boolean",
+      "description": {
+        "en": "cancellable",
+        "ru": "cancellable"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onRetry",
+      "type": "() => void",
+      "description": {
+        "en": "onRetry",
+        "ru": "onRetry"
+      }
+    },
+    {
+      "name": "onCancel",
+      "type": "() => void",
+      "description": {
+        "en": "onCancel",
+        "ru": "onCancel"
+      }
+    },
+    {
+      "name": "onApprove",
+      "type": "() => void",
+      "description": {
+        "en": "onApprove",
+        "ru": "onApprove"
+      }
+    },
+    {
+      "name": "onReject",
+      "type": "() => void",
+      "description": {
+        "en": "onReject",
+        "ru": "onReject"
+      }
+    },
+    {
+      "name": "renderInput",
+      "type": "(input: unknown) => React.ReactNode",
+      "description": {
+        "en": "renderInput",
+        "ru": "renderInput"
+      }
+    },
+    {
+      "name": "renderOutput",
+      "type": "(output: unknown) => React.ReactNode",
+      "description": {
+        "en": "renderOutput",
+        "ru": "renderOutput"
+      }
+    },
+    {
+      "name": "renderError",
+      "type": "(error: React.ReactNode) => React.ReactNode",
+      "description": {
+        "en": "renderError",
+        "ru": "renderError"
+      }
+    },
+    {
+      "name": "approveLabel",
+      "type": "string",
+      "description": {
+        "en": "approveLabel",
+        "ru": "approveLabel"
+      },
+      "default": "\"Approve\""
+    },
+    {
+      "name": "rejectLabel",
+      "type": "string",
+      "description": {
+        "en": "rejectLabel",
+        "ru": "rejectLabel"
+      },
+      "default": "\"Reject\""
+    },
+    {
+      "name": "copyLabel",
+      "type": "string",
+      "description": {
+        "en": "copyLabel",
+        "ru": "copyLabel"
+      },
+      "default": "\"Copy\""
+    },
+    {
+      "name": "retryLabel",
+      "type": "string",
+      "description": {
+        "en": "retryLabel",
+        "ru": "retryLabel"
+      },
+      "default": "\"Retry\""
+    },
+    {
+      "name": "cancelLabel",
+      "type": "string",
+      "description": {
+        "en": "cancelLabel",
+        "ru": "cancelLabel"
+      },
+      "default": "\"Cancel\""
+    }
+  ],
+  "variants": [
+    {
+      "name": "callStatus",
+      "values": [
+        "pending",
+        "running",
+        "streaming",
+        "success",
+        "complete",
+        "error",
+        "cancelled",
+        "retrying",
+        "approval-required",
+        "approved",
+        "rejected"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "minimal",
+        "timeline",
+        "card"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Tool } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Tool />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-busy, aria-controls, aria-expanded, aria-hidden, aria-labelledby.",
+      "ru": "Разметка содержит aria-busy, aria-controls, aria-expanded, aria-hidden, aria-labelledby."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/tool",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/tool"
+  }
+}

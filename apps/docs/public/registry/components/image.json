@@ -1,0 +1,241 @@
+{
+  "name": "image",
+  "title": "Image",
+  "description": {
+    "en": "Photo mosaic with outer-only radius, +N overflow, and fullscreen viewer.",
+    "ru": "Фото-мозаика с внешним radius, +N и полноэкранным просмотрщиком."
+  },
+  "category": "data-display",
+  "keywords": [
+    "внешним",
+    "полноэкранным",
+    "просмотрщиком",
+    "фото-мозаика",
+    "fullscreen",
+    "image",
+    "layout",
+    "mosaic",
+    "outer-only",
+    "overflow",
+    "photo",
+    "props",
+    "radius",
+    "source",
+    "viewer"
+  ],
+  "exports": [
+    "Image",
+    "ImageViewer"
+  ],
+  "types": [
+    "ImageProps",
+    "ImageViewerProps",
+    "ImageSource",
+    "ImageLayout"
+  ],
+  "props": [
+    {
+      "name": "items",
+      "type": "ImageSource[]",
+      "description": {
+        "en": "Photos (src, alt, width/height)",
+        "ru": "Фото (src, alt, width/height)"
+      }
+    },
+    {
+      "name": "max",
+      "type": "number",
+      "default": "4",
+      "description": {
+        "en": "Visible tiles before +N",
+        "ru": "Сколько видно до +N"
+      }
+    },
+    {
+      "name": "gap",
+      "type": "number",
+      "default": "3",
+      "description": {
+        "en": "Gap between tiles (px)",
+        "ru": "Отступ между фото (px)"
+      }
+    },
+    {
+      "name": "radius",
+      "type": "number | \"none\" | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Outer corners only",
+        "ru": "Только внешние углы"
+      },
+      "allowedValues": [
+        "none",
+        "sm",
+        "md",
+        "lg",
+        "xl"
+      ]
+    },
+    {
+      "name": "maxHeight / maxWidth",
+      "type": "number | string",
+      "default": "420 / 100%",
+      "description": {
+        "en": "Composition bounds",
+        "ru": "Границы композиции"
+      }
+    },
+    {
+      "name": "layout",
+      "type": "\"auto\" | \"row\" | \"column\" | \"grid\"",
+      "default": "\"auto\"",
+      "description": {
+        "en": "Layout strategy",
+        "ru": "Стратегия раскладки"
+      },
+      "allowedValues": [
+        "auto",
+        "row",
+        "column",
+        "grid"
+      ]
+    },
+    {
+      "name": "lazy / viewer",
+      "type": "boolean",
+      "default": "true / true",
+      "description": {
+        "en": "Lazy load + fullscreen viewer",
+        "ru": "Lazy + fullscreen viewer"
+      }
+    },
+    {
+      "name": "ImageViewer",
+      "type": "component",
+      "description": {
+        "en": "Swipe, zoom, keyboard navigation",
+        "ru": "Свайп, зум, клавиатура"
+      }
+    },
+    {
+      "name": "onItemClick",
+      "type": "(index: number, item: ImageSource) => void",
+      "description": {
+        "en": "onItemClick",
+        "ru": "onItemClick"
+      }
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "index",
+      "type": "number",
+      "description": {
+        "en": "index",
+        "ru": "index"
+      }
+    },
+    {
+      "name": "onIndexChange",
+      "type": "(index: number) => void",
+      "description": {
+        "en": "onIndexChange",
+        "ru": "onIndexChange"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "layout",
+      "values": [
+        "auto",
+        "row",
+        "column",
+        "grid"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "Loading shimmer and broken-image state.",
+        "ru": "Шиммер загрузки и битое фото."
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add image"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Image } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Image\n      gap={3}\n      radius=\"lg\"\n      maxHeight={420}\n      items={[\n        { src: \"https://…/a.jpg\", width: 1200, height: 800, alt: \"A\" },\n        { src: \"https://…/b.jpg\", width: 800, height: 1200, alt: \"B\" },\n      ]}\n    />\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Tiles are buttons with alt / aria-label",
+      "ru": "Плитки — кнопки с alt / aria-label"
+    },
+    {
+      "en": "Viewer is a modal dialog with Esc / arrows",
+      "ru": "Viewer — modal с Esc и стрелками"
+    },
+    {
+      "en": "Respects prefers-reduced-motion",
+      "ru": "Учитывает prefers-reduced-motion"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/image",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/image"
+  }
+}

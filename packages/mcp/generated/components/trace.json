@@ -1,0 +1,265 @@
+{
+  "name": "trace",
+  "title": "Trace",
+  "description": {
+    "en": "Trace is exported from @dsnewline/ui.",
+    "ru": "Trace экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "collapsible",
+    "content",
+    "description",
+    "dsnewline",
+    "exported",
+    "icon",
+    "line",
+    "props",
+    "row",
+    "size",
+    "status",
+    "title",
+    "trace",
+    "trigger",
+    "variant"
+  ],
+  "exports": [
+    "AiTrace",
+    "AiTraceRow",
+    "Trace",
+    "TraceLine",
+    "TraceIcon",
+    "TraceTitle",
+    "TraceDescription",
+    "TraceCollapsible",
+    "TraceCollapsibleTrigger",
+    "TraceCollapsibleContent"
+  ],
+  "types": [
+    "AiTraceProps",
+    "AiTraceRowProps",
+    "AiTraceStatus",
+    "AiTraceSize",
+    "AiTraceVariant",
+    "TraceLineStatus"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "AiTraceSize",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "default": "\"md\""
+    },
+    {
+      "name": "variant",
+      "type": "AiTraceVariant",
+      "description": {
+        "en": "variant",
+        "ru": "variant"
+      },
+      "default": "\"default\""
+    },
+    {
+      "name": "title",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      }
+    },
+    {
+      "name": "meta",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "meta",
+        "ru": "meta"
+      }
+    },
+    {
+      "name": "icon",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "icon",
+        "ru": "icon"
+      }
+    },
+    {
+      "name": "status",
+      "type": "AiTraceStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"idle\""
+    },
+    {
+      "name": "streaming",
+      "type": "boolean",
+      "description": {
+        "en": "streaming",
+        "ru": "streaming"
+      },
+      "default": "false"
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "description": {
+        "en": "defaultOpen",
+        "ru": "defaultOpen"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "description": {
+        "en": "onOpenChange",
+        "ru": "onOpenChange"
+      }
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "description": {
+        "en": "collapsible",
+        "ru": "collapsible"
+      },
+      "default": "true"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "actions",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "actions",
+        "ru": "actions"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "lineStatus",
+      "values": [
+        "running",
+        "error",
+        "pending",
+        "success",
+        "cancelled"
+      ]
+    },
+    {
+      "name": "trace",
+      "values": [
+        "default",
+        "minimal",
+        "card"
+      ]
+    },
+    {
+      "name": "traceStatus",
+      "values": [
+        "idle",
+        "running",
+        "complete",
+        "error",
+        "cancelled"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "open",
+      "description": {
+        "en": "open",
+        "ru": "open"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "collapsible"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Trace } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Trace />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-controls, aria-expanded, aria-hidden, aria-labelledby.",
+      "ru": "Разметка содержит aria-controls, aria-expanded, aria-hidden, aria-labelledby."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/trace.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/trace.json"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "name": "select",
+  "title": "Select",
+  "description": {
+    "en": "Radix Select + MultiSelect: filled, clear, locked, search, avatars, badges.",
+    "ru": "Radix Select + MultiSelect: фон, clear, locked, поиск, аватары, бейджи."
+  },
+  "category": "forms",
+  "keywords": [
+    "аватары",
+    "бейджи",
+    "поиск",
+    "фон",
+    "avatars",
+    "badges",
+    "button",
+    "clear",
+    "content",
+    "down",
+    "filled",
+    "group",
+    "item",
+    "label",
+    "locked",
+    "multi",
+    "props",
+    "radix",
+    "scroll",
+    "search",
+    "select",
+    "separator",
+    "trigger",
+    "value"
+  ],
+  "exports": [
+    "Select",
+    "SelectGroup",
+    "SelectValue",
+    "SelectTrigger",
+    "SelectContent",
+    "SelectLabel",
+    "SelectItem",
+    "SelectSeparator",
+    "SelectScrollUpButton",
+    "SelectScrollDownButton"
+  ],
+  "types": [
+    "SelectTriggerProps"
+  ],
+  "props": [
+    {
+      "name": "SelectTrigger.filled",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Muted background",
+        "ru": "Фон на триггере"
+      }
+    },
+    {
+      "name": "SelectTrigger.clearable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Show clear (X)",
+        "ru": "Крестик сброса"
+      }
+    },
+    {
+      "name": "SelectTrigger.locked",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Block open, keep look",
+        "ru": "Не открывается, вид сохраняется"
+      }
+    },
+    {
+      "name": "SelectTrigger.before",
+      "type": "ReactNode",
+      "description": {
+        "en": "Leading icon / avatar",
+        "ru": "Иконка / аватар слева"
+      }
+    },
+    {
+      "name": "SelectTrigger.size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Trigger size",
+        "ru": "Размер триггера"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "MultiSelect.multiple",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Multi with badges",
+        "ru": "Мульти с бейджами"
+      }
+    },
+    {
+      "name": "MultiSelect.searchable",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Search field in panel",
+        "ru": "Поиск в панели"
+      }
+    },
+    {
+      "name": "MultiSelect.emptyText",
+      "type": "string",
+      "description": {
+        "en": "No results label",
+        "ru": "Текст «ничего не найдено»"
+      }
+    },
+    {
+      "name": "MultiSelect.options",
+      "type": "MultiSelectOption[]",
+      "description": {
+        "en": "label, avatar, icon, description",
+        "ru": "label, avatar, icon, description"
+      }
+    },
+    {
+      "name": "onClear",
+      "type": "() => void",
+      "description": {
+        "en": "onClear",
+        "ru": "onClear"
+      }
+    },
+    {
+      "name": "clearLabel",
+      "type": "string",
+      "description": {
+        "en": "clearLabel",
+        "ru": "clearLabel"
+      },
+      "default": "\"Clear\""
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "locked",
+      "description": {
+        "en": "Block open, keep look",
+        "ru": "Не открывается, вид сохраняется"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "en": "Content uses pop-in / pop-out",
+      "ru": "Контент — pop-in / pop-out"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "@radix-ui/react-select"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add select"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { MultiSelect, Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Select defaultValue=\"apple\">\n        <SelectTrigger filled className=\"w-56\">\n          <SelectValue placeholder=\"Fruit\" />\n        </SelectTrigger>\n        <SelectContent>\n          <SelectItem value=\"apple\">Apple</SelectItem>\n        </SelectContent>\n      </Select>\n      <MultiSelect\n        multiple\n        searchable\n        options={[{ value: \"a\", label: \"Ada\", avatarFallback: \"A\" }]}\n      />\n    </>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "disabled lowers opacity and blocks pointer",
+      "ru": "disabled снижает opacity и блокирует клик"
+    },
+    {
+      "en": "Keyboard: arrows + Enter / Space",
+      "ru": "Клавиатура: стрелки + Enter / Space"
+    },
+    {
+      "en": "Clear control has aria-label",
+      "ru": "Clear с aria-label"
+    },
+    {
+      "en": "MultiSelect empty state announced in list",
+      "ru": "Пустой поиск — текст в списке"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/select",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/select"
+  }
+}

@@ -1,0 +1,2322 @@
+# DSN UI
+> Самостоятельная React-библиотека и дизайн-система DSNewLine. Импортируйте компоненты из @dsnewline/ui и используйте дизайн-токены.
+Не придумывайте компоненты и props. Проверяйте реестр или MCP.
+## Документация
+- [Введение](https://ui.dsnewline.ru/ru/docs/introduction): DSN UI (DSNewLine UI) — production-ориентированная библиотека React-компонентов для SaaS, CRM, админок, мессенджеров и внутренних сервисов. Распространяется как
+- [Установка](https://ui.dsnewline.ru/ru/docs/installation): CSS-пайплайн с поддержкой import CSS из пакетов (Next, Vite и т.д.)
+- [Быстрый старт](https://ui.dsnewline.ru/ru/docs/quick-start): Дальше: откройте любую страницу компонента в сайдбаре — там API и живые превью.
+- [CLI](https://ui.dsnewline.ru/ru/docs/cli): dsn-ui копирует исходники компонентов в приложение (как shadcn) — код остаётся у вас. Можно вместе с npm-пакетом или вместо него.
+- [Доступность](https://ui.dsnewline.ru/ru/docs/accessibility): DSN UI строит интерактив на примитивах Radix и держит фокус, лейблы и клавиатурные сценарии на первом месте.
+- [Changelog](https://ui.dsnewline.ru/ru/docs/changelog): Label (подпись поля): размеры, weight, variants, status, required/optional (en/ru), слоты
+- [Button](https://ui.dsnewline.ru/ru/docs/components/button): Button
+- [Input](https://ui.dsnewline.ru/ru/docs/components/input): Input
+- [Подпись поля](https://ui.dsnewline.ru/ru/docs/components/label): Подпись поля
+- [Textarea](https://ui.dsnewline.ru/ru/docs/components/textarea): Textarea
+- [Checkbox](https://ui.dsnewline.ru/ru/docs/components/checkbox): Checkbox
+- [Radio Group](https://ui.dsnewline.ru/ru/docs/components/radio-group): Radio Group
+- [Switch](https://ui.dsnewline.ru/ru/docs/components/switch): Switch
+- [Slider](https://ui.dsnewline.ru/ru/docs/components/slider): Slider
+- [Select](https://ui.dsnewline.ru/ru/docs/components/select): Select
+- [Combobox](https://ui.dsnewline.ru/ru/docs/components/combobox): Combobox
+- [MultiSelect](https://ui.dsnewline.ru/ru/docs/components/multi-select): MultiSelect
+- [Input OTP](https://ui.dsnewline.ru/ru/docs/components/input-otp): Input OTP
+- [Form](https://ui.dsnewline.ru/ru/docs/components/form): Form
+- [Badge](https://ui.dsnewline.ru/ru/docs/components/badge): Badge
+- [Card](https://ui.dsnewline.ru/ru/docs/components/card): Card
+- [Avatar](https://ui.dsnewline.ru/ru/docs/components/avatar): Avatar
+- [Tabs](https://ui.dsnewline.ru/ru/docs/components/tabs): Tabs
+- [Dialog](https://ui.dsnewline.ru/ru/docs/components/dialog): Dialog
+- [Dropdown Menu](https://ui.dsnewline.ru/ru/docs/components/dropdown-menu): Dropdown Menu
+- [Tooltip](https://ui.dsnewline.ru/ru/docs/components/tooltip): Tooltip
+- [Calendar](https://ui.dsnewline.ru/ru/docs/components/calendar): Calendar
+- [Date Picker](https://ui.dsnewline.ru/ru/docs/components/date-picker): Date Picker
+- [Time Picker](https://ui.dsnewline.ru/ru/docs/components/time-picker): Time Picker
+- [Toggle](https://ui.dsnewline.ru/ru/docs/components/toggle): Toggle
+- [Toggle Group](https://ui.dsnewline.ru/ru/docs/components/toggle-group): Toggle Group
+- [Carousel](https://ui.dsnewline.ru/ru/docs/components/carousel): Carousel
+- [Image](https://ui.dsnewline.ru/ru/docs/components/image): Image
+- [Separator](https://ui.dsnewline.ru/ru/docs/components/separator): Separator
+- [Skeleton](https://ui.dsnewline.ru/ru/docs/components/skeleton): Skeleton
+- [Toast](https://ui.dsnewline.ru/ru/docs/components/toast): Toast
+- [Flag](https://ui.dsnewline.ru/ru/docs/components/flag): Flag
+- [Icons](https://ui.dsnewline.ru/ru/docs/icons): Импортируйте иконки из @dsnewline/icons. Компоненты выравнивают размер иконок через CSS.
+- [Country Select](https://ui.dsnewline.ru/ru/docs/components/country-select): Country Select
+- [Phone Input](https://ui.dsnewline.ru/ru/docs/components/phone-input): Phone Input
+- [Table](https://ui.dsnewline.ru/ru/docs/components/table): Table
+- [Data Table](https://ui.dsnewline.ru/ru/docs/components/data-table): Data Table
+- [Data Grid](https://ui.dsnewline.ru/ru/docs/components/data-grid): Data Grid
+- [Введение](https://ui.dsnewline.ru/ru/docs/ai-elements): Введение
+- [Chain of Thought](https://ui.dsnewline.ru/ru/docs/ai-elements/chain-of-thought): Chain of Thought
+- [Chat](https://ui.dsnewline.ru/ru/docs/ai-elements/chat): Chat
+- [Checkpoint](https://ui.dsnewline.ru/ru/docs/ai-elements/checkpoint): Checkpoint
+- [Confirmation](https://ui.dsnewline.ru/ru/docs/ai-elements/confirmation): Confirmation
+- [Context](https://ui.dsnewline.ru/ru/docs/ai-elements/context): Context
+- [File Tree](https://ui.dsnewline.ru/ru/docs/ai-elements/file-tree): File Tree
+- [Inline Citation](https://ui.dsnewline.ru/ru/docs/ai-elements/inline-citation): Inline Citation
+- [Message](https://ui.dsnewline.ru/ru/docs/ai-elements/message): Message
+- [Model Selector](https://ui.dsnewline.ru/ru/docs/ai-elements/model-selector): Model Selector
+- [Plan](https://ui.dsnewline.ru/ru/docs/ai-elements/plan): Plan
+- [Prompt Input](https://ui.dsnewline.ru/ru/docs/ai-elements/prompt-input): Prompt Input
+- [Queue](https://ui.dsnewline.ru/ru/docs/ai-elements/queue): Queue
+- [Reasoning](https://ui.dsnewline.ru/ru/docs/ai-elements/reasoning): Reasoning
+- [Sources](https://ui.dsnewline.ru/ru/docs/ai-elements/sources): Sources
+- [Stack Trace](https://ui.dsnewline.ru/ru/docs/ai-elements/stack-trace): Stack Trace
+- [Subagent](https://ui.dsnewline.ru/ru/docs/ai-elements/subagent): Subagent
+- [Suggestion](https://ui.dsnewline.ru/ru/docs/ai-elements/suggestion): Suggestion
+- [Task](https://ui.dsnewline.ru/ru/docs/ai-elements/task): Task
+- [Terminal](https://ui.dsnewline.ru/ru/docs/ai-elements/terminal): Terminal
+- [Test Results](https://ui.dsnewline.ru/ru/docs/ai-elements/test-results): Test Results
+- [Tool](https://ui.dsnewline.ru/ru/docs/ai-elements/tool): Tool
+- [Токены](https://ui.dsnewline.ru/ru/docs/design-tokens): DSN UI построен на токенах. Компоненты читают семантические CSS-переменные — тему можно менять без правок JSX.
+- [Типографика](https://ui.dsnewline.ru/ru/docs/typography): Типографика
+- [Темизация](https://ui.dsnewline.ru/ru/docs/theming): Оберните приложение в ThemeProvider из @dsnewline/themes для light, dark и system.
+- [Тёмная тема](https://ui.dsnewline.ru/ru/docs/dark-mode): Тёмная тема
+- [Обзор](https://ui.dsnewline.ru/ru/docs/integrations): DSN UI работает с App Router. Установите пакеты, один раз подключите CSS, оберните дерево в ThemeProvider и используйте компоненты в Server или Client Component
+- [Next.js](https://ui.dsnewline.ru/ru/docs/integrations/nextjs): Next.js
+- [AI-агенты](https://ui.dsnewline.ru/ru/docs/integrations/ai): AI-агенты
+- [Обзор](https://ui.dsnewline.ru/ru/docs/migrations): Подробные гайды апгрейда для будущих major помечены «Скоро» в сайдбаре. Для 0.1.x достаточно текущей документации.
+- [Обзор](https://ui.dsnewline.ru/ru/docs/pro): Исходники Pro будут в Dsnewline/dsn-ui-pro. Платежи и лицензирование в v0.1.0 не реализованы.
+## Компоненты
+- [Aspect Ratio](https://ui.dsnewline.ru/registry/components/aspect-ratio.json): Aspect Ratio экспортируется из @dsnewline/ui.
+- [Avatar](https://ui.dsnewline.ru/ru/docs/components/avatar): Аватары — фото, инициалы, статус, группы, загрузка, кольца.
+- [Badge](https://ui.dsnewline.ru/ru/docs/components/badge): Статус / тег: variants, sizes, soft, loading, иконки, removable.
+- [Button](https://ui.dsnewline.ru/ru/docs/components/button): Кнопка с вариантами, размерами, before/after иконками и loading.
+- [Calendar](https://ui.dsnewline.ru/ru/docs/components/calendar): Календарь выбора даты.
+- [Card](https://ui.dsnewline.ru/ru/docs/components/card): Card + CardScroll — размеры, overlay/flip, стрелки на hover.
+- [Card Scroll](https://ui.dsnewline.ru/registry/components/card-scroll.json): Card Scroll экспортируется из @dsnewline/ui.
+- [Carousel](https://ui.dsnewline.ru/ru/docs/components/carousel): Карусель на Embla — карточки, галерея, autoplay, coverflow, marquee, stories.
+- [Chain Of Thought](https://ui.dsnewline.ru/ru/docs/ai-elements/chain-of-thought): Chain Of Thought экспортируется из @dsnewline/ui.
+- [Chat](https://ui.dsnewline.ru/ru/docs/ai-elements/chat): Композиционный чат с потоковым транспортом, привязкой прокрутки к сообщениям, частями ответа и закреплённым полем ввода.
+- [Checkbox](https://ui.dsnewline.ru/ru/docs/components/checkbox): Чекбокс: размеры, indeterminate, disabled и locked.
+- [Checkpoint](https://ui.dsnewline.ru/ru/docs/ai-elements/checkpoint): Checkpoint экспортируется из @dsnewline/ui.
+- [Code Block](https://ui.dsnewline.ru/registry/components/code-block.json): Code Block экспортируется из @dsnewline/ui.
+- [Collapsible](https://ui.dsnewline.ru/registry/components/collapsible.json): Collapsible экспортируется из @dsnewline/ui.
+- [Combobox](https://ui.dsnewline.ru/ru/docs/components/combobox): Поиск + одиночный выбор.
+- [Confirmation](https://ui.dsnewline.ru/ru/docs/ai-elements/confirmation): Confirmation экспортируется из @dsnewline/ui.
+- [Context](https://ui.dsnewline.ru/ru/docs/ai-elements/context): Context экспортируется из @dsnewline/ui.
+- [Context Menu](https://ui.dsnewline.ru/registry/components/context-menu.json): Context Menu — компонент DSN UI на базе @radix-ui/react-context-menu.
+- [CountrySelect](https://ui.dsnewline.ru/ru/docs/components/country-select): Поиск страны с флагами, телефонными кодами и локализацией.
+- [Data Grid](https://ui.dsnewline.ru/ru/docs/components/data-grid): Высокопроизводительный грид: виртуализация, resize, reorder, скрытие столбцов, selection.
+- [Date Picker](https://ui.dsnewline.ru/ru/docs/components/date-picker): Выбор даты и диапазона в popover или календаре на странице.
+- [Dialog](https://ui.dsnewline.ru/ru/docs/components/dialog): Диалог / sheet / окно: стороны, оверлей, скролл, drag, стек, native.
+- [Disclosure](https://ui.dsnewline.ru/registry/components/disclosure.json): Disclosure экспортируется из @dsnewline/ui.
+- [Dropdown Menu](https://ui.dsnewline.ru/ru/docs/components/dropdown-menu): Меню действий или функций.
+- [Field](https://ui.dsnewline.ru/registry/components/field.json): Field экспортируется из @dsnewline/ui.
+- [File Tree](https://ui.dsnewline.ru/ru/docs/ai-elements/file-tree): File Tree экспортируется из @dsnewline/ui.
+- [Flag](https://ui.dsnewline.ru/ru/docs/components/flag): Локальный SVG-флаг страны (flag-icons). Без CDN и emoji.
+- [Form](https://ui.dsnewline.ru/ru/docs/components/form): Композиция полей с асинхронной валидацией и сводкой ошибок.
+- [Image](https://ui.dsnewline.ru/ru/docs/components/image): Фото-мозаика с внешним radius, +N и полноэкранным просмотрщиком.
+- [Inline Citation](https://ui.dsnewline.ru/ru/docs/ai-elements/inline-citation): Inline Citation экспортируется из @dsnewline/ui.
+- [Input](https://ui.dsnewline.ru/ru/docs/components/input): Поле с иконками, floating label, clear, loading и disabled.
+- [Input OTP](https://ui.dsnewline.ru/ru/docs/components/input-otp): Доступное OTP-поле: варианты, раскладки, mask, countdown/resend — одно нативное поле и визуальные слоты.
+- [Label](https://ui.dsnewline.ru/ru/docs/components/label): Подпись поля: размеры, статусы, индикаторы и композиция Field.
+- [Message](https://ui.dsnewline.ru/ru/docs/ai-elements/message): Message экспортируется из @dsnewline/ui.
+- [Model Selector](https://ui.dsnewline.ru/ru/docs/ai-elements/model-selector): Model Selector экспортируется из @dsnewline/ui.
+- [Motion](https://ui.dsnewline.ru/registry/components/motion.json): Хелперы анимации из @dsnewline/ui: MotionProvider, переходы и варианты.
+- [MultiSelect](https://ui.dsnewline.ru/ru/docs/components/multi-select): Мультивыбор с поиском и чипами.
+- [PhoneInput](https://ui.dsnewline.ru/ru/docs/components/phone-input): Поле телефона поверх libphonenumber-js. Достаточно @dsnewline/ui: метаданные, формат и проверка идут вместе с пакетом.
+- [Plan](https://ui.dsnewline.ru/ru/docs/ai-elements/plan): Plan экспортируется из @dsnewline/ui.
+- [Popover](https://ui.dsnewline.ru/registry/components/popover.json): Popover — компонент DSN UI на базе @radix-ui/react-popover.
+- [Prompt Input](https://ui.dsnewline.ru/ru/docs/ai-elements/prompt-input): Prompt Input экспортируется из @dsnewline/ui.
+- [Queue](https://ui.dsnewline.ru/ru/docs/ai-elements/queue): Queue экспортируется из @dsnewline/ui.
+- [Radio Group](https://ui.dsnewline.ru/ru/docs/components/radio-group): Группа одиночного выбора.
+- [Reasoning](https://ui.dsnewline.ru/ru/docs/ai-elements/reasoning): Reasoning экспортируется из @dsnewline/ui.
+- [Select](https://ui.dsnewline.ru/ru/docs/components/select): Radix Select + MultiSelect: фон, clear, locked, поиск, аватары, бейджи.
+- [Separator](https://ui.dsnewline.ru/ru/docs/components/separator): Линия, подпись или разделитель в чате между частями контента.
+- [Skeleton](https://ui.dsnewline.ru/ru/docs/components/skeleton): Универсальный плейсхолдер загрузки: примитивы, шаблоны и синхронные анимации.
+- [Slider](https://ui.dsnewline.ru/ru/docs/components/slider): Один бегунок, диапазон или несколько — размеры, шаг и вертикаль.
+- [Sources](https://ui.dsnewline.ru/ru/docs/ai-elements/sources): Sources экспортируется из @dsnewline/ui.
+- [Stack Trace](https://ui.dsnewline.ru/ru/docs/ai-elements/stack-trace): Stack Trace экспортируется из @dsnewline/ui.
+- [Subagent](https://ui.dsnewline.ru/ru/docs/ai-elements/subagent): Subagent экспортируется из @dsnewline/ui.
+- [Suggestion](https://ui.dsnewline.ru/ru/docs/ai-elements/suggestion): Suggestion экспортируется из @dsnewline/ui.
+- [Switch](https://ui.dsnewline.ru/ru/docs/components/switch): Переключатель: размеры, disabled и locked.
+- [Tabs](https://ui.dsnewline.ru/ru/docs/components/tabs): Единые вкладки — segmented, underline, pill, outline, scrollable, closable и др.
+- [Task](https://ui.dsnewline.ru/ru/docs/ai-elements/task): Task экспортируется из @dsnewline/ui.
+- [Terminal](https://ui.dsnewline.ru/ru/docs/ai-elements/terminal): Terminal экспортируется из @dsnewline/ui.
+- [Test Results](https://ui.dsnewline.ru/ru/docs/ai-elements/test-results): Test Results экспортируется из @dsnewline/ui.
+- [Textarea](https://ui.dsnewline.ru/ru/docs/components/textarea): Универсальное многострочное поле: варианты, autosize, счётчики, Markdown/Code/Composer.
+- [Textarea Compositions](https://ui.dsnewline.ru/registry/components/textarea-compositions.json): Textarea Compositions экспортируется из @dsnewline/ui.
+- [Time Picker](https://ui.dsnewline.ru/ru/docs/components/time-picker): Выбор часов и минут.
+- [Toast](https://ui.dsnewline.ru/ru/docs/components/toast): Система уведомлений: типы, позиции, размеры, варианты, анимации и блокирующий оверлей.
+- [Toggle](https://ui.dsnewline.ru/ru/docs/components/toggle): Кнопка-переключатель.
+- [Toggle Group](https://ui.dsnewline.ru/ru/docs/components/toggle-group): Группа тогглов (single/multiple).
+- [Tool](https://ui.dsnewline.ru/ru/docs/ai-elements/tool): Tool экспортируется из @dsnewline/ui.
+- [Tooltip](https://ui.dsnewline.ru/ru/docs/components/tooltip): Подсказки — стрелка, rich, шорткаты, статус, follow-cursor, truncated.
+- [Trace](https://ui.dsnewline.ru/registry/components/trace.json): Trace экспортируется из @dsnewline/ui.
+- [Use Textarea Autosize](https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json): Use Textarea Autosize экспортируется из @dsnewline/ui.
+## Дополнительно
+- [Полная документация](https://ui.dsnewline.ru/ru/llms-full.txt)
+- [registry.json](https://ui.dsnewline.ru/registry.json)
+# Правила импорта
+```tsx
+import { Button } from "@dsnewline/ui";
+```
+```css
+@import "@dsnewline/ui/styles.css";
+```
+# Дизайн-токены
+- `--background`: #f7f7f8
+- `--foreground`: #18181b
+- `--card`: #ffffff
+- `--card-foreground`: #18181b
+- `--popover`: #ffffff
+- `--popover-foreground`: #18181b
+- `--primary`: #18181b
+- `--primary-foreground`: #fafafa
+- `--secondary`: #f0f0f2
+- `--secondary-foreground`: #27272a
+- `--muted`: #f0f0f2
+- `--muted-foreground`: #71717a
+- `--accent`: #ececef
+- `--accent-foreground`: #18181b
+- `--destructive`: #dc2626
+- `--destructive-foreground`: #fafafa
+- `--success`: #16a34a
+- `--success-foreground`: #fafafa
+- `--warning`: #ca8a04
+- `--warning-foreground`: #18181b
+- `--info`: #2563eb
+- `--info-foreground`: #fafafa
+- `--border`: #e4e4e7
+- `--input`: #e4e4e7
+- `--ring`: #52525b
+- `--docs-canvas`: #f0f0f2
+- `--docs-bg`: #f7f7f8
+- `--docs-surface`: #ffffff
+- `--docs-preview`: #f7f7f8
+- `--docs-code`: #18181b
+- `--docs-code-foreground`: #e4e4e7
+- `--docs-nav-active`: #ececef
+- `--docs-sidebar`: #ffffff
+- `--docs-shell-radius`: 12px
+- `--font-sans`: "Geist", "Segoe UI", ui-sans-serif, system-ui, sans-serif
+- `--font-mono`: "Geist Mono", "Cascadia Code", ui-monospace, monospace
+- `--font-size-xs`: 0.75rem
+- `--font-size-sm`: 0.8125rem
+- `--font-size-base`: 0.875rem
+- `--font-size-lg`: 1rem
+## Aspect Ratio
+Aspect Ratio экспортируется из @dsnewline/ui.
+- Категория: data-display
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: AspectRatio
+- Зависимости: @dsnewline/utils
+```tsx
+import { AspectRatio } from "@dsnewline/ui";
+
+export function Example() {
+  return <AspectRatio />;
+}
+```
+- `ratio`: number = 1 — width / height (e.g. `100 / 62`).
+## Avatar
+Аватары — фото, инициалы, статус, группы, загрузка, кольца.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Avatar, AvatarImage, AvatarFallback, AvatarPlaceholder, AvatarGroup, AvatarStatus, AvatarBadge, AvatarUpload, AvatarWithText, AvatarSkeleton, AvatarRing, AvatarInteractive, avatarVariants, getAvatarColorFromName, getAvatarInitials
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-avatar, class-variance-authority
+```tsx
+import {
+  Avatar,
+  AvatarImage,
+  AvatarFallback,
+  AvatarPlaceholder,
+  AvatarStatus,
+  AvatarBadge,
+  AvatarGroup,
+  AvatarUpload,
+  AvatarWithText,
+  AvatarSkeleton,
+  AvatarRing,
+  AvatarInteractive,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Avatar size="lg" name="Ada Lovelace" colorFromName>
+      <AvatarImage src="https://i.pravatar.cc/80?u=ada" alt="Ada Lovelace" />
+      <AvatarFallback name="Ada Lovelace" />
+      <AvatarStatus status="online" />
+    </Avatar>
+  );
+}
+```
+- `size`: "xs" | "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" = "md" [xs, sm, md, lg, xl, 2xl, 3xl] — Размер
+- `shape`: "circle" | "rounded" | "square" = "circle" [circle, rounded, square] — Форма углов
+- `name`: string — Имя для инициалов и цвета
+- `colorFromName`: boolean = false — Автоцвет фона по имени
+- `ring`: boolean | "gradient" = false [gradient] — Кольцо как у историй
+- `ringColor`: string — Цвет сплошного кольца
+- `interactive`: boolean = false — Масштаб при hover / press
+- `AvatarImage.src`: string — URL фото
+- `AvatarFallback.name`: string — Автоинициалы без children
+- `AvatarStatus.status`: "online" | "offline" | "away" | "busy" = "online" [online, offline, away, busy] — Индикатор присутствия
+- `AvatarBadge.verified`: boolean = false — Встроенный значок верификации
+- `AvatarGroup.max`: number = 4 — Сколько видно до +N
+- `AvatarUpload.onFileChange`: (file: File | null) => void — Выбор или удаление файла
+- `AvatarWithText.description`: ReactNode — Вторая строка
+- `label`: string — label
+- `alt`: string — alt
+- `avatar`: React.ReactNode — avatar
+- `children`: React.ReactNode — children
+- `gradient`: boolean = true — gradient
+- `fallback`: React.ReactNode — fallback
+- `accept`: string = "image/*" — accept
+- `changeLabel`: string = "Change photo" — changeLabel
+## Badge
+Статус / тег: variants, sizes, soft, loading, иконки, removable.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Badge, badgeVariants
+- Зависимости: @dsnewline/icons, @dsnewline/utils, class-variance-authority
+```tsx
+import { Badge } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Badge variant="success">Online</Badge>
+      <Badge loading appearance="soft">Syncing</Badge>
+    </>
+  );
+}
+```
+- `variant`: "default" | "secondary" | "outline" | "success" | "warning" | "destructive" | "info" = "default" [default, secondary, outline, success, warning, destructive, info] — Цвет
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Размер
+- `appearance`: "solid" | "soft" = "solid" [solid, soft] — Заливка или tint
+- `loading`: boolean = false — Спиннер вместо before
+- `dot`: boolean = false — Точка статуса
+- `before`: ReactNode — Иконка слева
+- `after`: ReactNode — Иконка справа
+- `onRemove`: () => void — Крестик удаления
+- `removeLabel`: string = "Remove" — aria-label удаления
+- `children`: ReactNode — Текст
+## Button
+Кнопка с вариантами, размерами, before/after иконками и loading.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Button, buttonVariants
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-slot, class-variance-authority, motion/react
+```tsx
+import { Button } from "@dsnewline/ui";
+import { Plus } from "@dsnewline/icons";
+
+export function Example() {
+  return <Button before={<Plus />}>Add</Button>;
+}
+```
+- `variant`: "default" | "secondary" | "outline" | "ghost" | "destructive" | "link" = "default" [default, secondary, outline, ghost, destructive, link] — Стиль
+- `size`: "sm" | "md" | "lg" | "icon" | "icon-sm" | "icon-lg" = "md" [sm, md, lg, icon, icon-sm, icon-lg] — Размер
+- `before`: ReactNode — Иконка слева
+- `after`: ReactNode — Иконка / badge справа
+- `loading`: boolean = false — Спиннер вместо иконки
+- `asChild`: boolean = false — Рендер как child (Slot)
+- `disabled`: boolean = false — Блокирует клик
+- `type`: "button" | "submit" | "reset" = "button" [button, submit, reset] — Нативный type
+- `className`: string — Доп. классы
+- `onClick`: (e) => void — Клик
+- `children`: ReactNode — Текст
+- `...motion`: HTMLMotionProps — Motion-пропсы (hover/tap встроены)
+## Calendar
+Календарь выбора даты.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Calendar
+- Зависимости: @dsnewline/icons, @dsnewline/utils, react-day-picker
+```tsx
+import { Calendar } from "@dsnewline/ui";
+
+export function Example() {
+  return <Calendar mode="single" />;
+}
+```
+- `mode`: single | multiple | range — Режим выбора
+## Card
+Card + CardScroll — размеры, overlay/flip, стрелки на hover.
+- Категория: data-display
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Card, CardHeader, CardTitle, CardDescription, CardAction, CardMedia, CardOverlay, CardFace, CardContent, CardFooter
+- Зависимости: @dsnewline/utils
+```tsx
+import {
+  Card,
+  CardScroll,
+  AspectRatio,
+  cardScrollRatios,
+  CardMedia,
+  CardOverlay,
+  CardFace,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <CardScroll size="s">
+      <Card effect="overlay">
+        <CardMedia>
+          <AspectRatio ratio={cardScrollRatios.s}>
+            <img src="…" alt="" />
+          </AspectRatio>
+          <CardOverlay>
+            <CardTitle>Alpha</CardTitle>
+            <CardDescription>Hover me</CardDescription>
+          </CardOverlay>
+        </CardMedia>
+      </Card>
+    </CardScroll>
+  );
+}
+```
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Плотность отступов Card
+- `variant`: "default" | "outline" | "soft" | "ghost" = "default" [default, outline, soft, ghost] — Стиль поверхности
+- `effect`: "overlay" | "flip" [overlay, flip] — Оверлей или 3D-переворот на hover
+- `hoverable`: boolean = false — Подъём на hover
+- `CardScroll.size`: "s" | "m" | "l" | false = "s" [s, m, l] — s≈3 в ряд, m≈2, l≈1
+- `CardScroll.showArrows`: boolean | "always" = true [always] — Стрелки поверх контента на hover
+- `CardScroll.padding`: boolean = false — Отступы по краям
+- `CardScroll.listAs`: "ul" | "ol" | "div" = "ul" [ul, ol, div] — Тег трека
+- `CardMedia / Overlay / Face`: slots — Медиа и hover-слои
+## Card Scroll
+Card Scroll экспортируется из @dsnewline/ui.
+- Категория: data-display
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: CardScroll, cardScrollRatios
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { CardScroll } from "@dsnewline/ui";
+
+export function Example() {
+  return <CardScroll />;
+}
+```
+- `size`: CardScrollSize = "s" — Card width preset. `false` = content-driven width.
+- `padding`: boolean = false — Horizontal edge padding around the track.
+- `showArrows`: boolean | "always" = true [always] — Arrows over the content: - `true` — fade in on hover when scrollable - `"always"` — always visible when scrollable - `false` — never
+- `listAs`: "ul" | "ol" | "div" = "ul" [ul, ol, div] — List wrapper around cards (default `ul`).
+- `prevLabel`: string = "Previous" — prevLabel
+- `nextLabel`: string = "Next" — nextLabel
+## Carousel
+Карусель на Embla — карточки, галерея, autoplay, coverflow, marquee, stories.
+- Категория: data-display
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext, CarouselIndicators, CarouselThumbnails
+- Зависимости: @dsnewline/icons, @dsnewline/utils, embla-carousel-autoplay, embla-carousel-react
+```tsx
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+  CarouselIndicators,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Carousel loop arrows="hover">
+      <CarouselContent>
+        <CarouselItem>One</CarouselItem>
+        <CarouselItem>Two</CarouselItem>
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+      <CarouselIndicators />
+    </Carousel>
+  );
+}
+```
+- `orientation`: "horizontal" | "vertical" = "horizontal" [horizontal, vertical] — Ось прокрутки
+- `animation`: "slide" | "fade" | "scale" | "spring" | "coverflow" | "stack" | "marquee" | "none" = "slide" [slide, fade, scale, spring, coverflow, stack, marquee, none] — Стиль анимации
+- `arrows`: "always" | "hover" | "never" = "hover" [always, hover, never] — Видимость стрелок
+- `slidesPerView / slidesPerScroll`: number = 1 — Видимые / шаг
+- `gap`: number = 12 — Отступ между слайдами
+- `loop`: boolean = false — Бесконечный цикл
+- `autoplay / autoplayDelay`: boolean / number = false / 4000 — Автопереключение
+- `pauseOnHover / pauseOnFocus`: boolean = true — Пауза autoplay
+- `draggable / swipe`: boolean = true — Drag / swipe
+- `centered`: boolean = false — Центрировать активный
+- `breakpoints`: Record<number, Breakpoint> — Адаптивные настройки
+- `CarouselIndicators.variant`: "dots" | "lines" | "numbers" | "progress" = "dots" [dots, lines, numbers, progress] — Стиль индикаторов
+- `CarouselThumbnails`: component — Миниатюры
+- `indicators`: Exclude<CarouselIndicatorVariant, "thumbnails"> | "none" = "dots" [thumbnails, none] — Preferred default indicator style for demos; render <CarouselIndicators /> yourself.
+- `opts`: Parameters<typeof useEmblaCarousel>[0] — opts
+- `setApi`: (api: CarouselApi) => void — setApi
+## Chain Of Thought
+Chain Of Thought экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: ChainOfThought, ChainOfThoughtHeader, ChainOfThoughtContent, ChainOfThoughtStep, ChainOfThoughtStepHeader, ChainOfThoughtStepContent, ChainOfThoughtStepDescription, ChainOfThoughtStepIcon, ChainOfThoughtStepBadge, ChainOfThoughtSources, ChainOfThoughtSource, ChainOfThoughtImage, ChainOfThoughtCode, ChainOfThoughtStatusIcon
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { ChainOfThought } from "@dsnewline/ui";
+
+export function Example() {
+  return <ChainOfThought />;
+}
+```
+- `title`: React.ReactNode — title
+- `status`: ChainOfThoughtStatus = "complete" — status
+- `defaultOpen`: boolean = false — defaultOpen
+- `open`: boolean — open
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `variant`: ChainOfThoughtVariant = "default" — variant
+- `size`: ChainOfThoughtSize = "md" — size
+- `statusVariant`: ChainOfThoughtStatusVariant = "neutral" — statusVariant
+- `shimmer`: boolean = false — shimmer
+- `autoOpenActive`: boolean = false — autoOpenActive
+- `autoCollapseOnComplete`: boolean = false — autoCollapseOnComplete
+- `expandAll`: boolean — expandAll
+- `collapseAll`: boolean — collapseAll
+- `icon`: React.ReactNode — icon
+- `children`: React.ReactNode — children
+- `className`: string — className
+- `id`: string — id
+- `description`: React.ReactNode — description
+- `duration`: React.ReactNode — duration
+- `badge`: React.ReactNode — badge
+- `onRetry`: () => void — onRetry
+- `onCancel`: () => void — onCancel
+- `retryLabel`: string = "Retry" — retryLabel
+- `cancelLabel`: string = "Cancel" — cancelLabel
+## Chat
+Композиционный чат с потоковым транспортом, привязкой прокрутки к сообщениям, частями ответа и закреплённым полем ввода.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Chat, ChatHeader, ChatBody, ChatContent, ChatFooter, ChatEmptyState, MessageScroller, MessageScrollerProvider, MessageScrollerViewport, MessageScrollerContent, MessageScrollerItem, MessageScrollerButton, useMessageScroller, ChatComposer, ChatProvider, useChatContext, createAiSdkChatTransport, ChatPart, ChatMessageView
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import {
+  Chat, ChatContent, ChatFooter, ChatComposer, ChatMessageView, ChatProvider,
+  MessageScroller, MessageScrollerItem, useChatContext, type ChatTransport,
+} from "@dsnewline/ui";
+
+export function Example({ transport }: { transport: ChatTransport }) {
+  return <ChatProvider transport={transport}><Conversation /></ChatProvider>;
+}
+
+function Conversation() {
+  const { messages, send, status, stop } = useChatContext();
+  return (
+    <Chat style={{ height: 480 }}>
+      <ChatContent>
+        <MessageScroller>
+          {messages.map((message) => (
+            <MessageScrollerItem key={message.id} id={message.id} role={message.role}>
+              <ChatMessageView message={message} />
+            </MessageScrollerItem>
+          ))}
+        </MessageScroller>
+      </ChatContent>
+      <ChatFooter>
+        <ChatComposer onSubmit={send} status={status} onStop={stop} />
+      </ChatFooter>
+    </Chat>
+  );
+}
+```
+- `transport`: ChatTransport — Транспорт ChatProvider возвращает асинхронный поток фрагментов текста или типизированных частей сообщения и получает AbortSignal.
+- `messages`: readonly ChatMessage[] — Управляемая история сообщений ChatProvider.
+- `defaultMessages`: readonly ChatMessage[] = [] — Начальная история, когда ChatProvider сам управляет состоянием.
+- `onMessagesChange`: (messages: ChatMessage[]) => void — Получает обновления истории, включая потоковые данные.
+- `anchorOffset`: number = 16 — Расстояние в пикселях от нового сообщения пользователя до верхнего края MessageScrollerViewport.
+- `id`: string — Стабильный идентификатор сообщения для MessageScrollerItem.
+- `role`: MessageRole — Роль MessageScrollerItem. Новое сообщение пользователя становится точкой прокрутки.
+- `scrollToLatestLabel`: string = "Jump to latest message" — Доступное имя кнопки перехода к последнему сообщению.
+- `webSearch`: boolean = false — Управляемое значение переключателя веб-поиска ChatComposer.
+- `deepResearch`: boolean = false — Управляемое значение переключателя глубокого исследования ChatComposer.
+- `autoScroll`: boolean = false — autoScroll
+- `alwaysVisible`: boolean = false — alwaysVisible
+- `viewportProps`: Omit<MessageScrollerViewportProps, "children" | "anchorOffset"> [children, anchorOffset] — viewportProps
+- `defaultWebSearch`: boolean = false — defaultWebSearch
+- `onWebSearchChange`: (enabled: boolean) => void — onWebSearchChange
+- `webSearchLabel`: string = "Web search" — webSearchLabel
+- `defaultDeepResearch`: boolean = false — defaultDeepResearch
+- `onDeepResearchChange`: (enabled: boolean) => void — onDeepResearchChange
+- `deepResearchLabel`: string = "Deep research" — deepResearchLabel
+- `errorMessage`: React.ReactNode — errorMessage
+- `onSubmit`: (payload: ChatComposerSubmitPayload) => void — onSubmit
+- `children`: React.ReactNode — children
+- `part`: ChatMessagePart — part
+- `renderTool`: (tool: ChatToolPart) => ReactNode — renderTool
+- `onSuggestion`: (text: string) => void — onSuggestion
+- `onDecision`: (id: string, approved: boolean) => void — onDecision
+- `onRestore`: (id: string) => void — onRestore
+- `labels`: {
+    approve?: string;
+    reject?: string;
+    restore?: string;
+    files?: string;
+    reasoning?: string;
+    context?: string;
+  } — labels
+- `message`: ChatMessage — message
+- `renderMessage`: (message: ChatMessage) => ReactNode — renderMessage
+## Checkbox
+Чекбокс: размеры, indeterminate, disabled и locked.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Checkbox
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-checkbox
+```tsx
+import { Checkbox, Label } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <div className="flex items-center gap-2">
+      <Checkbox id="terms" />
+      <Label htmlFor="terms">Accept terms</Label>
+    </div>
+  );
+}
+```
+- `checked`: boolean | 'indeterminate' [indeterminate] — Контроль
+- `defaultChecked`: boolean — Начальное
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Размер
+- `disabled`: boolean = false — Бледный, без клика
+- `locked`: boolean = false — Значение видно, переключение заблокировано (пунктир)
+- `onCheckedChange`: (checked) => void — Обработчик
+- `id`: string — Для Label htmlFor
+## Checkpoint
+Checkpoint экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Checkpoint
+- Зависимости: @dsnewline/utils
+```tsx
+import { Checkpoint } from "@dsnewline/ui";
+
+export function Example() {
+  return <Checkpoint />;
+}
+```
+## Code Block
+Code Block экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: CodeBlock, CodeBlockHeader, CodeBlockActions, CodeBlockCopyButton, CodeBlockContent
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { CodeBlock } from "@dsnewline/ui";
+
+export function Example() {
+  return <CodeBlock />;
+}
+```
+- `size`: CodeBlockSize = "md" — size
+- `variant`: CodeBlockVariant = "default" — variant
+- `copyable`: boolean = false — copyable
+- `copyLabel`: string = "Copy" — copyLabel
+- `copiedLabel`: string = "Copied" — copiedLabel
+- `value`: string — value
+## Collapsible
+Collapsible экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Collapsible, CollapsibleTrigger, CollapsibleContent
+- Зависимости: @dsnewline/utils
+```tsx
+import { Collapsible } from "@dsnewline/ui";
+
+export function Example() {
+  return <Collapsible />;
+}
+```
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `disabled`: boolean = false — disabled
+## Combobox
+Поиск + одиночный выбор.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Combobox
+- Зависимости: —
+```tsx
+import { Combobox } from "@dsnewline/ui";
+
+export function Example() {
+  return <Combobox options={[{ value: "a", label: "Ada" }]} />;
+}
+```
+- `options`: ComboboxOption[] — Элементы
+- `value / onValueChange`: string — Controlled значение
+- `defaultValue`: string — defaultValue
+## Confirmation
+Confirmation экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Confirmation
+- Зависимости: @dsnewline/utils
+```tsx
+import { Confirmation } from "@dsnewline/ui";
+
+export function Example() {
+  return <Confirmation />;
+}
+```
+## Context
+Context экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Context
+- Зависимости: @dsnewline/utils
+```tsx
+import { Context } from "@dsnewline/ui";
+
+export function Example() {
+  return <Context />;
+}
+```
+## Context Menu
+Context Menu — компонент DSN UI на базе @radix-ui/react-context-menu.
+- Категория: overlay
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: ContextMenu, ContextMenuTrigger, ContextMenuContent, ContextMenuItem, ContextMenuCheckboxItem, ContextMenuRadioItem, ContextMenuLabel, ContextMenuSeparator, ContextMenuShortcut, ContextMenuGroup, ContextMenuPortal, ContextMenuSub, ContextMenuSubContent, ContextMenuSubTrigger, ContextMenuRadioGroup
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-context-menu
+```tsx
+import { ContextMenu } from "@dsnewline/ui";
+
+export function Example() {
+  return <ContextMenu />;
+}
+```
+## CountrySelect
+Поиск страны с флагами, телефонными кодами и локализацией.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: CountrySelect
+- Зависимости: @dsnewline/flags, @dsnewline/icons, @dsnewline/utils
+```tsx
+import { CountrySelect } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <CountrySelect
+      defaultValue="RU"
+      locale="ru"
+      searchable
+      showFlag
+      showDialCode
+      priorityCountries={["RU", "BY", "KZ"]}
+    />
+  );
+}
+```
+- `value / defaultValue`: string — ISO страны
+- `locale`: string = "en" — Локаль имён
+- `searchable`: boolean = true — Поиск
+- `showFlag`: boolean = true — Флаг
+- `showDialCode`: boolean = true — Тел. код
+- `priorityCountries`: string[] = [] — Закреплённые
+- `excludeCountries`: string[] = [] — Скрытые
+- `onValueChange`: (country) => void — Колбэк выбора
+- `showCountryName`: boolean = true — showCountryName
+- `showChevron`: boolean = true — showChevron
+- `allowedCountries`: string[] = [] — allowedCountries
+- `disabled`: boolean — disabled
+- `readOnly`: boolean — readOnly
+- `required`: boolean — required
+- `error`: boolean — error
+- `placeholder`: string — placeholder
+- `className`: string — className
+- `id`: string — id
+- `name`: string — name
+- `size`: CountrySelectSize = "md" — size
+- `variant`: CountrySelectVariant = "default" — variant
+## Data Grid
+Высокопроизводительный грид: виртуализация, resize, reorder, скрытие столбцов, selection.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, TableCaption, DataTable, DataGrid, DataGridToolbar, DataGridPagination, DataGridSearch, DataGridColumnManager, DataGridColumnHeader, DataGridEmpty, DataGridSkeleton, useDataGrid, TextCell, NumberCell, CurrencyCell, PercentageCell, DateCell, DateTimeCell, PhoneCell, EmailCell, LinkCell, AvatarCell, ImageCell, BadgeCell, StatusCell, CheckboxCell, SwitchCell, SelectCell, MultiSelectCell, ProgressCell, RatingCell, IconCell, ColorCell, FileCell, ActionsCell, DropdownCell, CustomCell
+- Зависимости: @tanstack/react-table
+```tsx
+import { DataGrid, AvatarCell, StatusCell } from "@dsnewline/ui";
+
+export function Example({ data, columns }) {
+  return (
+    <DataGrid
+      data={data}
+      columns={columns}
+      virtualized
+      selectable
+      hideableColumns
+      reorderableColumns
+      height={480}
+    />
+  );
+}
+```
+- `virtualized`: boolean = true — Виртуализация строк
+- `hideableColumns`: boolean = true — Показ/скрытие столбцов
+- `reorderableColumns`: boolean = true — Порядок столбцов drag
+- `selectable`: boolean = true — Выбор строк
+- `height / overscan`: number — Viewport и overscan
+## Date Picker
+Выбор даты и диапазона в popover или календаре на странице.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: DatePicker, DateRangePicker, MultiDatePicker, parseDatePickerValue
+- Зависимости: @dsnewline/icons, @dsnewline/utils, date-fns, date-fns/locale, react-day-picker
+```tsx
+import { DatePicker } from "@dsnewline/ui";
+
+export function Example() {
+  return <DatePicker />;
+}
+```
+- `trigger`: input | button = "input" — Внешний вид триггера
+- `presentation`: popover | inline = "popover" — Показывать календарь в popover или прямо на странице.
+- `formatString`: string = "PPP" — Формат date-fns
+- `value / onChange`: Date | null / (date?: Date) => void — Управляемая дата. Передайте null для пустого значения.
+- `editable`: boolean = false — Применять дату из поля при потере фокуса или нажатии Enter.
+- `readOnly`: boolean = false — Запретить ввод и выбор даты.
+- `minDate / maxDate`: Date — Допустимые границы даты для ввода и выбора в календаре.
+- `calendarProps`: Pick<CalendarProps, …> — Передать настройки календаря. Локаль и часовой пояс также применяются к ручному вводу.
+- `DateRangePicker.value / onChange`: DatePickerRange | null / (range?: DatePickerRange) => void — Диапазон из дат from и to. До завершения выбора поле to может быть undefined.
+- `DateRangePicker.calendarProps.min / max`: number — Минимальное и максимальное число ночей между границами диапазона.
+- `DateRangePicker.closeOnSelect`: boolean = true — Закрыть popover после выбора обеих границ диапазона.
+- `MultiDatePicker.value / onChange`: Date[] / (dates: Date[]) => void — Выбранные отдельные даты.
+- `MultiDatePicker.dimBackground`: boolean = false — Затемнить фон при открытом календаре.
+- `MultiDatePicker.editable`: boolean = true — Вводить даты по одной прямо внутри календаря.
+- `defaultValue`: Date = [] — defaultValue
+- `onInputChange`: (text: string) => void — onInputChange
+- `placeholder`: string = "Pick dates" — placeholder
+- `disabled`: boolean = false — disabled
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — size
+- `className`: string — className
+- `id`: string — id
+- `align`: React.ComponentProps<typeof PopoverContent>["align"] = "start" [align] — align
+- `dateInputLabel`: string = "Date to add" — dateInputLabel
+- `addLabel`: string = "Add" — addLabel
+- `doneLabel`: string = "Done" — doneLabel
+- `invalidDateLabel`: string = "Enter an available date." — invalidDateLabel
+## Dialog
+Диалог / sheet / окно: стороны, оверлей, скролл, drag, стек, native.
+- Категория: overlay
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Dialog, DialogTrigger, DialogContent, DialogContentBase, DialogHeader, DialogFooter, DialogTitle, DialogDescription, DialogClose, DialogPortal, DialogOverlay, NativeDialog
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-dialog
+```tsx
+import { Button, Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <Button>Open</Button>
+      </DialogTrigger>
+      <DialogContent side="right">
+        <DialogHeader>
+          <DialogTitle>Panel</DialogTitle>
+        </DialogHeader>
+      </DialogContent>
+    </Dialog>
+  );
+}
+```
+- `modal`: boolean = true — false = стек окон
+- `side`: "center" | "left" | "right" | "top" | "bottom" = "center" [center, left, right, top, bottom] — Позиция + анимация
+- `size`: "sm" | "md" | "lg" | "xl" | "full" = "md" [sm, md, lg, xl, full] — Ширина для center
+- `overlay`: boolean — Оверлей (по умолч. у center)
+- `inset`: boolean = true — Отступы у боковых
+- `compact`: boolean = false — Меньше отступы
+- `scrollable`: boolean = false — Внутренний скролл
+- `draggable`: boolean = false — Перетаскивание
+- `showClose`: boolean = true — Кнопка закрытия
+- `dismissible`: boolean = true — false = нет X / Esc / клика снаружи
+- `variant (NativeDialog)`: "default" | "alert" | "confirm" | "error" | "loading" = "default" [default, alert, confirm, error, loading] — Пресет: alert / confirm / error / preloader
+## Disclosure
+Disclosure экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: 
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Disclosure } from "@dsnewline/ui";
+
+export function Example() {
+  return <Disclosure />;
+}
+```
+## Dropdown Menu
+Меню действий или функций.
+- Категория: overlay
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuCheckboxItem, DropdownMenuRadioItem, DropdownMenuSwitchItem, DropdownMenuColorItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuShortcut, DropdownMenuGroup, DropdownMenuPortal, DropdownMenuSub, DropdownMenuSubContent, DropdownMenuSubTrigger, DropdownMenuRadioGroup, DropdownMenuSearch, DropdownMenuEmpty, DropdownMenuLoading, DropdownMenuFooter, DropdownMenuAccount
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-dropdown-menu
+```tsx
+import {
+  Button,
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="outline">Open</Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent>
+        <DropdownMenuItem icon={<User />}>Profile</DropdownMenuItem>
+        <DropdownMenuItem shortcut="⌘K">Search</DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+```
+- `open`: boolean — Контроль open
+- `onOpenChange`: (open: boolean) => void — Смена open
+- `DropdownMenuContent.scrollable`: boolean | number = true — Макс. высота / прокрутка
+- `DropdownMenuContent.mobileSheet`: boolean = false — Bottom sheet на узких экранах
+- `DropdownMenuItem.icon`: ReactNode — Иконка слева
+- `DropdownMenuItem.shortcut`: ReactNode — Шорткат справа
+- `DropdownMenuItem.description`: ReactNode — Вторичный текст
+- `DropdownMenuItem.destructive`: boolean — Опасный стиль
+- `DropdownMenuItem.avatarSrc / avatarFallback`: string — Пункт с аватаром
+- `DropdownMenuSwitchItem.checked`: boolean = false — Состояние switch
+- `DropdownMenuColorItem.color`: string — Цвет swatch
+- `DropdownMenuSearch.value / onValueChange`: string / (v) => void — Поле поиска
+- `DropdownMenuFooter.onApply / onReset / count`: () => void / number — Футер действий
+- `DropdownMenuAccount.name / email / src`: string — Шапка аккаунта
+- `ContextMenu*`: Radix Context Menu — Те же стили через ContextMenu*
+- `disablePortal`: boolean = false — Render without Portal (useful for docs / inline previews).
+- `inset`: boolean — inset
+- `onCheckedChange`: (checked: boolean) => void — onCheckedChange
+- `selected`: boolean — selected
+- `onClear`: () => void — onClear
+- `applyLabel`: string = "Apply" — applyLabel
+- `resetLabel`: string = "Reset" — resetLabel
+- `fallback`: string — fallback
+## Field
+Field экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Field, FieldLabel, FieldControl, FieldDescription, FieldError, FieldSuccess, FieldWarning, FieldCounter, FieldAction, FieldGroup, Fieldset, FieldLegend, useField
+- Зависимости: @dsnewline/utils
+```tsx
+import { Field } from "@dsnewline/ui";
+
+export function Example() {
+  return <Field />;
+}
+```
+- `required`: boolean = false — required
+- `disabled`: boolean = false — disabled
+- `readOnly`: boolean = false — readOnly
+- `invalid`: boolean = false — invalid
+- `status`: FieldStatus = "default" — status
+- `size`: FieldSize = "md" — size
+- `orientation`: FieldOrientation = "vertical" — orientation
+- `locale`: string = "en" — locale
+- `floating`: boolean = false — floating
+- `floatingAnimation`: FieldFloatingAnimation = "slide" — floatingAnimation
+- `labelWidth`: number | string — labelWidth
+- `gap`: number | string — gap
+- `children`: React.ReactElement — children
+- `className`: string — className
+- `value`: number — value
+- `max`: number — max
+## File Tree
+File Tree экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: FileTree, FileTreeFolder, FileTreeFile
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { FileTree } from "@dsnewline/ui";
+
+export function Example() {
+  return <FileTree />;
+}
+```
+## Flag
+Локальный SVG-флаг страны (flag-icons). Без CDN и emoji.
+- Категория: data-display
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Flag, FlagsProvider, useFlagsConfig, FLAG_CODES, FLAG_ICONS_VERSION
+- Зависимости: —
+```tsx
+import { Flag } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Flag country="RU" />
+      <Flag country="US" size={24} />
+      <Flag country="GB" variant="square" />
+    </>
+  );
+}
+```
+- `country`: string — ISO alpha-2
+- `size`: number = 20 — Ширина px
+- `variant`: "rectangle" | "square" = "rectangle" [rectangle, square] — 4:3 или 1:1
+- `rounded`: boolean | number | string = true — Скругление
+- `title`: string — a11y имя
+- `assetBase`: string — Базовый путь SVG
+- `className`: string — className
+## Form
+Композиция полей с асинхронной валидацией и сводкой ошибок.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Form, FormField, FormItem, FormLabel, FormControl, FormDescription, FormMessage, FormErrorSummary, FormSubmit, FormReset, useFormField
+- Зависимости: @dsnewline/utils, @radix-ui/react-slot
+```tsx
+import { Form, FormField, FormItem, FormLabel, FormControl, Input } from "@dsnewline/ui";
+```
+- `FormField.error`: string — Текст ошибки
+- `Form.errors`: FormErrors — Внешние ошибки по именам полей
+- `Form.validate`: (data: FormData) => FormErrors | Promise<FormErrors> — Проверяет значения при отправке
+- `Form.onValidSubmit`: (data: FormData) => void | Promise<void> — Получает данные после успешной проверки
+- `Form.onSubmissionError`: (error: unknown) => void — Обрабатывает исключения при проверке и отправке
+- `Form.focusFirstError`: boolean = true — Переводит фокус на первое поле с ошибкой
+- `name`: string — name
+- `children`: React.ReactNode — children
+## Image
+Фото-мозаика с внешним radius, +N и полноэкранным просмотрщиком.
+- Категория: data-display
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Image, ImageViewer
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Image } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Image
+      gap={3}
+      radius="lg"
+      maxHeight={420}
+      items={[
+        { src: "https://…/a.jpg", width: 1200, height: 800, alt: "A" },
+        { src: "https://…/b.jpg", width: 800, height: 1200, alt: "B" },
+      ]}
+    />
+  );
+}
+```
+- `items`: ImageSource[] — Фото (src, alt, width/height)
+- `max`: number = 4 — Сколько видно до +N
+- `gap`: number = 3 — Отступ между фото (px)
+- `radius`: number | "none" | "sm" | "md" | "lg" | "xl" = "md" [none, sm, md, lg, xl] — Только внешние углы
+- `maxHeight / maxWidth`: number | string = 420 / 100% — Границы композиции
+- `layout`: "auto" | "row" | "column" | "grid" = "auto" [auto, row, column, grid] — Стратегия раскладки
+- `lazy / viewer`: boolean = true / true — Lazy + fullscreen viewer
+- `ImageViewer`: component — Свайп, зум, клавиатура
+- `onItemClick`: (index: number, item: ImageSource) => void — onItemClick
+- `open`: boolean — open
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `index`: number — index
+- `onIndexChange`: (index: number) => void — onIndexChange
+- `className`: string — className
+## Inline Citation
+Inline Citation экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: InlineCitation
+- Зависимости: @dsnewline/utils
+```tsx
+import { InlineCitation } from "@dsnewline/ui";
+
+export function Example() {
+  return <InlineCitation />;
+}
+```
+## Input
+Поле с иконками, floating label, clear, loading и disabled.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Input
+- Зависимости: @dsnewline/icons, @dsnewline/utils, motion/react
+```tsx
+import { Input } from "@dsnewline/ui";
+import { Search } from "@dsnewline/icons";
+
+export function Example() {
+  return <Input before={<Search />} clearable placeholder="Search" />;
+}
+```
+- `before`: ReactNode — Иконка слева
+- `after`: ReactNode — Иконка справа
+- `label`: string — Текст лейбла
+- `floating`: boolean = false — Floating label
+- `clearable`: boolean = false — Крестик очистки
+- `onClear`: () => void — Колбэк очистки
+- `loading`: boolean = false — Спиннер + блок
+- `defaultFileName`: string — Начальное имя файла
+- `defaultPreviewSrc`: string — Начальное превью фото
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Размер
+- `type`: string = "text" — Тип input
+- `placeholder`: string — Плейсхолдер
+- `disabled`: boolean = false — Блокирует поле
+- `aria-invalid`: boolean — Ошибка
+- `value / defaultValue`: string — Контроль / без
+- `onChange`: (e) => void — Обработчик
+- `className`: string — Доп. классы
+## Input OTP
+Доступное OTP-поле: варианты, раскладки, mask, countdown/resend — одно нативное поле и визуальные слоты.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator, InputOTPCountdown, InputOTPResend, REGEXP_ONLY_CHARS, REGEXP_ONLY_DIGITS, REGEXP_ONLY_DIGITS_AND_CHARS
+- Зависимости: @dsnewline/icons, @dsnewline/utils, input-otp
+```tsx
+import { InputOTP, InputOTPCountdown, InputOTPResend } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <InputOTP length={6} groups={[3, 3]} pattern="numeric" label="Code" onComplete={console.log} />
+      <InputOTPCountdown seconds={60} />
+      <InputOTPResend cooldown={60} onResend={async () => {}} />
+    </>
+  );
+}
+```
+- `length / maxLength`: number = 6 — Число слотов (алиасы)
+- `value / defaultValue / onChange / onComplete`: string / fn — Controlled API; onComplete при заполнении
+- `size`: xs | sm | md | lg | xl = "md" — Размер слота
+- `variant`: default | outline | filled | underline | ghost = "default" — Оформление
+- `status / invalid / errorMessage`: default|success|warning|error|info / boolean / node = "default" — Визуал валидации
+- `layout`: segmented | grouped | connected | separated = "segmented" — Раскладка слотов
+- `pattern`: numeric | alphabetic | alphanumeric | string | RegExp — Допустимые символы
+- `groups / separator`: number[] / ReactNode — Группы слотов с разделителем
+- `mask / maskChar`: boolean / string = false / "•" — Маскирование как пароль
+- `autoFocus / autoSubmit / selectOnFocus / allowPaste / pasteTransformer`: boolean / fn = false — Фокус, вставка, submit формы
+- `clearOnError / clearOnComplete / loading / disabled / readOnly / required`: boolean = false — Состояния
+- `label / description / helperText`: ReactNode — Подписи поля
+- `gap / spacing / radius / slotClassName / renderSlot`: number|string / fn — Визуальная настройка
+- `inputMode / autoComplete`: string = numeric* / "one-time-code" — Моб. клавиатура + SMS autofill
+- `children`: React.ReactNode — children
+- `onPaste`: React.ClipboardEventHandler<HTMLInputElement> — onPaste
+- `onFocus`: React.FocusEventHandler<HTMLInputElement> — onFocus
+- `onBlur`: React.FocusEventHandler<HTMLInputElement> — onBlur
+- `onInvalid`: (value: string) => void — onInvalid
+- `onClear`: () => void — onClear
+- `placeholder`: string — placeholder
+- `autoAdvance`: boolean = true — Library always advances; kept for API symmetry (default true).
+- `className`: string — className
+- `containerClassName`: string — containerClassName
+- `id`: string — id
+- `index`: number — index
+- `seconds`: number = 60 — seconds
+- `running`: boolean = true — running
+- `onExpire`: () => void — onExpire
+- `format`: (remaining: number) => React.ReactNode — format
+- `cooldown`: number = 60 — cooldown
+- `onResend`: () => void | Promise<void> — onResend
+- `cooldownLabel`: (remaining: number) => React.ReactNode — cooldownLabel
+- `locale`: string — locale
+## Label
+Подпись поля: размеры, статусы, индикаторы и композиция Field.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Label
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-label
+```tsx
+import { Label, Input, Field, FieldLabel, FieldControl } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Field required>
+      <FieldLabel>Email</FieldLabel>
+      <FieldControl>
+        <Input type="email" />
+      </FieldControl>
+    </Field>
+  );
+}
+```
+- `htmlFor`: string — id контрола
+- `size`: xs | sm | md | lg | xl | 2xl = "md" — Размер текста
+- `weight`: normal | medium | semibold | bold = "medium" — Насыщенность
+- `variant`: default | muted | subtle | strong | uppercase = "default" — Визуальный тон
+- `status`: default | success | warning | error | info = "default" — Цвет статуса
+- `required / optional`: boolean = false — Индикаторы обязательности
+- `locale`: "en" | "ru" [en, ru] — Локализация индикаторов
+- `icon / endIcon / tooltip / badge / action / counter`: ReactNode — Слоты (интерактив вне <label>)
+- `orientation`: vertical | horizontal | inline = "vertical" — Раскладка
+- `truncate / maxLines / visuallyHidden`: boolean / number = false — Обрезка и SR-only
+- `disabled`: boolean = false — disabled
+- `readOnly`: boolean = false — readOnly
+- `loading`: boolean = false — loading
+- `requiredIndicator`: React.ReactNode — requiredIndicator
+- `optionalText`: React.ReactNode — optionalText
+- `indicatorPosition`: LabelIndicatorPosition = "end" — indicatorPosition
+- `hideRequiredIndicator`: boolean = false — hideRequiredIndicator
+- `description`: React.ReactNode — description
+- `help`: React.ReactNode — help
+- `statusIcon`: boolean | React.ReactNode — statusIcon
+- `startContent`: React.ReactNode — startContent
+- `endContent`: React.ReactNode — endContent
+- `align`: LabelAlign = "start" — align
+- `justify`: LabelJustify = "start" — justify
+- `gap`: number | string — gap
+- `fullWidth`: boolean = false — fullWidth
+- `labelWidth`: number | string — labelWidth
+- `descriptionPosition`: "below" | "end" = "below" [below, end] — descriptionPosition
+- `floating`: boolean = false — floating
+## Message
+Message экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Message, MessageContent, Bubble
+- Зависимости: @dsnewline/utils
+```tsx
+import { Message } from "@dsnewline/ui";
+
+export function Example() {
+  return <Message />;
+}
+```
+## Model Selector
+Model Selector экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: ModelSelector, ModelSelectorProvider, ModelSelectorLogo, ModelSelectorPanel, ModelSelectorTrigger, normalizeModelOption, formatContextWindow, formatModelPrice, modelMatchesQuery, groupModelsByProvider
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { ModelSelector } from "@dsnewline/ui";
+
+export function Example() {
+  return <ModelSelector />;
+}
+```
+- `models`: Array<AiModelOption | ModelOption> — models
+- `children`: React.ReactNode — children
+- `value`: string — value
+- `defaultValue`: string — defaultValue
+- `onValueChange`: (id: string) => void — onValueChange
+- `onModelSelect`: (model: AiModelOption) => void — onModelSelect
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `variant`: ModelSelectorVariant = "dropdown" — variant
+- `label`: string = "Model" — label
+- `placeholder`: string = "Select model" — placeholder
+- `searchPlaceholder`: string = "Search models…" — searchPlaceholder
+- `emptyText`: string = "No models found" — emptyText
+- `favoritesLabel`: string = "Favorites" — favoritesLabel
+- `recentLabel`: string = "Recently used" — recentLabel
+- `favorites`: string[] — favorites
+- `defaultFavorites`: string[] — defaultFavorites
+- `onFavoritesChange`: (ids: string[]) => void — onFavoritesChange
+- `recent`: string[] — recent
+- `defaultRecent`: string[] — defaultRecent
+- `onRecentChange`: (ids: string[]) => void — onRecentChange
+- `recentLimit`: number = 5 — recentLimit
+- `groupByProvider`: boolean = true — groupByProvider
+- `showSearch`: boolean = true — showSearch
+- `showFavorites`: boolean = true — showFavorites
+- `showRecent`: boolean = true — showRecent
+- `showPricing`: boolean = true — showPricing
+- `showCapabilities`: boolean = true — showCapabilities
+- `showContextWindow`: boolean = true — showContextWindow
+- `showUnavailable`: boolean = true — showUnavailable
+- `persistKey`: string — persistKey
+- `disabled`: boolean — disabled
+- `className`: string — className
+- `triggerClassName`: string — triggerClassName
+- `contentClassName`: string — contentClassName
+- `align`: "start" | "center" | "end" = "start" [start, center, end] — align
+- `side`: "top" | "right" | "bottom" | "left" = "bottom" [top, right, bottom, left] — side
+- `renderLogo`: (model: AiModelOption) => React.ReactNode — renderLogo
+- `renderMeta`: (model: AiModelOption) => React.ReactNode — renderMeta
+- `filterFn`: (model: AiModelOption, query: string) => boolean = modelMatchesQuery — filterFn
+- `model`: AiModelOption | null — model
+- `selectedId`: string — selectedId
+- `onSelect`: (id: string) => void — onSelect
+- `query`: string — query
+- `onQueryChange`: (q: string) => void — onQueryChange
+- `onToggleFavorite`: (id: string) => void — onToggleFavorite
+- `listId`: string — listId
+## Motion
+Хелперы анимации из @dsnewline/ui: MotionProvider, переходы и варианты.
+- Категория: utilities
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: MotionProvider, dsnTransition, fadeVariants, scaleInVariants, slideUpVariants, popoverVariants, m, AnimatePresence, useReducedMotion, motion
+- Зависимости: motion/react
+```tsx
+import { MotionProvider } from "@dsnewline/ui";
+
+export function Example() {
+  return <MotionProvider />;
+}
+```
+## MultiSelect
+Мультивыбор с поиском и чипами.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: MultiSelect
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { MultiSelect } from "@dsnewline/ui";
+
+export function Example() {
+  return <MultiSelect options={[{ value: "a", label: "Ada" }]} />;
+}
+```
+- `multiple`: boolean = true — Мультирежим
+- `searchable / clearable`: boolean = true — Поиск и очистка
+- `options`: MultiSelectOption[] — options
+- `value`: string[] — Multi values. Ignored when `multiple={false}`.
+- `defaultValue`: string[] — defaultValue
+- `onValueChange`: (value: string[]) => void — onValueChange
+- `filled`: boolean = false — filled
+- `locked`: boolean = false — locked
+- `disabled`: boolean = false — disabled
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — size
+- `placeholder`: string = "Select…" — placeholder
+- `searchPlaceholder`: string = "Search…" — searchPlaceholder
+- `emptyText`: string = "Nothing found" — emptyText
+- `before`: React.ReactNode — Leading icon on trigger
+- `defaultOpen`: boolean = false — Start with the dropdown open (demos).
+- `className`: string — className
+- `id`: string — id
+- `name`: string — name
+## PhoneInput
+Поле телефона поверх libphonenumber-js. Достаточно @dsnewline/ui: метаданные, формат и проверка идут вместе с пакетом.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: PhoneInput
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { PhoneInput } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <PhoneInput
+      defaultCountry="RU"
+      locale="ru"
+      label="Телефон"
+      onValueChange={(value) => console.log(value.e164, value.isValid)}
+    />
+  );
+}
+```
+- `layout`: "default" | "compact" | "minimal" | "separated" = "default" [default, compact, minimal, separated] — Как расположены страна и номер
+- `variant`: "default" | "outline" | "filled" | "ghost" | "floating" = "default" [default, outline, filled, ghost, floating] — Стиль. floating использует label
+- `size`: "xs" | "sm" | "md" | "lg" = "md" [xs, sm, md, lg] — Высота
+- `format`: "international" | "national" = "international" [international, national] — Формат номера. Важнее international
+- `international`: boolean = true — Совместимость: false — национальный формат
+- `placeholderMode`: "example" | "custom" | "none" [example, custom, none] — Пример из метаданных, свой текст или пусто
+- `placeholderFormat`: "international" | "national" [international, national] — Какой пример показать. Код не дублируется, если он уже виден
+- `placeholder`: string — Текст при placeholderMode=custom
+- `showFlag`: boolean = true — Локальный SVG-флаг через CountrySelect
+- `showCountryName`: boolean — Название страны. Включено для default и separated
+- `showDialCode`: boolean — Телефонный код. Выключен у minimal. Не повторяется в поле
+- `defaultCountry`: string = "US" — Начальная страна ISO
+- `country`: string — Управляемая страна ISO
+- `fixedCountry`: boolean | string — Запретить смену. Строка фиксирует страну
+- `autoDetectCountry`: boolean = false — Определять при вводе. Общие коды вроде +7 и +1 страну не навязывают
+- `allowedCountries`: string[] = [] — Разрешённые ISO
+- `excludedCountries`: string[] — Скрытые ISO. excludeCountries — то же самое
+- `priorityCountries`: string[] — Закреплены сверху CountrySelect
+- `value / defaultValue`: string = "" — Текст поля или E.164. Показывается отформатированным
+- `showExtension`: boolean = false — Поле добавочного. В ответе отдельно от E.164
+- `extension / defaultExtension`: string = "" — Цифры добавочного
+- `clearable`: boolean = false — Кнопка очистки. Страна остаётся
+- `searchable`: boolean = true — Поиск в CountrySelect
+- `showValidation`: boolean = false — Показать корректность формата. Не доказательство, что номер существует
+- `validationMode`: "blur" | "change" | "submit" = "blur" [blur, change, submit] — Когда показывать ошибку. Незавершённый номер молчит во время ввода
+- `label`: string — Подпись. Плавает при variant=floating
+- `helperText`: string — Подсказка под полем
+- `error`: boolean — Принудительная ошибка
+- `success`: boolean — Принудительный успех
+- `disabled / readOnly / required`: boolean = false — Состояние поля
+- `locale`: string = "en" — Названия стран и сообщения
+- `onValueChange`: (value: PhoneInputValue) => void — display, e164, country, dialCode, extension, national, international, isValid, isPossible, status
+- `onCountryChange`: (country) => void — Значение CountrySelect. Прежний колбэк
+- `onValidationChange`: (state) => void — isValid, isPossible, e164, country, extension, status
+- `excludeCountries`: string[] = [] — Alias of `excludedCountries`, matching CountrySelect.
+- `className`: string — className
+- `id`: string — id
+- `name`: string — name
+## Plan
+Plan экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Plan, PlanStep, PlanProgress, PlanActions, PlanTitle, PlanDescription, PlanStepDescription, PlanSteps
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Plan } from "@dsnewline/ui";
+
+export function Example() {
+  return <Plan />;
+}
+```
+- `id`: string — id
+- `title`: React.ReactNode — title
+- `description`: React.ReactNode — description
+- `status`: PlanStepStatus | PlanPhase = "ready" — status
+- `progress`: number — progress
+- `completedCount`: number — completedCount
+- `totalCount`: number — totalCount
+- `open`: boolean — open
+- `defaultOpen`: boolean = true — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `size`: PlanSize = "md" — size
+- `variant`: PlanVariant = "default" — variant
+- `showProgress`: boolean = true — showProgress
+- `showStatus`: boolean = true — showStatus
+- `editable`: boolean = false — editable
+- `onConfirm`: () => void — onConfirm
+- `onCancel`: () => void — onCancel
+- `confirmLabel`: string = "Confirm" — confirmLabel
+- `cancelLabel`: string = "Cancel" — cancelLabel
+- `confirmed`: boolean = false — confirmed
+- `cancelled`: boolean = false — cancelled
+- `onStepChange`: (change: PlanStepChange) => void — onStepChange
+- `onToggle`: (id: string, open: boolean) => void — onToggle
+- `onAddStep`: (parentId?: string) => void — onAddStep
+- `checked`: boolean — checked
+- `defaultChecked`: boolean — defaultChecked
+- `onCheckedChange`: (checked: boolean) => void — onCheckedChange
+- `dependsOn`: string[] — dependsOn
+- `onRename`: (title: string) => void — onRename
+- `onRemove`: () => void — onRemove
+- `onAddChild`: () => void — onAddChild
+- `showCheckbox`: boolean = true — showCheckbox
+## Popover
+Popover — компонент DSN UI на базе @radix-ui/react-popover.
+- Категория: overlay
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Popover, PopoverTrigger, PopoverContent, PopoverAnchor, PopoverPortal
+- Зависимости: @dsnewline/utils, @radix-ui/react-popover
+```tsx
+import { Popover } from "@dsnewline/ui";
+
+export function Example() {
+  return <Popover />;
+}
+```
+## Prompt Input
+Prompt Input экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: PromptInput
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { PromptInput } from "@dsnewline/ui";
+
+export function Example() {
+  return <PromptInput />;
+}
+```
+- `value`: string — value
+- `defaultValue`: string = "" — defaultValue
+- `onValueChange`: (value: string) => void — onValueChange
+- `attachments`: PromptAttachment[] — attachments
+- `defaultAttachments`: PromptAttachment[] = [] — defaultAttachments
+- `onAttachmentsChange`: (attachments: PromptAttachment[]) => void — onAttachmentsChange
+- `modelId`: string — modelId
+- `defaultModelId`: string — defaultModelId
+- `onModelChange`: (modelId: string) => void — onModelChange
+- `models`: AiModelOption[] = [] — models
+- `modelSelector`: React.ReactNode | ((ctx: PromptModelSelectorContext) => React.ReactNode) — Slot or render prop for ModelSelector / custom picker.
+- `tools`: PromptToolOption[] — tools
+- `onToolSelect`: (toolId: string) => void — onToolSelect
+- `toolsLabel`: string = "Tools" — toolsLabel
+- `voiceAdapter`: PromptVoiceAdapter — voiceAdapter
+- `onVoiceTranscript`: (transcript: string) => void — onVoiceTranscript
+- `onSubmit`: (payload: PromptSubmitPayload) => void — onSubmit
+- `onStop`: () => void — onStop
+- `status`: PromptInputStatus = "ready" — status
+- `submitMode`: PromptSubmitMode = "enter" — submitMode
+- `placeholder`: string — placeholder
+- `disabled`: boolean = false — disabled
+- `loading`: boolean = false — loading
+- `clearOnSubmit`: boolean = true — clearOnSubmit
+- `accept`: string — accept
+- `attachOnPaste`: boolean = false — attachOnPaste
+- `multiple`: boolean = true — multiple
+- `maxAttachments`: number — maxAttachments
+- `minRows`: number = 1 — minRows
+- `maxRows`: number = 8 — maxRows
+- `submitLabel`: string = "Send" — submitLabel
+- `submitIconOnly`: boolean = false — submitIconOnly
+- `stopLabel`: string = "Stop" — stopLabel
+- `stopIconOnly`: boolean = false — stopIconOnly
+- `attachLabel`: string = "Attach" — attachLabel
+- `voiceLabel`: string = "Voice input" — voiceLabel
+- `header`: React.ReactNode — header
+- `footer`: React.ReactNode — footer
+- `before`: React.ReactNode — before
+- `after`: React.ReactNode — after
+- `toolbarStart`: React.ReactNode — toolbarStart
+- `textareaProps`: Omit<
+    React.ComponentProps<"textarea">,
+    "value" | "defaultValue" | "disabled" | "placeholder"
+  > [textarea, value, defaultValue, disabled, placeholder] — textareaProps
+## Queue
+Queue экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Queue, QueueItem, QueueSection, QueueAttachments, QueueEmpty, createQueueItem, queueItemFromSubmit
+- Зависимости: @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Queue } from "@dsnewline/ui";
+
+export function Example() {
+  return <Queue items={[]} />;
+}
+```
+- `items`: QueueItemData[] — items
+- `defaultItems`: QueueItemData[] = [] — defaultItems
+- `onItemsChange`: (items: QueueItemData[]) => void — onItemsChange
+- `onAdd`: (item: QueueItemData) => void — onAdd
+- `onRemove`: (id: string) => void — onRemove
+- `onEdit`: (id: string, content: string) => void — onEdit
+- `onReorder`: (items: QueueItemData[]) => void — onReorder
+- `onPause`: (id: string) => void — onPause
+- `onResume`: (id: string) => void — onResume
+- `onCancel`: (id: string) => void — onCancel
+- `onRetry`: (id: string) => void — onRetry
+- `title`: React.ReactNode — title
+- `emptyLabel`: React.ReactNode = "Queue is empty" — emptyLabel
+- `addPlaceholder`: string = "Add to queue…" — addPlaceholder
+- `reorderable`: boolean = true — reorderable
+- `editable`: boolean = true — editable
+- `showAdd`: boolean = true — showAdd
+- `maxHeight`: number | string = 280 — maxHeight
+- `labels`: QueueActionLabels — Accessible labels for icon-only actions and drag handles.
+- `children`: React.ReactNode — children
+- `item`: QueueItemData — item
+- `content`: React.ReactNode — content
+- `status`: QueueItemStatus — status
+- `priority`: QueueItemPriority — priority
+- `attachments`: QueueAttachment[] — attachments
+- `detail`: React.ReactNode — detail
+- `dragHandle`: boolean — dragHandle
+- `sortable`: boolean — sortable
+- `editing`: boolean — editing
+- `onEditStart`: () => void — onEditStart
+- `onEditCommit`: (content: string) => void — onEditCommit
+- `onEditCancel`: () => void — onEditCancel
+- `className`: string — className
+- `style`: React.CSSProperties — style
+- `count`: number — count
+- `dragListeners`: React.HTMLAttributes<HTMLButtonElement> — dragListeners
+- `dragAttributes`: React.HTMLAttributes<HTMLButtonElement> — dragAttributes
+## Radio Group
+Группа одиночного выбора.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: RadioGroup, RadioGroupItem
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-radio-group
+```tsx
+import { Label, RadioGroup, RadioGroupItem } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <RadioGroup defaultValue="a">
+      <div className="flex items-center gap-2">
+        <RadioGroupItem value="a" id="a" />
+        <Label htmlFor="a">A</Label>
+      </div>
+    </RadioGroup>
+  );
+}
+```
+- `RadioGroupItem.size`: sm | md | lg = "md" — Размер
+## Reasoning
+Reasoning экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Reasoning, ReasoningHeader, ReasoningContent, ReasoningTimer
+- Зависимости: @dsnewline/utils
+```tsx
+import { Reasoning } from "@dsnewline/ui";
+
+export function Example() {
+  return <Reasoning />;
+}
+```
+- `id`: string — id
+- `title`: React.ReactNode — title
+- `summary`: React.ReactNode — summary
+- `status`: ReasoningStatus = "complete" — status
+- `duration`: React.ReactNode — duration
+- `startedAt`: number | Date — startedAt
+- `completedAt`: number | Date — completedAt
+- `streaming`: boolean = false — streaming
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `autoCollapseOnComplete`: boolean = true — autoCollapseOnComplete
+- `size`: AiTraceSize = "md" — size
+- `variant`: AiTraceVariant = "default" — variant
+## Select
+Radix Select + MultiSelect: фон, clear, locked, поиск, аватары, бейджи.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Select, SelectGroup, SelectValue, SelectTrigger, SelectContent, SelectLabel, SelectItem, SelectSeparator, SelectScrollUpButton, SelectScrollDownButton
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-select
+```tsx
+import { MultiSelect, Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Select defaultValue="apple">
+        <SelectTrigger filled className="w-56">
+          <SelectValue placeholder="Fruit" />
+        </SelectTrigger>
+        <SelectContent>
+          <SelectItem value="apple">Apple</SelectItem>
+        </SelectContent>
+      </Select>
+      <MultiSelect
+        multiple
+        searchable
+        options={[{ value: "a", label: "Ada", avatarFallback: "A" }]}
+      />
+    </>
+  );
+}
+```
+- `SelectTrigger.filled`: boolean = false — Фон на триггере
+- `SelectTrigger.clearable`: boolean = false — Крестик сброса
+- `SelectTrigger.locked`: boolean = false — Не открывается, вид сохраняется
+- `SelectTrigger.before`: ReactNode — Иконка / аватар слева
+- `SelectTrigger.size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Размер триггера
+- `MultiSelect.multiple`: boolean = true — Мульти с бейджами
+- `MultiSelect.searchable`: boolean = true — Поиск в панели
+- `MultiSelect.emptyText`: string — Текст «ничего не найдено»
+- `MultiSelect.options`: MultiSelectOption[] — label, avatar, icon, description
+- `onClear`: () => void — onClear
+- `clearLabel`: string = "Clear" — clearLabel
+## Separator
+Линия, подпись или разделитель в чате между частями контента.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Separator, separatorVariants
+- Зависимости: @dsnewline/utils, @radix-ui/react-separator
+```tsx
+import { Separator } from "@dsnewline/ui";
+import { Star } from "@dsnewline/icons";
+
+export function Example() {
+  return (
+    <div className="space-y-4">
+      <Separator />
+      <Separator variant="text" label="or" />
+      <Separator variant="icon" icon={<Star />} label="Favorite" />
+      <Separator variant="date" label="Today" />
+    </div>
+  );
+}
+```
+- `variant`: "default" | "vertical" | "dashed" | "dotted" | "double" | "gradient" | "fade" | "text" | "icon" | "badge" | "section" | "date" | "unread" | "inset" | "glow" = "default" [default, vertical, dashed, dotted, double, gradient, fade, text, icon, badge, section, date, unread, inset, glow] — Визуальный стиль
+- `orientation`: "horizontal" | "vertical" = "horizontal" [horizontal, vertical] — Ось. Стили линии, например dashed и glow, следуют ей. variant="vertical" — сплошная вертикальная линия.
+- `label`: ReactNode — Содержимое для text, badge, section, date и unread. Строка становится доступным именем. На default показывается как текст.
+- `icon`: ReactNode — Иконка для варианта icon. На default переключает разделитель в icon.
+- `count`: number — Счётчик для badge и unread.
+- `decorative`: boolean = true for lines — Скрыть от вспомогательных технологий. Варианты с подписью по умолчанию false.
+- `className`: string — Доп. классы
+## Skeleton
+Универсальный плейсхолдер загрузки: примитивы, шаблоны и синхронные анимации.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Skeleton, SkeletonText, SkeletonHeading, SkeletonAvatar, SkeletonImage, SkeletonButton, SkeletonInput, SkeletonBadge, SkeletonIcon, SkeletonGroup, SkeletonCard, SkeletonProfile, SkeletonTable, SkeletonList, SkeletonChat, SkeletonMessage, SkeletonPost, SkeletonArticle, SkeletonProduct, SkeletonGallery, SkeletonCarousel, SkeletonForm, SkeletonSettings, SkeletonSidebar, SkeletonNavbar, SkeletonDashboard, SkeletonChart, SkeletonCalendar, SkeletonFile, SkeletonNotification, SkeletonPage
+- Зависимости: @dsnewline/utils
+```tsx
+import { SkeletonCard, SkeletonGroup, SkeletonText } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <SkeletonGroup animation="wave">
+      <SkeletonCard />
+      <SkeletonText lines={3} />
+    </SkeletonGroup>
+  );
+}
+```
+- `variant`: "rectangle" | "rounded" | "circle" | "text" = "rounded" [rectangle, rounded, circle, text] — Форма
+- `size`: "xs" | "sm" | "md" | "lg" | "xl" | "2xl" = "md" [xs, sm, md, lg, xl, 2xl] — Пресет размера
+- `animation`: "pulse" | "shimmer" | "wave" | "fade" | "breathing" | "none" = "pulse" [pulse, shimmer, wave, fade, breathing, none] — CSS-анимация
+- `width / height / minWidth / maxWidth`: number | string = level <= 2 ? "55%" : "40%" — Размеры блока
+- `radius / aspectRatio`: number | string = "var(--radius-md, 0.5rem)" — Радиус и пропорции
+- `duration / delay / intensity`: number | string / number — Настройка анимации
+- `SkeletonText.lines / lineHeight / lastLineWidth`: number / size / size = 3 — Строки текста
+- `count / rows / columns / gap`: number = 4 — Плотность шаблонов
+- `loading / children`: boolean / ReactNode = true — Показать children после загрузки
+- `SkeletonGroup.animation`: SkeletonAnimation = "wave" — Синхронная анимация детей
+- `level`: 1 | 2 | 3 | 4 | 5 | 6 = 2 — level
+- `withImage`: boolean = true — withImage
+- `withAvatar`: boolean = false — withAvatar
+- `side`: "in" | "out" = "in" [in, out] — side
+- `fields`: number = 4 — fields
+- `items`: number = 7 — items
+- `type`: "bar" | "line" | "pie" = "bar" [bar, line, pie] — type
+## Slider
+Один бегунок, диапазон или несколько — размеры, шаг и вертикаль.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Slider
+- Зависимости: @dsnewline/utils, @radix-ui/react-slider
+```tsx
+import { Slider } from "@dsnewline/ui";
+
+export function Example() {
+  return <Slider defaultValue={[40]} max={100} step={1} />;
+}
+```
+- `size`: sm | md | lg = "md" — Размер бегунка и трека
+- `value / defaultValue`: number[] — 1+ бегунков (range при length ≥ 2)
+- `min / max / step`: number = 0 / 100 / 1 — Границы и шаг
+- `minStepsBetweenThumbs`: number — Мин. зазор между бегунками в шагах
+- `orientation`: horizontal | vertical = "horizontal" — Ось
+- `inverted / disabled`: boolean — Инверсия / disabled
+- `onValueChange / onValueCommit`: (value: number[]) => void — Живой и commit-колбэки
+## Sources
+Sources экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Sources, Source, SourcesCitation
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Sources } from "@dsnewline/ui";
+
+export function Example() {
+  return <Sources />;
+}
+```
+## Stack Trace
+Stack Trace экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: StackTrace, StackTraceFrame, StackTraceCode
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { StackTrace } from "@dsnewline/ui";
+
+export function Example() {
+  return <StackTrace />;
+}
+```
+- `className`: string — className
+- `title`: React.ReactNode — title
+- `message`: React.ReactNode — message
+- `file`: string — file
+- `line`: number — line
+- `column`: number — column
+- `stack`: StackTraceFrameData[] — stack
+- `open`: boolean — open
+- `defaultOpen`: boolean = true — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `size`: StackTraceSize = "md" — size
+- `variant`: StackTraceVariant = "default" — variant
+- `children`: React.ReactNode — children
+- `onCopy`: () => void — onCopy
+- `systemLabel`: (count: number) => React.ReactNode — systemLabel
+## Subagent
+Subagent экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Subagent, SubagentGroup, SubagentTask, SubagentActions
+- Зависимости: @dsnewline/utils
+```tsx
+import { Subagent } from "@dsnewline/ui";
+
+export function Example() {
+  return <Subagent />;
+}
+```
+- `id`: string — id
+- `name`: React.ReactNode — name
+- `task`: React.ReactNode — task
+- `status`: SubagentStatus = "complete" — status
+- `duration`: React.ReactNode — duration
+- `startedAt`: number | Date — startedAt
+- `completedAt`: number | Date — completedAt
+- `progress`: number — progress
+- `streaming`: boolean = false — streaming
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `onCancel`: () => void — onCancel
+- `onRetry`: () => void — onRetry
+- `cancelLabel`: string = "Cancel" — cancelLabel
+- `retryLabel`: string = "Retry" — retryLabel
+- `size`: AiTraceSize = "md" — size
+- `variant`: AiTraceVariant = "default" — variant
+- `children`: React.ReactNode — children
+- `parallel`: boolean — parallel
+## Suggestion
+Suggestion экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Suggestions, Suggestion, SuggestionSkeleton, SuggestionCategory, suggestionPrompt
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Suggestion } from "@dsnewline/ui";
+
+export function Example() {
+  return <Suggestion items={[]} />;
+}
+```
+- `root`: React.ComponentProps<"div"> [div] — root
+- `title`: React.ComponentProps<"div"> [div] — title
+- `viewport`: React.ComponentProps<"div"> [div] — viewport
+- `list`: React.ComponentProps<"div"> [div] — list
+- `category`: React.ComponentProps<"div"> [div] — category
+- `item`: Omit<React.ComponentProps<"button">, "onClick" | "disabled"> [button, onClick, disabled] — item
+- `icon`: React.ComponentProps<"span"> [span] — icon
+- `body`: React.ComponentProps<"span"> [span] — body
+- `items`: SuggestionItem[] — items
+- `children`: React.ReactNode — children
+- `label`: string — Accessible name for the suggestion group.
+- `variant`: SuggestionsVariant = "chips" — `empty` = starter prompts; `chips` = post-answer follow-ups.
+- `appearance`: SuggestionsAppearance = "chip" — appearance
+- `layout`: SuggestionsLayout — layout
+- `groupByCategory`: boolean = false — Group items that share `category`.
+- `loading`: boolean = false — loading
+- `skeletonCount`: number = 4 — skeletonCount
+- `value`: string | null — Controlled selected item id.
+- `defaultValue`: string | null — defaultValue
+- `onValueChange`: (id: string | null) => void — onValueChange
+- `onSelect`: (item: SuggestionItem) => void — Always fired with the full item when activated.
+- `onFill`: (prompt: string) => void — Fill Prompt Input text (`item.prompt ?? item.label`).
+- `onSend`: (item: SuggestionItem) => void — Send immediately (parent submits to the model).
+- `action`: SuggestionAction = "fill" — Default activation mode when both fill/send handlers exist. - `fill` → `onSelect` + `onFill` - `send` → `onSelect` + `onSend` - `select` → `onSelect` only
+- `disabled`: boolean = false — disabled
+- `slotProps`: SuggestionSlotProps — Optional native props for the structural slots.
+- `id`: string — id
+- `description`: React.ReactNode — description
+- `prompt`: string — prompt
+- `selected`: boolean — selected
+- `count`: number = 4 — count
+## Switch
+Переключатель: размеры, disabled и locked.
+- Категория: forms
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Switch
+- Зависимости: @dsnewline/utils, @radix-ui/react-switch
+```tsx
+import { Switch, Label } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <div className="flex items-center gap-2">
+      <Switch id="airplane" />
+      <Label htmlFor="airplane">Airplane mode</Label>
+    </div>
+  );
+}
+```
+- `checked`: boolean — Контроль
+- `defaultChecked`: boolean — Начальное
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Размер
+- `disabled`: boolean = false — Бледный, без клика
+- `locked`: boolean = false — Значение видно, переключение заблокировано (штриховка)
+- `onCheckedChange`: (checked: boolean) => void — Обработчик
+- `id`: string — Для Label htmlFor
+## Tabs
+Единые вкладки — segmented, underline, pill, outline, scrollable, closable и др.
+- Категория: navigation
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Tabs, TabsList, TabsTrigger, TabsContent
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-tabs, motion/react
+```tsx
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Tabs defaultValue="one" variant="segmented" animation="spring">
+      <TabsList>
+        <TabsTrigger value="one">Account</TabsTrigger>
+        <TabsTrigger value="two">Password</TabsTrigger>
+      </TabsList>
+      <TabsContent value="one">Account settings</TabsContent>
+      <TabsContent value="two">Password settings</TabsContent>
+    </Tabs>
+  );
+}
+```
+- `variant`: "segmented" | "underline" | "pill" | "outline" = "segmented" [segmented, underline, pill, outline] — Визуальный стиль
+- `size`: "xs" | "sm" | "md" | "lg" = "md" [xs, sm, md, lg] — Размер
+- `animation`: "spring" | "slide" | "fade" | "scale" | "none" = "spring" [spring, slide, fade, scale, none] — Анимация индикатора и панели
+- `orientation`: "horizontal" | "vertical" = "horizontal" [horizontal, vertical] — Ориентация
+- `fullWidth`: boolean = false — Растянуть вкладки
+- `loading`: boolean = false — Блок + спиннер
+- `value / defaultValue`: string — Контроль / начальная
+- `onValueChange`: (value: string) => void — Смена вкладки
+- `onReorder`: (order: string[]) => void — После перетаскивания
+- `TabsList.scrollable`: boolean = false — Скролл + стрелки
+- `TabsTrigger.icon`: ReactNode — Иконка / только иконка
+- `TabsTrigger.badge`: ReactNode — Счётчик / уведомление
+- `TabsTrigger.closable`: boolean = false — Кнопка закрытия
+- `TabsTrigger.draggableTab`: boolean = false — Перетаскивание
+- `TabsTrigger.asChild`: boolean = false — С Link / <a> для маршрутов
+- `TabsTrigger.disabled / loading`: boolean = false — Состояния вкладки
+- `showArrows`: boolean | "always" = true [always] — showArrows
+- `prevLabel`: string = "Previous tabs" — prevLabel
+- `nextLabel`: string = "Next tabs" — nextLabel
+- `onClose`: (event: React.SyntheticEvent) => void — onClose
+- `closeLabel`: string = "Close tab" — closeLabel
+## Task
+Task экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Task, TaskItem
+- Зависимости: @dsnewline/utils
+```tsx
+import { Task } from "@dsnewline/ui";
+
+export function Example() {
+  return <Task />;
+}
+```
+## Terminal
+Terminal экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Terminal, TerminalLine, TerminalGroup
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Terminal } from "@dsnewline/ui";
+
+export function Example() {
+  return <Terminal />;
+}
+```
+- `command`: string — Shell command label, e.g. `pnpm lint`.
+- `output`: string — Streamed or final stdout/stderr text (ANSI supported).
+- `status`: TerminalStatus — status
+- `open`: boolean — open
+- `defaultOpen`: boolean — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `streaming`: boolean = false — streaming
+- `autoScroll`: boolean = true — autoScroll
+- `maxHeight`: number | string = 256 — maxHeight
+- `copyable`: boolean = true — copyable
+- `exitCode`: number — exitCode
+- `duration`: React.ReactNode — duration
+- `title`: React.ReactNode — title
+- `children`: React.ReactNode — @deprecated Prefer `command` + `output`. Kept for older docs.
+## Test Results
+Test Results экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: TestResults, TestGroup, TestResult, TestError
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { TestResults } from "@dsnewline/ui";
+
+export function Example() {
+  return <TestResults />;
+}
+```
+- `title`: React.ReactNode — title
+- `summary`: React.ReactNode — summary
+- `status`: TestStatus = "passed" — status
+- `passed`: number — passed
+- `failed`: number — failed
+- `skipped`: number — skipped
+- `duration`: React.ReactNode — duration
+- `open`: boolean — open
+- `defaultOpen`: boolean = true — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `size`: TestSize = "md" — size
+- `variant`: TestVariant = "default" — variant
+- `name`: React.ReactNode — name
+- `className`: string — className
+- `children`: React.ReactNode — children
+- `label`: React.ReactNode — label
+- `error`: React.ReactNode — error
+- `stack`: React.ReactNode — stack
+## Textarea
+Универсальное многострочное поле: варианты, autosize, счётчики, Markdown/Code/Composer.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Textarea, TextareaGroup, TextareaCounter, TextareaToolbar, TextareaActions, TextareaFooter, TextareaSkeleton, AutoResizeTextarea, copyTextareaValue
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import {
+  Textarea,
+  AutoResizeTextarea,
+  MarkdownTextarea,
+  MessageComposer,
+  PromptTextarea,
+} from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Textarea
+      label="Bio"
+      autoResize
+      showCharacterCount
+      maxLength={240}
+      placeholder="Tell us…"
+    />
+  );
+}
+```
+- `size`: xs | sm | md | lg | xl | 2xl = "md" — Типографика / отступы / min-height
+- `variant`: default | outline | filled | ghost | underline | minimal | floating = "default" — Оформление
+- `status`: default | success | warning | error | info = "default" — Визуальный статус
+- `label / floating`: ReactNode / boolean = false — Лейбл и floating
+- `description / helperText / error / errorMessage / warning / success`: ReactNode = false — Описание и сообщения
+- `autoResize / minRows / maxRows / animateResize`: boolean / number = false — Авто-высота (resize=none)
+- `resize / showResizeHandle`: none | vertical | horizontal | both / boolean = "vertical" — Ручной ресайз; выкл при autoResize
+- `maxLength / maxWords / maxLines / limitMode / countMode`: number / hard|soft / utf16|codepoints|grapheme = "hard" — Лимиты и Unicode-подсчёт
+- `showCharacterCount / showWordCount / showLineCount / counterFormatter`: boolean / fn = false — Счётчики
+- `clearable / loading / required / optional / expandable`: boolean = false — Обычные affordances поля
+- `startContent / endContent / prefix / suffix / header / footer / toolbar / actions`: ReactNode — Слоты
+- `onValueChange / onSubmit / onClear / onResize / onLimitReached`: fn — Колбэки
+- `value / defaultValue / onChange / className / style / ref`: native — Controlled / uncontrolled + HTML-атрибуты
+- `minHeight`: number | string — minHeight
+- `maxHeight`: number | string — maxHeight
+- `width`: number | string — width
+- `height`: number | string — height
+- `fullWidth`: boolean = true — fullWidth
+- `radius`: string — radius
+- `minWords`: number — minWords
+- `counterPosition`: TextareaCounterPosition = "outside-end" — counterPosition
+- `onExpand`: () => void — onExpand
+- `locale`: string — locale
+## Textarea Compositions
+Textarea Compositions экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: ExpandableTextarea, MarkdownTextarea, CodeTextarea, MessageComposer, PromptTextarea, renderSafeMarkdown
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { ExpandableTextarea } from "@dsnewline/ui";
+
+export function Example() {
+  return <ExpandableTextarea />;
+}
+```
+- `dialogTitle`: React.ReactNode — dialogTitle
+- `mode`: "write" | "preview" | "split" [write, preview, split] — mode
+- `onModeChange`: (mode: "write" | "preview" | "split") => void [write, preview, split] — onModeChange
+- `tabSize`: number = 2 — tabSize
+- `showLineNumbers`: boolean = true — showLineNumbers
+- `language`: string = "text" — language
+- `onLanguageChange`: (language: string) => void — onLanguageChange
+- `indentOnTab`: boolean = true — indentOnTab
+- `autoIndent`: boolean = true — autoIndent
+- `onAttach`: (files: FileList) => void — onAttach
+- `onEmojiClick`: () => void — onEmojiClick
+- `submitMode`: "enter" | "mod+enter" = "enter" [enter, mod+enter] — submitMode
+- `sending`: boolean = false — sending
+- `submitLabel`: React.ReactNode — submitLabel
+- `extraActions`: React.ReactNode — extraActions
+- `onStop`: () => void — onStop
+- `processing`: boolean = false — processing
+- `modelSlot`: React.ReactNode — modelSlot
+- `toolsSlot`: React.ReactNode — toolsSlot
+- `tokenCount`: number | string — tokenCount
+- `getTokenCount`: (value: string) => number | string | Promise<number | string> — getTokenCount
+## Time Picker
+Выбор часов и минут.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: TimePicker
+- Зависимости: @dsnewline/utils
+```tsx
+import { TimePicker } from "@dsnewline/ui";
+
+export function Example() {
+  return <TimePicker defaultValue="09:30" minuteStep={5} />;
+}
+```
+- `minuteStep`: number = 1 — Шаг минут
+- `hourStep / secondStep`: number = 1 — Шаг для столбцов часов и секунд.
+- `showSeconds`: boolean = false — Показывать секунды и возвращать значения HH:mm:ss.
+- `use24Hour`: boolean = true — Показывает 24-часовое время или отдельный выбор AM/PM. Значения сохраняются в формате HH:mm в обоих режимах.
+- `hoursLabel / minutesLabel / secondsLabel / periodLabel`: string = "Hours" — Доступные названия для элементов выбора времени.
+- `value`: string — value
+- `defaultValue`: string = "00:00" — defaultValue
+- `onValueChange`: (value: string) => void — onValueChange
+- `disabled`: boolean = false — disabled
+- `locked`: boolean = false — locked
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — size
+- `className`: string — className
+- `id`: string — id
+## Toast
+Система уведомлений: типы, позиции, размеры, варианты, анимации и блокирующий оверлей.
+- Категория: feedback
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Toaster, toast, blockingToast, BlockingLoadingProvider, LoadingOverlay, useBlockingLoading
+- Зависимости: @dsnewline/icons, @dsnewline/utils, sonner
+```tsx
+import { Button, toast, blockingToast } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <>
+      <Button onClick={() => toast.success("Saved")}>Toast</Button>
+      <Button onClick={() => blockingToast.open({ title: "Syncing…" })}>Block</Button>
+    </>
+  );
+}
+```
+- `toast.*`: success | error | warning | info | loading | promise | … — Типизированные хелперы
+- `position`: 9 positions incl. center-* = "bottom-right" — На toast или глобально
+- `size`: "xs" | "sm" | "md" | "lg" | "xl" | "full" = "md" [xs, sm, md, lg, xl, full] — Плотность
+- `variant`: default | solid | soft | outline | glass | … | ios = "default" — Внешний вид
+- `animation / enterAnimation`: fade | slide | scale | pop | spring | … = "slide" — Анимация
+- `Toaster.offset / gap / zIndex / safeArea`: number | boolean = 16 — Глобальная раскладка
+- `blockingToast.open / update / success / error`: imperative API = false — Блокирующий оверлей
+- `mobileOffset`: number | string — mobileOffset
+- `container`: HTMLElement | null — container
+- `className`: string — className
+## Toggle
+Кнопка-переключатель.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Toggle
+- Зависимости: @dsnewline/icons, @dsnewline/utils, @radix-ui/react-toggle
+```tsx
+import { Toggle } from "@dsnewline/ui";
+
+export function Example() {
+  return <Toggle aria-label="Bold">B</Toggle>;
+}
+```
+- `variant`: default | outline = "default" — Вид
+- `size`: sm | md | lg = "md" — Размер
+- `loading / fullWidth`: boolean — Показать состояние загрузки или занять доступную ширину.
+- `startContent / endContent`: ReactNode — Содержимое до или после подписи.
+## Toggle Group
+Группа тогглов (single/multiple).
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: ToggleGroup, ToggleGroupItem
+- Зависимости: @dsnewline/utils, @radix-ui/react-toggle-group
+```tsx
+import { ToggleGroup, ToggleGroupItem } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <ToggleGroup type="multiple">
+      <ToggleGroupItem value="a">A</ToggleGroupItem>
+      <ToggleGroupItem value="b">B</ToggleGroupItem>
+    </ToggleGroup>
+  );
+}
+```
+- `type`: single | multiple — Модель выбора
+- `variant / size`: outline | default / sm|md|lg = "default" — Общий вид
+- `allowEmpty`: boolean = true — Разрешить снять последний выбранный элемент.
+- `minSelected / maxSelected`: number = 0 — Ограничить число выбранных элементов в режиме multiple.
+## Tool
+Tool экспортируется из @dsnewline/ui.
+- Категория: ai
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Tool, ToolGroup, ToolHeader, ToolIcon, ToolTitle, ToolStatus, ToolTrigger, ToolContent, ToolInput, ToolOutput, ToolError, ToolDuration, ToolActions, ToolApproval, toolStateFromAiSdk, toolPropsFromAiSdk
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Tool } from "@dsnewline/ui";
+
+export function Example() {
+  return <Tool />;
+}
+```
+- `id`: string — id
+- `name`: React.ReactNode — name
+- `title`: React.ReactNode — title
+- `description`: React.ReactNode — description
+- `type`: ToolType = "custom" — type
+- `status`: ToolCallStatus = "success" — status
+- `input`: unknown — input
+- `output`: unknown — output
+- `error`: React.ReactNode — error
+- `icon`: React.ReactNode — icon
+- `size`: ToolSize = "md" — size
+- `variant`: ToolVariant = "default" — variant
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `streaming`: boolean = false — streaming
+- `duration`: React.ReactNode — duration
+- `startedAt`: number | Date — startedAt
+- `completedAt`: number | Date — completedAt
+- `showInput`: boolean = true — showInput
+- `showOutput`: boolean = true — showOutput
+- `showStatus`: boolean = true — showStatus
+- `showDuration`: boolean = true — showDuration
+- `autoExpandOnError`: boolean = true — autoExpandOnError
+- `autoCollapseOnComplete`: boolean = false — autoCollapseOnComplete
+- `copyable`: boolean = false — copyable
+- `retryable`: boolean = false — retryable
+- `cancellable`: boolean = false — cancellable
+- `onRetry`: () => void — onRetry
+- `onCancel`: () => void — onCancel
+- `onApprove`: () => void — onApprove
+- `onReject`: () => void — onReject
+- `renderInput`: (input: unknown) => React.ReactNode — renderInput
+- `renderOutput`: (output: unknown) => React.ReactNode — renderOutput
+- `renderError`: (error: React.ReactNode) => React.ReactNode — renderError
+- `approveLabel`: string = "Approve" — approveLabel
+- `rejectLabel`: string = "Reject" — rejectLabel
+- `copyLabel`: string = "Copy" — copyLabel
+- `retryLabel`: string = "Retry" — retryLabel
+- `cancelLabel`: string = "Cancel" — cancelLabel
+## Tooltip
+Подсказки — стрелка, rich, шорткаты, статус, follow-cursor, truncated.
+- Категория: overlay
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: Tooltip, TooltipTrigger, TooltipContent, TooltipProvider, TooltipShortcut, TruncatedTooltip
+- Зависимости: @dsnewline/utils, @radix-ui/react-tooltip
+```tsx
+import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@dsnewline/ui";
+
+export function Example() {
+  return (
+    <Tooltip>
+      <TooltipTrigger asChild>
+        <Button variant="outline">Hover</Button>
+      </TooltipTrigger>
+      <TooltipContent showArrow side="top">
+        Hint
+      </TooltipContent>
+    </Tooltip>
+  );
+}
+```
+- `delayDuration`: number = Provider 200 — Задержка появления (мс)
+- `closeDelay`: number = 0 — Задержка закрытия (мс)
+- `followCursor`: boolean = false — Следовать за курсором
+- `side`: "top" | "right" | "bottom" | "left" = "top" [top, right, bottom, left] — Сторона
+- `align`: "start" | "center" | "end" = "center" [start, center, end] — Выравнивание
+- `sideOffset`: number = 8 — Отступ от элемента
+- `size`: "sm" | "md" | "lg" = "md" [sm, md, lg] — Размер
+- `variant`: "default" | "inverted" | "glass" | "outline" = "default" [default, inverted, glass, outline] — Визуальный стиль
+- `animation`: "fade" | "scale" | "slide" | "spring" | "none" = "scale" [fade, scale, slide, spring, none] — Анимация появления
+- `showArrow`: boolean = false — Стрелочка
+- `maxWidth`: number | string = 240 — Макс. ширина
+- `status`: "success" | "warning" | "error" | "info" [success, warning, error, info] — Статусный акцент
+- `title / description / icon / shortcut`: ReactNode — Слоты rich-контента
+- `TruncatedTooltip`: component — Только при обрезанном тексте
+- `children`: React.ReactNode — children
+- `content`: React.ReactNode — content
+- `className`: string — className
+- `contentProps`: TooltipContentProps — contentProps
+## Trace
+Trace экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: AiTrace, AiTraceRow, Trace, TraceLine, TraceIcon, TraceTitle, TraceDescription, TraceCollapsible, TraceCollapsibleTrigger, TraceCollapsibleContent
+- Зависимости: @dsnewline/icons, @dsnewline/utils
+```tsx
+import { Trace } from "@dsnewline/ui";
+
+export function Example() {
+  return <Trace />;
+}
+```
+- `size`: AiTraceSize = "md" — size
+- `variant`: AiTraceVariant = "default" — variant
+- `title`: React.ReactNode — title
+- `meta`: React.ReactNode — meta
+- `icon`: React.ReactNode — icon
+- `status`: AiTraceStatus = "idle" — status
+- `streaming`: boolean = false — streaming
+- `open`: boolean — open
+- `defaultOpen`: boolean = false — defaultOpen
+- `onOpenChange`: (open: boolean) => void — onOpenChange
+- `collapsible`: boolean = true — collapsible
+- `disabled`: boolean = false — disabled
+- `actions`: React.ReactNode — actions
+- `className`: string — className
+- `children`: React.ReactNode — children
+## Use Textarea Autosize
+Use Textarea Autosize экспортируется из @dsnewline/ui.
+- Категория: general
+- Доступность: community
+- Версия: 0.1.1
+- Экспорты: useTextareaAutosize
+- Зависимости: —
+```tsx
+import { useTextareaAutosize } from "@dsnewline/ui";
+
+export function Example() {
+  return <useTextareaAutosize />;
+}
+```

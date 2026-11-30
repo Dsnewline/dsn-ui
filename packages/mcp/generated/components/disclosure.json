@@ -1,0 +1,70 @@
+{
+  "name": "disclosure",
+  "title": "Disclosure",
+  "description": {
+    "en": "Disclosure is exported from @dsnewline/ui.",
+    "ru": "Disclosure экспортируется из @dsnewline/ui."
+  },
+  "category": "general",
+  "keywords": [
+    "экспортируется",
+    "disclosure",
+    "dsnewline",
+    "exported",
+    "status"
+  ],
+  "exports": [],
+  "types": [
+    "AiStatus"
+  ],
+  "props": [],
+  "variants": [
+    {
+      "name": "status",
+      "values": [
+        "pending",
+        "running",
+        "complete",
+        "error"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Disclosure } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Disclosure />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-expanded, aria-hidden.",
+      "ru": "Разметка содержит aria-expanded, aria-hidden."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/disclosure.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/disclosure.json"
+  }
+}

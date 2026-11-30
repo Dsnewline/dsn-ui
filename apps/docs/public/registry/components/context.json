@@ -1,0 +1,58 @@
+{
+  "name": "context",
+  "title": "Context",
+  "description": {
+    "en": "Context is exported from @dsnewline/ui.",
+    "ru": "Context экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "context",
+    "dsnewline",
+    "exported"
+  ],
+  "exports": [
+    "Context"
+  ],
+  "types": [],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Context } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Context />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-label, aria-labelledby, aria-valuemax, aria-valuemin, aria-valuenow.",
+      "ru": "Разметка содержит aria-label, aria-labelledby, aria-valuemax, aria-valuemin, aria-valuenow."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/context",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/context"
+  }
+}

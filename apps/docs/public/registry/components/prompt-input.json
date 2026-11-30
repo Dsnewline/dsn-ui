@@ -1,0 +1,473 @@
+{
+  "name": "prompt-input",
+  "title": "Prompt Input",
+  "description": {
+    "en": "Prompt Input is exported from @dsnewline/ui.",
+    "ru": "Prompt Input экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "adapter",
+    "attachment",
+    "context",
+    "dsnewline",
+    "exported",
+    "input",
+    "mode",
+    "model",
+    "option",
+    "payload",
+    "prompt",
+    "prompt-input",
+    "props",
+    "selector",
+    "status",
+    "submit",
+    "tool",
+    "voice"
+  ],
+  "exports": [
+    "PromptInput"
+  ],
+  "types": [
+    "PromptInputProps",
+    "PromptInputStatus",
+    "PromptSubmitMode",
+    "PromptSubmitPayload",
+    "PromptAttachment",
+    "PromptToolOption",
+    "PromptVoiceAdapter",
+    "PromptModelSelectorContext"
+  ],
+  "props": [
+    {
+      "name": "value",
+      "type": "string",
+      "description": {
+        "en": "value",
+        "ru": "value"
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      },
+      "default": "\"\""
+    },
+    {
+      "name": "onValueChange",
+      "type": "(value: string) => void",
+      "description": {
+        "en": "onValueChange",
+        "ru": "onValueChange"
+      }
+    },
+    {
+      "name": "attachments",
+      "type": "PromptAttachment[]",
+      "description": {
+        "en": "attachments",
+        "ru": "attachments"
+      }
+    },
+    {
+      "name": "defaultAttachments",
+      "type": "PromptAttachment[]",
+      "description": {
+        "en": "defaultAttachments",
+        "ru": "defaultAttachments"
+      },
+      "default": "[]"
+    },
+    {
+      "name": "onAttachmentsChange",
+      "type": "(attachments: PromptAttachment[]) => void",
+      "description": {
+        "en": "onAttachmentsChange",
+        "ru": "onAttachmentsChange"
+      }
+    },
+    {
+      "name": "modelId",
+      "type": "string",
+      "description": {
+        "en": "modelId",
+        "ru": "modelId"
+      }
+    },
+    {
+      "name": "defaultModelId",
+      "type": "string",
+      "description": {
+        "en": "defaultModelId",
+        "ru": "defaultModelId"
+      }
+    },
+    {
+      "name": "onModelChange",
+      "type": "(modelId: string) => void",
+      "description": {
+        "en": "onModelChange",
+        "ru": "onModelChange"
+      }
+    },
+    {
+      "name": "models",
+      "type": "AiModelOption[]",
+      "description": {
+        "en": "models",
+        "ru": "models"
+      },
+      "default": "[]"
+    },
+    {
+      "name": "modelSelector",
+      "type": "React.ReactNode | ((ctx: PromptModelSelectorContext) => React.ReactNode)",
+      "description": {
+        "en": "Slot or render prop for ModelSelector / custom picker.",
+        "ru": "Slot or render prop for ModelSelector / custom picker."
+      }
+    },
+    {
+      "name": "tools",
+      "type": "PromptToolOption[]",
+      "description": {
+        "en": "tools",
+        "ru": "tools"
+      }
+    },
+    {
+      "name": "onToolSelect",
+      "type": "(toolId: string) => void",
+      "description": {
+        "en": "onToolSelect",
+        "ru": "onToolSelect"
+      }
+    },
+    {
+      "name": "toolsLabel",
+      "type": "string",
+      "description": {
+        "en": "toolsLabel",
+        "ru": "toolsLabel"
+      },
+      "default": "\"Tools\""
+    },
+    {
+      "name": "voiceAdapter",
+      "type": "PromptVoiceAdapter",
+      "description": {
+        "en": "voiceAdapter",
+        "ru": "voiceAdapter"
+      }
+    },
+    {
+      "name": "onVoiceTranscript",
+      "type": "(transcript: string) => void",
+      "description": {
+        "en": "onVoiceTranscript",
+        "ru": "onVoiceTranscript"
+      }
+    },
+    {
+      "name": "onSubmit",
+      "type": "(payload: PromptSubmitPayload) => void",
+      "description": {
+        "en": "onSubmit",
+        "ru": "onSubmit"
+      }
+    },
+    {
+      "name": "onStop",
+      "type": "() => void",
+      "description": {
+        "en": "onStop",
+        "ru": "onStop"
+      }
+    },
+    {
+      "name": "status",
+      "type": "PromptInputStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      },
+      "default": "\"ready\""
+    },
+    {
+      "name": "submitMode",
+      "type": "PromptSubmitMode",
+      "description": {
+        "en": "submitMode",
+        "ru": "submitMode"
+      },
+      "default": "\"enter\""
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "description": {
+        "en": "loading",
+        "ru": "loading"
+      },
+      "default": "false"
+    },
+    {
+      "name": "clearOnSubmit",
+      "type": "boolean",
+      "description": {
+        "en": "clearOnSubmit",
+        "ru": "clearOnSubmit"
+      },
+      "default": "true"
+    },
+    {
+      "name": "accept",
+      "type": "string",
+      "description": {
+        "en": "accept",
+        "ru": "accept"
+      }
+    },
+    {
+      "name": "attachOnPaste",
+      "type": "boolean",
+      "description": {
+        "en": "attachOnPaste",
+        "ru": "attachOnPaste"
+      },
+      "default": "false"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean",
+      "description": {
+        "en": "multiple",
+        "ru": "multiple"
+      },
+      "default": "true"
+    },
+    {
+      "name": "maxAttachments",
+      "type": "number",
+      "description": {
+        "en": "maxAttachments",
+        "ru": "maxAttachments"
+      }
+    },
+    {
+      "name": "minRows",
+      "type": "number",
+      "description": {
+        "en": "minRows",
+        "ru": "minRows"
+      },
+      "default": "1"
+    },
+    {
+      "name": "maxRows",
+      "type": "number",
+      "description": {
+        "en": "maxRows",
+        "ru": "maxRows"
+      },
+      "default": "8"
+    },
+    {
+      "name": "submitLabel",
+      "type": "string",
+      "description": {
+        "en": "submitLabel",
+        "ru": "submitLabel"
+      },
+      "default": "\"Send\""
+    },
+    {
+      "name": "submitIconOnly",
+      "type": "boolean",
+      "description": {
+        "en": "submitIconOnly",
+        "ru": "submitIconOnly"
+      },
+      "default": "false"
+    },
+    {
+      "name": "stopLabel",
+      "type": "string",
+      "description": {
+        "en": "stopLabel",
+        "ru": "stopLabel"
+      },
+      "default": "\"Stop\""
+    },
+    {
+      "name": "stopIconOnly",
+      "type": "boolean",
+      "description": {
+        "en": "stopIconOnly",
+        "ru": "stopIconOnly"
+      },
+      "default": "false"
+    },
+    {
+      "name": "attachLabel",
+      "type": "string",
+      "description": {
+        "en": "attachLabel",
+        "ru": "attachLabel"
+      },
+      "default": "\"Attach\""
+    },
+    {
+      "name": "voiceLabel",
+      "type": "string",
+      "description": {
+        "en": "voiceLabel",
+        "ru": "voiceLabel"
+      },
+      "default": "\"Voice input\""
+    },
+    {
+      "name": "header",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "header",
+        "ru": "header"
+      }
+    },
+    {
+      "name": "footer",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "footer",
+        "ru": "footer"
+      }
+    },
+    {
+      "name": "before",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "before",
+        "ru": "before"
+      }
+    },
+    {
+      "name": "after",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "after",
+        "ru": "after"
+      }
+    },
+    {
+      "name": "toolbarStart",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "toolbarStart",
+        "ru": "toolbarStart"
+      }
+    },
+    {
+      "name": "textareaProps",
+      "type": "Omit<\n    React.ComponentProps<\"textarea\">,\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\n  >",
+      "description": {
+        "en": "textareaProps",
+        "ru": "textareaProps"
+      },
+      "allowedValues": [
+        "textarea",
+        "value",
+        "defaultValue",
+        "disabled",
+        "placeholder"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "name": "inputStatus",
+      "values": [
+        "ready",
+        "submitted",
+        "streaming",
+        "error"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "loading",
+      "description": {
+        "en": "loading",
+        "ru": "loading"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "model-selector"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { PromptInput } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <PromptInput />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden, aria-label, aria-labelledby, aria-pressed.",
+      "ru": "Разметка содержит aria-hidden, aria-label, aria-labelledby, aria-pressed."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/prompt-input",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/prompt-input"
+  }
+}

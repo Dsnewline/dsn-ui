@@ -1,0 +1,483 @@
+{
+  "name": "input-otp",
+  "title": "Input OTP",
+  "description": {
+    "en": "Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots.",
+    "ru": "Доступное OTP-поле: варианты, раскладки, mask, countdown/resend — одно нативное поле и визуальные слоты."
+  },
+  "category": "general",
+  "keywords": [
+    "варианты",
+    "визуальные",
+    "доступное",
+    "нативное",
+    "одно",
+    "поле",
+    "раскладки",
+    "слоты",
+    "accessible",
+    "args",
+    "chars",
+    "countdown",
+    "digits",
+    "field",
+    "input",
+    "input-otp",
+    "layouts",
+    "mask",
+    "native",
+    "one",
+    "one-time-code",
+    "only",
+    "otp",
+    "otp-поле",
+    "otpcountdown",
+    "otpgroup",
+    "otplayout",
+    "otppattern",
+    "otpprops",
+    "otpresend",
+    "otpseparator",
+    "otpsize",
+    "otpslot",
+    "otpstatus",
+    "otpvariant",
+    "preset",
+    "props",
+    "regexp",
+    "render",
+    "resend",
+    "slots",
+    "variants",
+    "visual"
+  ],
+  "exports": [
+    "InputOTP",
+    "InputOTPGroup",
+    "InputOTPSlot",
+    "InputOTPSeparator",
+    "InputOTPCountdown",
+    "InputOTPResend",
+    "REGEXP_ONLY_CHARS",
+    "REGEXP_ONLY_DIGITS",
+    "REGEXP_ONLY_DIGITS_AND_CHARS"
+  ],
+  "types": [
+    "InputOTPProps",
+    "InputOTPGroupProps",
+    "InputOTPSlotProps",
+    "InputOTPCountdownProps",
+    "InputOTPResendProps",
+    "InputOTPSize",
+    "InputOTPVariant",
+    "InputOTPStatus",
+    "InputOTPLayout",
+    "InputOTPPatternPreset",
+    "InputOTPSlotRenderArgs"
+  ],
+  "props": [
+    {
+      "name": "length / maxLength",
+      "type": "number",
+      "default": "6",
+      "description": {
+        "en": "Slot count (aliases)",
+        "ru": "Число слотов (алиасы)"
+      }
+    },
+    {
+      "name": "value / defaultValue / onChange / onComplete",
+      "type": "string / fn",
+      "description": {
+        "en": "Controlled API; onComplete when filled",
+        "ru": "Controlled API; onComplete при заполнении"
+      }
+    },
+    {
+      "name": "size",
+      "type": "xs | sm | md | lg | xl",
+      "default": "\"md\"",
+      "description": {
+        "en": "Slot size",
+        "ru": "Размер слота"
+      }
+    },
+    {
+      "name": "variant",
+      "type": "default | outline | filled | underline | ghost",
+      "default": "\"default\"",
+      "description": {
+        "en": "Surface",
+        "ru": "Оформление"
+      }
+    },
+    {
+      "name": "status / invalid / errorMessage",
+      "type": "default|success|warning|error|info / boolean / node",
+      "default": "\"default\"",
+      "description": {
+        "en": "Validation visuals",
+        "ru": "Визуал валидации"
+      }
+    },
+    {
+      "name": "layout",
+      "type": "segmented | grouped | connected | separated",
+      "default": "\"segmented\"",
+      "description": {
+        "en": "Slot arrangement",
+        "ru": "Раскладка слотов"
+      }
+    },
+    {
+      "name": "pattern",
+      "type": "numeric | alphabetic | alphanumeric | string | RegExp",
+      "description": {
+        "en": "Allowed characters",
+        "ru": "Допустимые символы"
+      }
+    },
+    {
+      "name": "groups / separator",
+      "type": "number[] / ReactNode",
+      "description": {
+        "en": "Grouped slots with separator",
+        "ru": "Группы слотов с разделителем"
+      }
+    },
+    {
+      "name": "mask / maskChar",
+      "type": "boolean / string",
+      "default": "false / \"•\"",
+      "description": {
+        "en": "Password-style masking",
+        "ru": "Маскирование как пароль"
+      }
+    },
+    {
+      "name": "autoFocus / autoSubmit / selectOnFocus / allowPaste / pasteTransformer",
+      "type": "boolean / fn",
+      "default": "false",
+      "description": {
+        "en": "Focus, paste, form submit helpers",
+        "ru": "Фокус, вставка, submit формы"
+      }
+    },
+    {
+      "name": "clearOnError / clearOnComplete / loading / disabled / readOnly / required",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "State helpers",
+        "ru": "Состояния"
+      }
+    },
+    {
+      "name": "label / description / helperText",
+      "type": "ReactNode",
+      "description": {
+        "en": "Field copy",
+        "ru": "Подписи поля"
+      }
+    },
+    {
+      "name": "gap / spacing / radius / slotClassName / renderSlot",
+      "type": "number|string / fn",
+      "description": {
+        "en": "Visual tuning",
+        "ru": "Визуальная настройка"
+      }
+    },
+    {
+      "name": "inputMode / autoComplete",
+      "type": "string",
+      "default": "numeric* / \"one-time-code\"",
+      "description": {
+        "en": "Mobile keyboard + SMS autofill",
+        "ru": "Моб. клавиатура + SMS autofill"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "onPaste",
+      "type": "React.ClipboardEventHandler<HTMLInputElement>",
+      "description": {
+        "en": "onPaste",
+        "ru": "onPaste"
+      }
+    },
+    {
+      "name": "onFocus",
+      "type": "React.FocusEventHandler<HTMLInputElement>",
+      "description": {
+        "en": "onFocus",
+        "ru": "onFocus"
+      }
+    },
+    {
+      "name": "onBlur",
+      "type": "React.FocusEventHandler<HTMLInputElement>",
+      "description": {
+        "en": "onBlur",
+        "ru": "onBlur"
+      }
+    },
+    {
+      "name": "onInvalid",
+      "type": "(value: string) => void",
+      "description": {
+        "en": "onInvalid",
+        "ru": "onInvalid"
+      }
+    },
+    {
+      "name": "onClear",
+      "type": "() => void",
+      "description": {
+        "en": "onClear",
+        "ru": "onClear"
+      }
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      }
+    },
+    {
+      "name": "autoAdvance",
+      "type": "boolean",
+      "description": {
+        "en": "Library always advances; kept for API symmetry (default true).",
+        "ru": "Library always advances; kept for API symmetry (default true)."
+      },
+      "default": "true"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "containerClassName",
+      "type": "string",
+      "description": {
+        "en": "containerClassName",
+        "ru": "containerClassName"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "index",
+      "type": "number",
+      "description": {
+        "en": "index",
+        "ru": "index"
+      }
+    },
+    {
+      "name": "seconds",
+      "type": "number",
+      "description": {
+        "en": "seconds",
+        "ru": "seconds"
+      },
+      "default": "60"
+    },
+    {
+      "name": "running",
+      "type": "boolean",
+      "description": {
+        "en": "running",
+        "ru": "running"
+      },
+      "default": "true"
+    },
+    {
+      "name": "onExpire",
+      "type": "() => void",
+      "description": {
+        "en": "onExpire",
+        "ru": "onExpire"
+      }
+    },
+    {
+      "name": "format",
+      "type": "(remaining: number) => React.ReactNode",
+      "description": {
+        "en": "format",
+        "ru": "format"
+      }
+    },
+    {
+      "name": "cooldown",
+      "type": "number",
+      "description": {
+        "en": "cooldown",
+        "ru": "cooldown"
+      },
+      "default": "60"
+    },
+    {
+      "name": "onResend",
+      "type": "() => void | Promise<void>",
+      "description": {
+        "en": "onResend",
+        "ru": "onResend"
+      }
+    },
+    {
+      "name": "cooldownLabel",
+      "type": "(remaining: number) => React.ReactNode",
+      "description": {
+        "en": "cooldownLabel",
+        "ru": "cooldownLabel"
+      }
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "description": {
+        "en": "locale",
+        "ru": "locale"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "oTP",
+      "values": [
+        "default",
+        "outline",
+        "filled",
+        "underline",
+        "ghost"
+      ]
+    },
+    {
+      "name": "oTPLayout",
+      "values": [
+        "segmented",
+        "grouped",
+        "connected",
+        "separated"
+      ]
+    },
+    {
+      "name": "oTPStatus",
+      "values": [
+        "default",
+        "success",
+        "warning",
+        "error",
+        "info"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl"
+  ],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "error, success, warning, loading, disabled, readonly, masked.",
+        "ru": "error, success, warning, loading, disabled, readonly, masked."
+      }
+    },
+    {
+      "name": "disabled"
+    },
+    {
+      "name": "loading"
+    }
+  ],
+  "animations": [
+    {
+      "en": "The implementation uses animate-spin.",
+      "ru": "В реализации используется animate-spin."
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "input-otp"
+  ],
+  "registryDependencies": [
+    "button",
+    "label"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add input-otp"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { InputOTP, InputOTPCountdown, InputOTPResend } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <InputOTP length={6} groups={[3, 3]} pattern=\"numeric\" label=\"Code\" onComplete={console.log} />\n      <InputOTPCountdown seconds={60} />\n      <InputOTPResend cooldown={60} onResend={async () => {}} />\n    </>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Single native input with visual slots (not N separate inputs)",
+      "ru": "Одно нативное поле и визуальные слоты (не N отдельных input)"
+    },
+    {
+      "en": "autoComplete=\"one-time-code\" for SMS autofill",
+      "ru": "autoComplete=\"one-time-code\" для SMS autofill"
+    },
+    {
+      "en": "Arrow / Backspace / Delete / paste of full codes",
+      "ru": "Стрелки / Backspace / Delete / вставка полного кода"
+    },
+    {
+      "en": "aria-invalid + describedby for description/errors",
+      "ru": "aria-invalid и describedby для описания/ошибок"
+    },
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    },
+    {
+      "en": "disabled lowers opacity and blocks pointer",
+      "ru": "disabled снижает opacity и блокирует клик"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/input-otp",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/input-otp"
+  }
+}

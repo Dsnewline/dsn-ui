@@ -1,0 +1,373 @@
+{
+  "name": "textarea",
+  "title": "Textarea",
+  "description": {
+    "en": "Universal multiline field: variants, autosize, counters, Markdown/Code/Composer compositions.",
+    "ru": "Универсальное многострочное поле: варианты, autosize, счётчики, Markdown/Code/Composer."
+  },
+  "category": "general",
+  "keywords": [
+    "варианты",
+    "многострочное",
+    "поле",
+    "счётчики",
+    "универсальное",
+    "actions",
+    "auto",
+    "autosize",
+    "code",
+    "composer",
+    "compositions",
+    "copy",
+    "count",
+    "counter",
+    "counters",
+    "field",
+    "footer",
+    "group",
+    "limit",
+    "markdown",
+    "mode",
+    "multiline",
+    "position",
+    "props",
+    "resize",
+    "size",
+    "skeleton",
+    "status",
+    "textarea",
+    "toolbar",
+    "universal",
+    "value",
+    "variant",
+    "variants"
+  ],
+  "exports": [
+    "Textarea",
+    "TextareaGroup",
+    "TextareaCounter",
+    "TextareaToolbar",
+    "TextareaActions",
+    "TextareaFooter",
+    "TextareaSkeleton",
+    "AutoResizeTextarea",
+    "copyTextareaValue"
+  ],
+  "types": [
+    "TextareaProps",
+    "TextareaSize",
+    "TextareaVariant",
+    "TextareaStatus",
+    "TextareaResize",
+    "TextareaCountMode",
+    "TextareaLimitMode",
+    "TextareaCounterPosition"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "xs | sm | md | lg | xl | 2xl",
+      "default": "\"md\"",
+      "description": {
+        "en": "Typography / padding / min-height",
+        "ru": "Типографика / отступы / min-height"
+      }
+    },
+    {
+      "name": "variant",
+      "type": "default | outline | filled | ghost | underline | minimal | floating",
+      "default": "\"default\"",
+      "description": {
+        "en": "Surface style",
+        "ru": "Оформление"
+      }
+    },
+    {
+      "name": "status",
+      "type": "default | success | warning | error | info",
+      "default": "\"default\"",
+      "description": {
+        "en": "Visual status",
+        "ru": "Визуальный статус"
+      }
+    },
+    {
+      "name": "label / floating",
+      "type": "ReactNode / boolean",
+      "default": "false",
+      "description": {
+        "en": "Label and floating mode",
+        "ru": "Лейбл и floating"
+      }
+    },
+    {
+      "name": "description / helperText / error / errorMessage / warning / success",
+      "type": "ReactNode",
+      "default": "false",
+      "description": {
+        "en": "Field copy and messages",
+        "ru": "Описание и сообщения"
+      }
+    },
+    {
+      "name": "autoResize / minRows / maxRows / animateResize",
+      "type": "boolean / number",
+      "default": "false",
+      "description": {
+        "en": "Autosize (forces resize=none)",
+        "ru": "Авто-высота (resize=none)"
+      }
+    },
+    {
+      "name": "resize / showResizeHandle",
+      "type": "none | vertical | horizontal | both / boolean",
+      "default": "\"vertical\"",
+      "description": {
+        "en": "Manual resize; disabled while autoResize",
+        "ru": "Ручной ресайз; выкл при autoResize"
+      }
+    },
+    {
+      "name": "maxLength / maxWords / maxLines / limitMode / countMode",
+      "type": "number / hard|soft / utf16|codepoints|grapheme",
+      "default": "\"hard\"",
+      "description": {
+        "en": "Limits and Unicode counting",
+        "ru": "Лимиты и Unicode-подсчёт"
+      }
+    },
+    {
+      "name": "showCharacterCount / showWordCount / showLineCount / counterFormatter",
+      "type": "boolean / fn",
+      "default": "false",
+      "description": {
+        "en": "Counters",
+        "ru": "Счётчики"
+      }
+    },
+    {
+      "name": "clearable / loading / required / optional / expandable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Common field affordances",
+        "ru": "Обычные affordances поля"
+      }
+    },
+    {
+      "name": "startContent / endContent / prefix / suffix / header / footer / toolbar / actions",
+      "type": "ReactNode",
+      "description": {
+        "en": "Slots",
+        "ru": "Слоты"
+      }
+    },
+    {
+      "name": "onValueChange / onSubmit / onClear / onResize / onLimitReached",
+      "type": "fn",
+      "description": {
+        "en": "Callbacks",
+        "ru": "Колбэки"
+      }
+    },
+    {
+      "name": "value / defaultValue / onChange / className / style / ref",
+      "type": "native",
+      "description": {
+        "en": "Controlled / uncontrolled + HTML attrs",
+        "ru": "Controlled / uncontrolled + HTML-атрибуты"
+      }
+    },
+    {
+      "name": "minHeight",
+      "type": "number | string",
+      "description": {
+        "en": "minHeight",
+        "ru": "minHeight"
+      }
+    },
+    {
+      "name": "maxHeight",
+      "type": "number | string",
+      "description": {
+        "en": "maxHeight",
+        "ru": "maxHeight"
+      }
+    },
+    {
+      "name": "width",
+      "type": "number | string",
+      "description": {
+        "en": "width",
+        "ru": "width"
+      }
+    },
+    {
+      "name": "height",
+      "type": "number | string",
+      "description": {
+        "en": "height",
+        "ru": "height"
+      }
+    },
+    {
+      "name": "fullWidth",
+      "type": "boolean",
+      "description": {
+        "en": "fullWidth",
+        "ru": "fullWidth"
+      },
+      "default": "true"
+    },
+    {
+      "name": "radius",
+      "type": "string",
+      "description": {
+        "en": "radius",
+        "ru": "radius"
+      }
+    },
+    {
+      "name": "minWords",
+      "type": "number",
+      "description": {
+        "en": "minWords",
+        "ru": "minWords"
+      }
+    },
+    {
+      "name": "counterPosition",
+      "type": "TextareaCounterPosition",
+      "description": {
+        "en": "counterPosition",
+        "ru": "counterPosition"
+      },
+      "default": "\"outside-end\""
+    },
+    {
+      "name": "onExpand",
+      "type": "() => void",
+      "description": {
+        "en": "onExpand",
+        "ru": "onExpand"
+      }
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "description": {
+        "en": "locale",
+        "ru": "locale"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "status",
+      "values": [
+        "default",
+        "success",
+        "warning",
+        "error",
+        "info"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "outline",
+        "filled",
+        "ghost",
+        "underline",
+        "minimal",
+        "floating"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "2xl"
+  ],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "error, warning, success, disabled, readonly, loading.",
+        "ru": "error, warning, success, disabled, readonly, loading."
+      }
+    },
+    {
+      "name": "loading"
+    }
+  ],
+  "animations": [
+    {
+      "en": "The implementation uses animate-spin.",
+      "ru": "В реализации используется animate-spin."
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "button",
+    "label",
+    "use-textarea-autosize"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add textarea"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import {\n  Textarea,\n  AutoResizeTextarea,\n  MarkdownTextarea,\n  MessageComposer,\n  PromptTextarea,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Textarea\n      label=\"Bio\"\n      autoResize\n      showCharacterCount\n      maxLength={240}\n      placeholder=\"Tell us…\"\n    />\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Native <textarea> with Label htmlFor ↔ id",
+      "ru": "Нативный <textarea> и Label htmlFor ↔ id"
+    },
+    {
+      "en": "aria-describedby for description, messages, counters",
+      "ru": "aria-describedby для описания, сообщений и счётчиков"
+    },
+    {
+      "en": "aria-invalid on error / soft over-limit",
+      "ru": "aria-invalid при ошибке / soft over-limit"
+    },
+    {
+      "en": "IME composition does not hard-limit mid-composition",
+      "ru": "IME composition не режется hard-лимитом"
+    },
+    {
+      "en": "MessageComposer ignores Enter submit during composition",
+      "ru": "MessageComposer не шлёт Enter во время composition"
+    },
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/textarea",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/textarea"
+  }
+}

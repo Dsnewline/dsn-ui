@@ -1,0 +1,489 @@
+{
+  "name": "chat",
+  "title": "Chat",
+  "description": {
+    "en": "Composable chat, streaming transport, anchored transcript, message parts, and a pinned composer.",
+    "ru": "Композиционный чат с потоковым транспортом, привязкой прокрутки к сообщениям, частями ответа и закреплённым полем ввода."
+  },
+  "category": "ai",
+  "keywords": [
+    "ввода",
+    "закреплённым",
+    "композиционный",
+    "ответа",
+    "полем",
+    "потоковым",
+    "привязкой",
+    "прокрутки",
+    "сообщениям",
+    "транспортом",
+    "частями",
+    "чат",
+    "action",
+    "anchored",
+    "attachment",
+    "body",
+    "button",
+    "chain",
+    "chat",
+    "checkpoint",
+    "chunk",
+    "citation",
+    "composable",
+    "composer",
+    "confirmation",
+    "content",
+    "context",
+    "create",
+    "empty",
+    "experience",
+    "feedback",
+    "file",
+    "footer",
+    "header",
+    "image",
+    "item",
+    "markdown",
+    "message",
+    "part",
+    "parts",
+    "payload",
+    "pinned",
+    "plan",
+    "props",
+    "provider",
+    "queue",
+    "reasoning",
+    "ref",
+    "request",
+    "role",
+    "scroller",
+    "sdk",
+    "send",
+    "source",
+    "sources",
+    "state",
+    "status",
+    "stream",
+    "streaming",
+    "subagent",
+    "submit",
+    "suggestions",
+    "terminal",
+    "text",
+    "tool",
+    "transcript",
+    "transport",
+    "use",
+    "value",
+    "version",
+    "view",
+    "viewport"
+  ],
+  "exports": [
+    "Chat",
+    "ChatHeader",
+    "ChatBody",
+    "ChatContent",
+    "ChatFooter",
+    "ChatEmptyState",
+    "MessageScroller",
+    "MessageScrollerProvider",
+    "MessageScrollerViewport",
+    "MessageScrollerContent",
+    "MessageScrollerItem",
+    "MessageScrollerButton",
+    "useMessageScroller",
+    "ChatComposer",
+    "ChatProvider",
+    "useChatContext",
+    "createAiSdkChatTransport",
+    "ChatPart",
+    "ChatMessageView"
+  ],
+  "types": [
+    "MessageScrollerProps",
+    "MessageScrollerViewportProps",
+    "MessageScrollerItemProps",
+    "MessageScrollerButtonProps",
+    "ChatComposerProps",
+    "ChatComposerSubmitPayload",
+    "ChatContextValue",
+    "ChatMessage",
+    "ChatProviderProps",
+    "ChatStreamChunk",
+    "ChatTransport",
+    "ChatTransportRequest",
+    "ChatPartProps",
+    "ChatMessageViewProps",
+    "ChatRole",
+    "ChatMessageStatus",
+    "ChatFeedback",
+    "ChatAttachment",
+    "ChatMessageVersion",
+    "ChatSourceRef",
+    "ChatReasoningPart",
+    "ChatChainPart",
+    "ChatSourcesPart",
+    "ChatCitationPart",
+    "ChatToolPart",
+    "ChatTerminalPart",
+    "ChatPlanPart",
+    "ChatQueuePart",
+    "ChatSubagentPart",
+    "ChatSuggestionsPart",
+    "ChatConfirmationState",
+    "ChatConfirmationAction",
+    "ChatConfirmationPart",
+    "ChatCheckpointFile",
+    "ChatCheckpointPart",
+    "ChatContextPart",
+    "ChatTextPart",
+    "ChatMarkdownPart",
+    "ChatImagePart",
+    "ChatAttachmentPart",
+    "ChatMessagePart",
+    "ChatTranscriptMessage",
+    "ChatSendPayload",
+    "ChatExperienceStatus"
+  ],
+  "props": [
+    {
+      "name": "transport",
+      "type": "ChatTransport",
+      "description": {
+        "en": "ChatProvider transport returns an async stream of text deltas or typed message parts and receives an AbortSignal.",
+        "ru": "Транспорт ChatProvider возвращает асинхронный поток фрагментов текста или типизированных частей сообщения и получает AbortSignal."
+      }
+    },
+    {
+      "name": "messages",
+      "type": "readonly ChatMessage[]",
+      "description": {
+        "en": "Controlled transcript for ChatProvider.",
+        "ru": "Управляемая история сообщений ChatProvider."
+      }
+    },
+    {
+      "name": "defaultMessages",
+      "type": "readonly ChatMessage[]",
+      "default": "[]",
+      "description": {
+        "en": "Initial transcript when ChatProvider manages its own state.",
+        "ru": "Начальная история, когда ChatProvider сам управляет состоянием."
+      }
+    },
+    {
+      "name": "onMessagesChange",
+      "type": "(messages: ChatMessage[]) => void",
+      "description": {
+        "en": "Receives transcript updates, including streamed content.",
+        "ru": "Получает обновления истории, включая потоковые данные."
+      }
+    },
+    {
+      "name": "anchorOffset",
+      "type": "number",
+      "default": "16",
+      "description": {
+        "en": "Distance in pixels from a new user message to the top of MessageScrollerViewport.",
+        "ru": "Расстояние в пикселях от нового сообщения пользователя до верхнего края MessageScrollerViewport."
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "Stable message ID for MessageScrollerItem.",
+        "ru": "Стабильный идентификатор сообщения для MessageScrollerItem."
+      }
+    },
+    {
+      "name": "role",
+      "type": "MessageRole",
+      "description": {
+        "en": "MessageScrollerItem role. New user messages become scroll anchors.",
+        "ru": "Роль MessageScrollerItem. Новое сообщение пользователя становится точкой прокрутки."
+      }
+    },
+    {
+      "name": "scrollToLatestLabel",
+      "type": "string",
+      "default": "\"Jump to latest message\"",
+      "description": {
+        "en": "Accessible label for the MessageScroller jump button.",
+        "ru": "Доступное имя кнопки перехода к последнему сообщению."
+      }
+    },
+    {
+      "name": "webSearch",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Controlled value for the ChatComposer web-search toggle.",
+        "ru": "Управляемое значение переключателя веб-поиска ChatComposer."
+      }
+    },
+    {
+      "name": "deepResearch",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Controlled value for the ChatComposer deep-research toggle.",
+        "ru": "Управляемое значение переключателя глубокого исследования ChatComposer."
+      }
+    },
+    {
+      "name": "autoScroll",
+      "type": "boolean",
+      "description": {
+        "en": "autoScroll",
+        "ru": "autoScroll"
+      },
+      "default": "false"
+    },
+    {
+      "name": "alwaysVisible",
+      "type": "boolean",
+      "description": {
+        "en": "alwaysVisible",
+        "ru": "alwaysVisible"
+      },
+      "default": "false"
+    },
+    {
+      "name": "viewportProps",
+      "type": "Omit<MessageScrollerViewportProps, \"children\" | \"anchorOffset\">",
+      "description": {
+        "en": "viewportProps",
+        "ru": "viewportProps"
+      },
+      "allowedValues": [
+        "children",
+        "anchorOffset"
+      ]
+    },
+    {
+      "name": "defaultWebSearch",
+      "type": "boolean",
+      "description": {
+        "en": "defaultWebSearch",
+        "ru": "defaultWebSearch"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onWebSearchChange",
+      "type": "(enabled: boolean) => void",
+      "description": {
+        "en": "onWebSearchChange",
+        "ru": "onWebSearchChange"
+      }
+    },
+    {
+      "name": "webSearchLabel",
+      "type": "string",
+      "description": {
+        "en": "webSearchLabel",
+        "ru": "webSearchLabel"
+      },
+      "default": "\"Web search\""
+    },
+    {
+      "name": "defaultDeepResearch",
+      "type": "boolean",
+      "description": {
+        "en": "defaultDeepResearch",
+        "ru": "defaultDeepResearch"
+      },
+      "default": "false"
+    },
+    {
+      "name": "onDeepResearchChange",
+      "type": "(enabled: boolean) => void",
+      "description": {
+        "en": "onDeepResearchChange",
+        "ru": "onDeepResearchChange"
+      }
+    },
+    {
+      "name": "deepResearchLabel",
+      "type": "string",
+      "description": {
+        "en": "deepResearchLabel",
+        "ru": "deepResearchLabel"
+      },
+      "default": "\"Deep research\""
+    },
+    {
+      "name": "errorMessage",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "errorMessage",
+        "ru": "errorMessage"
+      }
+    },
+    {
+      "name": "onSubmit",
+      "type": "(payload: ChatComposerSubmitPayload) => void",
+      "description": {
+        "en": "onSubmit",
+        "ru": "onSubmit"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "part",
+      "type": "ChatMessagePart",
+      "description": {
+        "en": "part",
+        "ru": "part"
+      }
+    },
+    {
+      "name": "renderTool",
+      "type": "(tool: ChatToolPart) => ReactNode",
+      "description": {
+        "en": "renderTool",
+        "ru": "renderTool"
+      }
+    },
+    {
+      "name": "onSuggestion",
+      "type": "(text: string) => void",
+      "description": {
+        "en": "onSuggestion",
+        "ru": "onSuggestion"
+      }
+    },
+    {
+      "name": "onDecision",
+      "type": "(id: string, approved: boolean) => void",
+      "description": {
+        "en": "onDecision",
+        "ru": "onDecision"
+      }
+    },
+    {
+      "name": "onRestore",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onRestore",
+        "ru": "onRestore"
+      }
+    },
+    {
+      "name": "labels",
+      "type": "{\n    approve?: string;\n    reject?: string;\n    restore?: string;\n    files?: string;\n    reasoning?: string;\n    context?: string;\n  }",
+      "description": {
+        "en": "labels",
+        "ru": "labels"
+      }
+    },
+    {
+      "name": "message",
+      "type": "ChatMessage",
+      "description": {
+        "en": "message",
+        "ru": "message"
+      }
+    },
+    {
+      "name": "renderMessage",
+      "type": "(message: ChatMessage) => ReactNode",
+      "description": {
+        "en": "renderMessage",
+        "ru": "renderMessage"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "experienceStatus",
+      "values": [
+        "ready",
+        "submitted",
+        "streaming",
+        "error"
+      ]
+    },
+    {
+      "name": "messageStatus",
+      "values": [
+        "pending",
+        "streaming",
+        "complete",
+        "error",
+        "stopped"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "chain-of-thought",
+    "chat-provider",
+    "checkpoint",
+    "confirmation",
+    "context",
+    "disclosure",
+    "file-tree",
+    "inline-citation",
+    "message",
+    "plan",
+    "prompt-input",
+    "queue",
+    "reasoning",
+    "sources",
+    "stack-trace",
+    "subagent",
+    "suggestion",
+    "task",
+    "terminal",
+    "test-results",
+    "tool",
+    "transcript"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import {\n  Chat, ChatContent, ChatFooter, ChatComposer, ChatMessageView, ChatProvider,\n  MessageScroller, MessageScrollerItem, useChatContext, type ChatTransport,\n} from \"@dsnewline/ui\";\n\nexport function Example({ transport }: { transport: ChatTransport }) {\n  return <ChatProvider transport={transport}><Conversation /></ChatProvider>;\n}\n\nfunction Conversation() {\n  const { messages, send, status, stop } = useChatContext();\n  return (\n    <Chat style={{ height: 480 }}>\n      <ChatContent>\n        <MessageScroller>\n          {messages.map((message) => (\n            <MessageScrollerItem key={message.id} id={message.id} role={message.role}>\n              <ChatMessageView message={message} />\n            </MessageScrollerItem>\n          ))}\n        </MessageScroller>\n      </ChatContent>\n      <ChatFooter>\n        <ChatComposer onSubmit={send} status={status} onStop={stop} />\n      </ChatFooter>\n    </Chat>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-describedby, aria-hidden, aria-label.",
+      "ru": "Разметка содержит aria-describedby, aria-hidden, aria-label."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/chat",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/chat"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "name": "card",
+  "title": "Card",
+  "description": {
+    "en": "Cards + CardScroll — sizes, overlay/flip, arrows on hover.",
+    "ru": "Card + CardScroll — размеры, overlay/flip, стрелки на hover."
+  },
+  "category": "data-display",
+  "keywords": [
+    "размеры",
+    "стрелки",
+    "action",
+    "arrows",
+    "card",
+    "cards",
+    "content",
+    "data-display",
+    "description",
+    "face",
+    "flip",
+    "footer",
+    "header",
+    "hover",
+    "media",
+    "overlay",
+    "props",
+    "scroll",
+    "sizes",
+    "title"
+  ],
+  "exports": [
+    "Card",
+    "CardHeader",
+    "CardTitle",
+    "CardDescription",
+    "CardAction",
+    "CardMedia",
+    "CardOverlay",
+    "CardFace",
+    "CardContent",
+    "CardFooter"
+  ],
+  "types": [
+    "CardProps"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Card padding density",
+        "ru": "Плотность отступов Card"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "variant",
+      "type": "\"default\" | \"outline\" | \"soft\" | \"ghost\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Surface style",
+        "ru": "Стиль поверхности"
+      },
+      "allowedValues": [
+        "default",
+        "outline",
+        "soft",
+        "ghost"
+      ]
+    },
+    {
+      "name": "effect",
+      "type": "\"overlay\" | \"flip\"",
+      "description": {
+        "en": "Hover overlay or 3D flip",
+        "ru": "Оверлей или 3D-переворот на hover"
+      },
+      "allowedValues": [
+        "overlay",
+        "flip"
+      ]
+    },
+    {
+      "name": "hoverable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Hover lift",
+        "ru": "Подъём на hover"
+      }
+    },
+    {
+      "name": "CardScroll.size",
+      "type": "\"s\" | \"m\" | \"l\" | false",
+      "default": "\"s\"",
+      "description": {
+        "en": "s≈3/row, m≈2/row, l≈1/row",
+        "ru": "s≈3 в ряд, m≈2, l≈1"
+      },
+      "allowedValues": [
+        "s",
+        "m",
+        "l"
+      ]
+    },
+    {
+      "name": "CardScroll.showArrows",
+      "type": "boolean | \"always\"",
+      "default": "true",
+      "description": {
+        "en": "Arrows over content on hover",
+        "ru": "Стрелки поверх контента на hover"
+      },
+      "allowedValues": [
+        "always"
+      ]
+    },
+    {
+      "name": "CardScroll.padding",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Edge padding",
+        "ru": "Отступы по краям"
+      }
+    },
+    {
+      "name": "CardScroll.listAs",
+      "type": "\"ul\" | \"ol\" | \"div\"",
+      "default": "\"ul\"",
+      "description": {
+        "en": "Track element",
+        "ru": "Тег трека"
+      },
+      "allowedValues": [
+        "ul",
+        "ol",
+        "div"
+      ]
+    },
+    {
+      "name": "CardMedia / Overlay / Face",
+      "type": "slots",
+      "description": {
+        "en": "Media + hover layers",
+        "ru": "Медиа и hover-слои"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "outline",
+        "soft",
+        "ghost"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg",
+    "s",
+    "m",
+    "l"
+  ],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add card"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import {\n  Card,\n  CardScroll,\n  AspectRatio,\n  cardScrollRatios,\n  CardMedia,\n  CardOverlay,\n  CardFace,\n  CardHeader,\n  CardTitle,\n  CardDescription,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <CardScroll size=\"s\">\n      <Card effect=\"overlay\">\n        <CardMedia>\n          <AspectRatio ratio={cardScrollRatios.s}>\n            <img src=\"…\" alt=\"\" />\n          </AspectRatio>\n          <CardOverlay>\n            <CardTitle>Alpha</CardTitle>\n            <CardDescription>Hover me</CardDescription>\n          </CardOverlay>\n        </CardMedia>\n      </Card>\n    </CardScroll>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Semantic headings in CardTitle",
+      "ru": "Семантика заголовков в CardTitle"
+    },
+    {
+      "en": "CardScroll uses <ul> by default; change via listAs",
+      "ru": "CardScroll по умолчанию <ul>; меняется через listAs"
+    },
+    {
+      "en": "hoverable / flip / overlay — keyboard via focus-within",
+      "ru": "hoverable / flip / overlay — клавиатура через focus-within"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/card",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/card"
+  }
+}

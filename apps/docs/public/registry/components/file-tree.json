@@ -1,0 +1,64 @@
+{
+  "name": "file-tree",
+  "title": "File Tree",
+  "description": {
+    "en": "File Tree is exported from @dsnewline/ui.",
+    "ru": "File Tree экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "dsnewline",
+    "exported",
+    "file",
+    "file-tree",
+    "folder",
+    "tree"
+  ],
+  "exports": [
+    "FileTree",
+    "FileTreeFolder",
+    "FileTreeFile"
+  ],
+  "types": [],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { FileTree } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <FileTree />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-controls, aria-describedby, aria-expanded, aria-hidden, aria-label, aria-multiselectable, aria-selected.",
+      "ru": "Разметка содержит aria-controls, aria-describedby, aria-expanded, aria-hidden, aria-label, aria-multiselectable, aria-selected."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/file-tree",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/file-tree"
+  }
+}

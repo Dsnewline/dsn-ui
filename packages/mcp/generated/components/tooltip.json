@@ -1,0 +1,335 @@
+{
+  "name": "tooltip",
+  "title": "Tooltip",
+  "description": {
+    "en": "Hover/focus hints — arrow, rich, shortcuts, status, follow-cursor, truncated.",
+    "ru": "Подсказки — стрелка, rich, шорткаты, статус, follow-cursor, truncated."
+  },
+  "category": "overlay",
+  "keywords": [
+    "подсказки",
+    "статус",
+    "стрелка",
+    "шорткаты",
+    "animation",
+    "arrow",
+    "content",
+    "focus",
+    "follow-cursor",
+    "hints",
+    "hover",
+    "overlay",
+    "props",
+    "provider",
+    "rich",
+    "shortcut",
+    "shortcuts",
+    "size",
+    "status",
+    "tooltip",
+    "trigger",
+    "truncated",
+    "variant"
+  ],
+  "exports": [
+    "Tooltip",
+    "TooltipTrigger",
+    "TooltipContent",
+    "TooltipProvider",
+    "TooltipShortcut",
+    "TruncatedTooltip"
+  ],
+  "types": [
+    "TooltipProps",
+    "TooltipProviderProps",
+    "TooltipTriggerProps",
+    "TooltipContentProps",
+    "TooltipShortcutProps",
+    "TruncatedTooltipProps",
+    "TooltipVariant",
+    "TooltipSize",
+    "TooltipAnimation",
+    "TooltipStatus"
+  ],
+  "props": [
+    {
+      "name": "delayDuration",
+      "type": "number",
+      "default": "Provider 200",
+      "description": {
+        "en": "Open delay (ms)",
+        "ru": "Задержка появления (мс)"
+      }
+    },
+    {
+      "name": "closeDelay",
+      "type": "number",
+      "default": "0",
+      "description": {
+        "en": "Close delay (ms)",
+        "ru": "Задержка закрытия (мс)"
+      }
+    },
+    {
+      "name": "followCursor",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Follow pointer",
+        "ru": "Следовать за курсором"
+      }
+    },
+    {
+      "name": "side",
+      "type": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+      "default": "\"top\"",
+      "description": {
+        "en": "Preferred side",
+        "ru": "Сторона"
+      },
+      "allowedValues": [
+        "top",
+        "right",
+        "bottom",
+        "left"
+      ]
+    },
+    {
+      "name": "align",
+      "type": "\"start\" | \"center\" | \"end\"",
+      "default": "\"center\"",
+      "description": {
+        "en": "Alignment",
+        "ru": "Выравнивание"
+      },
+      "allowedValues": [
+        "start",
+        "center",
+        "end"
+      ]
+    },
+    {
+      "name": "sideOffset",
+      "type": "number",
+      "default": "8",
+      "description": {
+        "en": "Distance from trigger",
+        "ru": "Отступ от элемента"
+      }
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Content size",
+        "ru": "Размер"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ]
+    },
+    {
+      "name": "variant",
+      "type": "\"default\" | \"inverted\" | \"glass\" | \"outline\"",
+      "default": "\"default\"",
+      "description": {
+        "en": "Visual style",
+        "ru": "Визуальный стиль"
+      },
+      "allowedValues": [
+        "default",
+        "inverted",
+        "glass",
+        "outline"
+      ]
+    },
+    {
+      "name": "animation",
+      "type": "\"fade\" | \"scale\" | \"slide\" | \"spring\" | \"none\"",
+      "default": "\"scale\"",
+      "description": {
+        "en": "Enter animation",
+        "ru": "Анимация появления"
+      },
+      "allowedValues": [
+        "fade",
+        "scale",
+        "slide",
+        "spring",
+        "none"
+      ]
+    },
+    {
+      "name": "showArrow",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Show arrow",
+        "ru": "Стрелочка"
+      }
+    },
+    {
+      "name": "maxWidth",
+      "type": "number | string",
+      "default": "240",
+      "description": {
+        "en": "Max width",
+        "ru": "Макс. ширина"
+      }
+    },
+    {
+      "name": "status",
+      "type": "\"success\" | \"warning\" | \"error\" | \"info\"",
+      "description": {
+        "en": "Status accent",
+        "ru": "Статусный акцент"
+      },
+      "allowedValues": [
+        "success",
+        "warning",
+        "error",
+        "info"
+      ]
+    },
+    {
+      "name": "title / description / icon / shortcut",
+      "type": "ReactNode",
+      "description": {
+        "en": "Rich content slots",
+        "ru": "Слоты rich-контента"
+      }
+    },
+    {
+      "name": "TruncatedTooltip",
+      "type": "component",
+      "description": {
+        "en": "Opens only when text overflows",
+        "ru": "Только при обрезанном тексте"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "content",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "content",
+        "ru": "content"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "contentProps",
+      "type": "TooltipContentProps",
+      "description": {
+        "en": "contentProps",
+        "ru": "contentProps"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "animation",
+      "values": [
+        "fade",
+        "scale",
+        "slide",
+        "spring",
+        "none"
+      ]
+    },
+    {
+      "name": "status",
+      "values": [
+        "success",
+        "warning",
+        "error",
+        "info"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "inverted",
+        "glass",
+        "outline"
+      ]
+    }
+  ],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [],
+  "animations": [
+    {
+      "en": "animation prop on TooltipContent",
+      "ru": "animation на TooltipContent"
+    },
+    {
+      "en": "prefers-reduced-motion disables motion",
+      "ru": "prefers-reduced-motion отключает анимацию"
+    }
+  ],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-tooltip"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add tooltip"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Button, Tooltip, TooltipContent, TooltipTrigger } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Tooltip>\n      <TooltipTrigger asChild>\n        <Button variant=\"outline\">Hover</Button>\n      </TooltipTrigger>\n      <TooltipContent showArrow side=\"top\">\n        Hint\n      </TooltipContent>\n    </Tooltip>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix handles focus trap / escape",
+      "ru": "Radix: focus trap и Escape"
+    },
+    {
+      "en": "Works on focus and hover",
+      "ru": "Работает на focus и hover"
+    },
+    {
+      "en": "Wrap disabled controls in a focusable span",
+      "ru": "Disabled — оберни в focusable span"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/tooltip",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/tooltip"
+  }
+}

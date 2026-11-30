@@ -1,0 +1,166 @@
+/* Sources-specific rules. They are appended to styles.css. Use tokens only. */
+
+[data-slot="sources-list"] {
+  gap: 0.25rem;
+}
+
+[data-slot="source-item"] {
+  list-style: none;
+}
+
+[data-slot="source"] {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+[data-slot="source"]:hover {
+  background: transparent;
+}
+
+[data-slot="source-favicon"] {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--radius-md, 0.375rem);
+  object-fit: cover;
+}
+
+[data-slot="source-domain"] {
+  flex: none;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+[data-slot="source-title"] {
+  display: inline;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--foreground);
+  font-size: 0.8125rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="source-title"]:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+[data-slot="source"] svg {
+  flex: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+[data-slot="source-description"] {
+  display: none;
+}
+
+[data-slot="sources-citation"] {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted-foreground);
+  font: inherit;
+  line-height: inherit;
+  vertical-align: baseline;
+  cursor: pointer;
+}
+
+[data-slot="sources-citation"]:hover,
+[data-slot="sources-citation"]:focus-visible {
+  color: var(--foreground);
+  outline: none;
+}
+
+[data-slot="sources-citation-index"] {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+[data-slot="sources-preview"] {
+  width: auto !important;
+  min-width: unset !important;
+  max-width: 16rem;
+  padding: 0.5rem 0.625rem;
+}
+
+[data-slot="sources-preview-body"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+[data-slot="sources-preview-head"] {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-width: 0;
+}
+
+[data-slot="sources-preview-domain"] {
+  overflow: hidden;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="sources-preview-title"] {
+  display: block;
+  overflow: hidden;
+  color: var(--foreground);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="sources-preview-snippet"] {
+  display: block;
+  overflow: hidden;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-slot="sources-more"] {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted-foreground);
+  font: inherit;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+[data-slot="sources-more"]:hover {
+  color: var(--foreground);
+}
+
+[data-slot="sources-more"]:focus-visible {
+  outline: 2px solid var(--border);
+  outline-offset: 2px;
+}

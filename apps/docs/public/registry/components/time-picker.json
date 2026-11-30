@@ -1,0 +1,207 @@
+{
+  "name": "time-picker",
+  "title": "Time Picker",
+  "description": {
+    "en": "Hours and minutes selects.",
+    "ru": "Выбор часов и минут."
+  },
+  "category": "general",
+  "keywords": [
+    "выбор",
+    "минут",
+    "часов",
+    "hours",
+    "minutes",
+    "picker",
+    "props",
+    "selects",
+    "time",
+    "time-picker"
+  ],
+  "exports": [
+    "TimePicker"
+  ],
+  "types": [
+    "TimePickerProps"
+  ],
+  "props": [
+    {
+      "name": "minuteStep",
+      "type": "number",
+      "default": "1",
+      "description": {
+        "en": "Minute step",
+        "ru": "Шаг минут"
+      }
+    },
+    {
+      "name": "hourStep / secondStep",
+      "type": "number",
+      "default": "1",
+      "description": {
+        "en": "Steps for the hour and second columns.",
+        "ru": "Шаг для столбцов часов и секунд."
+      }
+    },
+    {
+      "name": "showSeconds",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Show seconds and return HH:mm:ss values.",
+        "ru": "Показывать секунды и возвращать значения HH:mm:ss."
+      }
+    },
+    {
+      "name": "use24Hour",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Display 24-hour time or separate AM and PM controls. Values use HH:mm in both modes.",
+        "ru": "Показывает 24-часовое время или отдельный выбор AM/PM. Значения сохраняются в формате HH:mm в обоих режимах."
+      }
+    },
+    {
+      "name": "hoursLabel / minutesLabel / secondsLabel / periodLabel",
+      "type": "string",
+      "default": "\"Hours\"",
+      "description": {
+        "en": "Accessible labels for the time controls.",
+        "ru": "Доступные названия для элементов выбора времени."
+      }
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "description": {
+        "en": "value",
+        "ru": "value"
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      },
+      "default": "\"00:00\""
+    },
+    {
+      "name": "onValueChange",
+      "type": "(value: string) => void",
+      "description": {
+        "en": "onValueChange",
+        "ru": "onValueChange"
+      }
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "locked",
+      "type": "boolean",
+      "description": {
+        "en": "locked",
+        "ru": "locked"
+      },
+      "default": "false"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "\"md\""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    },
+    {
+      "name": "locked",
+      "description": {
+        "en": "locked",
+        "ru": "locked"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [
+    "select",
+    "time"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add time-picker"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { TimePicker } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <TimePicker defaultValue=\"09:30\" minuteStep={5} />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Each time segment has its own accessible label and supports Select keyboard navigation.",
+      "ru": "У каждого сегмента есть доступное название и поддержка клавиатурной навигации Select."
+    }
+  ],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/time-picker",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/time-picker"
+  }
+}

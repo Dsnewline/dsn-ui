@@ -1,0 +1,337 @@
+{
+  "name": "date-picker",
+  "title": "Date Picker",
+  "description": {
+    "en": "Single dates and date ranges in a popover or inline calendar.",
+    "ru": "Выбор даты и диапазона в popover или календаре на странице."
+  },
+  "category": "general",
+  "keywords": [
+    "выбор",
+    "даты",
+    "диапазона",
+    "или",
+    "календаре",
+    "странице",
+    "calendar",
+    "date",
+    "date-picker",
+    "dates",
+    "inline",
+    "multi",
+    "parse",
+    "picker",
+    "popover",
+    "props",
+    "range",
+    "ranges",
+    "single",
+    "value"
+  ],
+  "exports": [
+    "DatePicker",
+    "DateRangePicker",
+    "MultiDatePicker",
+    "parseDatePickerValue"
+  ],
+  "types": [
+    "DatePickerProps",
+    "DatePickerRange",
+    "DateRangePickerProps",
+    "MultiDatePickerProps"
+  ],
+  "props": [
+    {
+      "name": "trigger",
+      "type": "input | button",
+      "default": "\"input\"",
+      "description": {
+        "en": "Trigger look",
+        "ru": "Внешний вид триггера"
+      }
+    },
+    {
+      "name": "presentation",
+      "type": "popover | inline",
+      "default": "\"popover\"",
+      "description": {
+        "en": "Display the calendar in a popover or directly in the layout.",
+        "ru": "Показывать календарь в popover или прямо на странице."
+      }
+    },
+    {
+      "name": "formatString",
+      "type": "string",
+      "default": "\"PPP\"",
+      "description": {
+        "en": "date-fns format",
+        "ru": "Формат date-fns"
+      }
+    },
+    {
+      "name": "value / onChange",
+      "type": "Date | null / (date?: Date) => void",
+      "description": {
+        "en": "Controlled date. Pass null for a controlled empty value.",
+        "ru": "Управляемая дата. Передайте null для пустого значения."
+      }
+    },
+    {
+      "name": "editable",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Allow typed dates to be applied on blur or Enter.",
+        "ru": "Применять дату из поля при потере фокуса или нажатии Enter."
+      }
+    },
+    {
+      "name": "readOnly",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Prevent typing and calendar selection.",
+        "ru": "Запретить ввод и выбор даты."
+      }
+    },
+    {
+      "name": "minDate / maxDate",
+      "type": "Date",
+      "description": {
+        "en": "Inclusive date limits for input and calendar selection.",
+        "ru": "Допустимые границы даты для ввода и выбора в календаре."
+      }
+    },
+    {
+      "name": "calendarProps",
+      "type": "Pick<CalendarProps, …>",
+      "description": {
+        "en": "Pass calendar options. Locale and time zone also apply to manual input.",
+        "ru": "Передать настройки календаря. Локаль и часовой пояс также применяются к ручному вводу."
+      }
+    },
+    {
+      "name": "DateRangePicker.value / onChange",
+      "type": "DatePickerRange | null / (range?: DatePickerRange) => void",
+      "description": {
+        "en": "A range with from and to dates. Intermediate selection can have an undefined to date.",
+        "ru": "Диапазон из дат from и to. До завершения выбора поле to может быть undefined."
+      }
+    },
+    {
+      "name": "DateRangePicker.calendarProps.min / max",
+      "type": "number",
+      "description": {
+        "en": "Minimum and maximum nights between range endpoints.",
+        "ru": "Минимальное и максимальное число ночей между границами диапазона."
+      }
+    },
+    {
+      "name": "DateRangePicker.closeOnSelect",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Close the popover when both ends of the range are selected.",
+        "ru": "Закрыть popover после выбора обеих границ диапазона."
+      }
+    },
+    {
+      "name": "MultiDatePicker.value / onChange",
+      "type": "Date[] / (dates: Date[]) => void",
+      "description": {
+        "en": "Selected independent dates.",
+        "ru": "Выбранные отдельные даты."
+      }
+    },
+    {
+      "name": "MultiDatePicker.dimBackground",
+      "type": "boolean",
+      "default": "false",
+      "description": {
+        "en": "Dim the background while the calendar is open.",
+        "ru": "Затемнить фон при открытом календаре."
+      }
+    },
+    {
+      "name": "MultiDatePicker.editable",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Enter successive dates inside the calendar.",
+        "ru": "Вводить даты по одной прямо внутри календаря."
+      }
+    },
+    {
+      "name": "defaultValue",
+      "type": "Date",
+      "description": {
+        "en": "defaultValue",
+        "ru": "defaultValue"
+      },
+      "default": "[]"
+    },
+    {
+      "name": "onInputChange",
+      "type": "(text: string) => void",
+      "description": {
+        "en": "onInputChange",
+        "ru": "onInputChange"
+      }
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": {
+        "en": "placeholder",
+        "ru": "placeholder"
+      },
+      "default": "\"Pick dates\""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      },
+      "default": "false"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\"",
+      "description": {
+        "en": "size",
+        "ru": "size"
+      },
+      "allowedValues": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "\"md\""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": {
+        "en": "id",
+        "ru": "id"
+      }
+    },
+    {
+      "name": "align",
+      "type": "React.ComponentProps<typeof PopoverContent>[\"align\"]",
+      "description": {
+        "en": "align",
+        "ru": "align"
+      },
+      "allowedValues": [
+        "align"
+      ],
+      "default": "\"start\""
+    },
+    {
+      "name": "dateInputLabel",
+      "type": "string",
+      "description": {
+        "en": "dateInputLabel",
+        "ru": "dateInputLabel"
+      },
+      "default": "\"Date to add\""
+    },
+    {
+      "name": "addLabel",
+      "type": "string",
+      "description": {
+        "en": "addLabel",
+        "ru": "addLabel"
+      },
+      "default": "\"Add\""
+    },
+    {
+      "name": "doneLabel",
+      "type": "string",
+      "description": {
+        "en": "doneLabel",
+        "ru": "doneLabel"
+      },
+      "default": "\"Done\""
+    },
+    {
+      "name": "invalidDateLabel",
+      "type": "string",
+      "description": {
+        "en": "invalidDateLabel",
+        "ru": "invalidDateLabel"
+      },
+      "default": "\"Enter an available date.\""
+    }
+  ],
+  "variants": [],
+  "sizes": [
+    "sm",
+    "md",
+    "lg"
+  ],
+  "states": [
+    {
+      "name": "disabled",
+      "description": {
+        "en": "disabled",
+        "ru": "disabled"
+      }
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "date-fns",
+    "date-fns/locale",
+    "react-day-picker"
+  ],
+  "registryDependencies": [
+    "button",
+    "calendar",
+    "input",
+    "popover"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add date-picker"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { DatePicker } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <DatePicker />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Popover dialog semantics",
+      "ru": "Семантика popover"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/date-picker",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/date-picker"
+  }
+}

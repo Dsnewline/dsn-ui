@@ -1,0 +1,53 @@
+{
+  "name": "checkpoint",
+  "title": "Checkpoint",
+  "description": {
+    "en": "Checkpoint is exported from @dsnewline/ui.",
+    "ru": "Checkpoint экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "checkpoint",
+    "dsnewline",
+    "exported"
+  ],
+  "exports": [
+    "Checkpoint"
+  ],
+  "types": [],
+  "props": [],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Checkpoint } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Checkpoint />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": false,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/checkpoint",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/checkpoint"
+  }
+}

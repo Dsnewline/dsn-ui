@@ -1,0 +1,408 @@
+{
+  "name": "queue",
+  "title": "Queue",
+  "description": {
+    "en": "Queue is exported from @dsnewline/ui.",
+    "ru": "Queue экспортируется из @dsnewline/ui."
+  },
+  "category": "ai",
+  "keywords": [
+    "экспортируется",
+    "action",
+    "attachment",
+    "attachments",
+    "create",
+    "data",
+    "dsnewline",
+    "empty",
+    "exported",
+    "handle",
+    "item",
+    "labels",
+    "priority",
+    "props",
+    "queue",
+    "section",
+    "status",
+    "submit"
+  ],
+  "exports": [
+    "Queue",
+    "QueueItem",
+    "QueueSection",
+    "QueueAttachments",
+    "QueueEmpty",
+    "createQueueItem",
+    "queueItemFromSubmit"
+  ],
+  "types": [
+    "QueueItemData",
+    "QueueItemStatus",
+    "QueueItemPriority",
+    "QueueAttachment",
+    "QueueProps",
+    "QueueItemProps",
+    "QueueHandle",
+    "QueueSectionProps",
+    "QueueActionLabels"
+  ],
+  "props": [
+    {
+      "name": "items",
+      "type": "QueueItemData[]",
+      "description": {
+        "en": "items",
+        "ru": "items"
+      }
+    },
+    {
+      "name": "defaultItems",
+      "type": "QueueItemData[]",
+      "description": {
+        "en": "defaultItems",
+        "ru": "defaultItems"
+      },
+      "default": "[]"
+    },
+    {
+      "name": "onItemsChange",
+      "type": "(items: QueueItemData[]) => void",
+      "description": {
+        "en": "onItemsChange",
+        "ru": "onItemsChange"
+      }
+    },
+    {
+      "name": "onAdd",
+      "type": "(item: QueueItemData) => void",
+      "description": {
+        "en": "onAdd",
+        "ru": "onAdd"
+      }
+    },
+    {
+      "name": "onRemove",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onRemove",
+        "ru": "onRemove"
+      }
+    },
+    {
+      "name": "onEdit",
+      "type": "(id: string, content: string) => void",
+      "description": {
+        "en": "onEdit",
+        "ru": "onEdit"
+      }
+    },
+    {
+      "name": "onReorder",
+      "type": "(items: QueueItemData[]) => void",
+      "description": {
+        "en": "onReorder",
+        "ru": "onReorder"
+      }
+    },
+    {
+      "name": "onPause",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onPause",
+        "ru": "onPause"
+      }
+    },
+    {
+      "name": "onResume",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onResume",
+        "ru": "onResume"
+      }
+    },
+    {
+      "name": "onCancel",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onCancel",
+        "ru": "onCancel"
+      }
+    },
+    {
+      "name": "onRetry",
+      "type": "(id: string) => void",
+      "description": {
+        "en": "onRetry",
+        "ru": "onRetry"
+      }
+    },
+    {
+      "name": "title",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "title",
+        "ru": "title"
+      }
+    },
+    {
+      "name": "emptyLabel",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "emptyLabel",
+        "ru": "emptyLabel"
+      },
+      "default": "\"Queue is empty\""
+    },
+    {
+      "name": "addPlaceholder",
+      "type": "string",
+      "description": {
+        "en": "addPlaceholder",
+        "ru": "addPlaceholder"
+      },
+      "default": "\"Add to queue…\""
+    },
+    {
+      "name": "reorderable",
+      "type": "boolean",
+      "description": {
+        "en": "reorderable",
+        "ru": "reorderable"
+      },
+      "default": "true"
+    },
+    {
+      "name": "editable",
+      "type": "boolean",
+      "description": {
+        "en": "editable",
+        "ru": "editable"
+      },
+      "default": "true"
+    },
+    {
+      "name": "showAdd",
+      "type": "boolean",
+      "description": {
+        "en": "showAdd",
+        "ru": "showAdd"
+      },
+      "default": "true"
+    },
+    {
+      "name": "maxHeight",
+      "type": "number | string",
+      "description": {
+        "en": "maxHeight",
+        "ru": "maxHeight"
+      },
+      "default": "280"
+    },
+    {
+      "name": "labels",
+      "type": "QueueActionLabels",
+      "description": {
+        "en": "Accessible labels for icon-only actions and drag handles.",
+        "ru": "Accessible labels for icon-only actions and drag handles."
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    },
+    {
+      "name": "item",
+      "type": "QueueItemData",
+      "description": {
+        "en": "item",
+        "ru": "item"
+      }
+    },
+    {
+      "name": "content",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "content",
+        "ru": "content"
+      }
+    },
+    {
+      "name": "status",
+      "type": "QueueItemStatus",
+      "description": {
+        "en": "status",
+        "ru": "status"
+      }
+    },
+    {
+      "name": "priority",
+      "type": "QueueItemPriority",
+      "description": {
+        "en": "priority",
+        "ru": "priority"
+      }
+    },
+    {
+      "name": "attachments",
+      "type": "QueueAttachment[]",
+      "description": {
+        "en": "attachments",
+        "ru": "attachments"
+      }
+    },
+    {
+      "name": "detail",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "detail",
+        "ru": "detail"
+      }
+    },
+    {
+      "name": "dragHandle",
+      "type": "boolean",
+      "description": {
+        "en": "dragHandle",
+        "ru": "dragHandle"
+      }
+    },
+    {
+      "name": "sortable",
+      "type": "boolean",
+      "description": {
+        "en": "sortable",
+        "ru": "sortable"
+      }
+    },
+    {
+      "name": "editing",
+      "type": "boolean",
+      "description": {
+        "en": "editing",
+        "ru": "editing"
+      }
+    },
+    {
+      "name": "onEditStart",
+      "type": "() => void",
+      "description": {
+        "en": "onEditStart",
+        "ru": "onEditStart"
+      }
+    },
+    {
+      "name": "onEditCommit",
+      "type": "(content: string) => void",
+      "description": {
+        "en": "onEditCommit",
+        "ru": "onEditCommit"
+      }
+    },
+    {
+      "name": "onEditCancel",
+      "type": "() => void",
+      "description": {
+        "en": "onEditCancel",
+        "ru": "onEditCancel"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    },
+    {
+      "name": "style",
+      "type": "React.CSSProperties",
+      "description": {
+        "en": "style",
+        "ru": "style"
+      }
+    },
+    {
+      "name": "count",
+      "type": "number",
+      "description": {
+        "en": "count",
+        "ru": "count"
+      }
+    },
+    {
+      "name": "dragListeners",
+      "type": "React.HTMLAttributes<HTMLButtonElement>",
+      "description": {
+        "en": "dragListeners",
+        "ru": "dragListeners"
+      }
+    },
+    {
+      "name": "dragAttributes",
+      "type": "React.HTMLAttributes<HTMLButtonElement>",
+      "description": {
+        "en": "dragAttributes",
+        "ru": "dragAttributes"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "itemStatus",
+      "values": [
+        "pending",
+        "running",
+        "paused",
+        "completed",
+        "cancelled",
+        "error"
+      ]
+    }
+  ],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities",
+    "@dsnewline/icons",
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Queue } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Queue items={[]} />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Markup includes aria-hidden, aria-label.",
+      "ru": "Разметка содержит aria-hidden, aria-label."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/ai-elements/queue",
+    "ru": "https://ui.dsnewline.ru/ru/docs/ai-elements/queue"
+  }
+}

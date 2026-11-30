@@ -1,0 +1,108 @@
+{
+  "name": "toggle-group",
+  "title": "Toggle Group",
+  "description": {
+    "en": "Grouped toggles (single or multiple).",
+    "ru": "Группа тогглов (single/multiple)."
+  },
+  "category": "general",
+  "keywords": [
+    "группа",
+    "тогглов",
+    "group",
+    "grouped",
+    "item",
+    "multiple",
+    "props",
+    "single",
+    "toggle",
+    "toggle-group",
+    "toggles"
+  ],
+  "exports": [
+    "ToggleGroup",
+    "ToggleGroupItem"
+  ],
+  "types": [
+    "ToggleGroupProps",
+    "ToggleGroupItemProps"
+  ],
+  "props": [
+    {
+      "name": "type",
+      "type": "single | multiple",
+      "description": {
+        "en": "Selection model",
+        "ru": "Модель выбора"
+      }
+    },
+    {
+      "name": "variant / size",
+      "type": "outline | default / sm|md|lg",
+      "default": "\"default\"",
+      "description": {
+        "en": "Shared look",
+        "ru": "Общий вид"
+      }
+    },
+    {
+      "name": "allowEmpty",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Permit clearing the last selection.",
+        "ru": "Разрешить снять последний выбранный элемент."
+      }
+    },
+    {
+      "name": "minSelected / maxSelected",
+      "type": "number",
+      "default": "0",
+      "description": {
+        "en": "Bound the number of selected items in multiple mode.",
+        "ru": "Ограничить число выбранных элементов в режиме multiple."
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-toggle-group"
+  ],
+  "registryDependencies": [
+    "toggle"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add toggle-group"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { ToggleGroup, ToggleGroupItem } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <ToggleGroup type=\"multiple\">\n      <ToggleGroupItem value=\"a\">A</ToggleGroupItem>\n      <ToggleGroupItem value=\"b\">B</ToggleGroupItem>\n    </ToggleGroup>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/toggle-group",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/toggle-group"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "@dsnewline/typescript-config/react-library.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [".storybook/**/*", "stories/**/*"]
+}

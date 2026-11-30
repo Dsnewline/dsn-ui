@@ -1,0 +1,157 @@
+{
+  "name": "slider",
+  "title": "Slider",
+  "description": {
+    "en": "Single, range, or multi-thumb slider with sizes, steps, and vertical orientation.",
+    "ru": "Один бегунок, диапазон или несколько — размеры, шаг и вертикаль."
+  },
+  "category": "general",
+  "keywords": [
+    "бегунок",
+    "вертикаль",
+    "диапазон",
+    "или",
+    "несколько",
+    "один",
+    "размеры",
+    "шаг",
+    "multi-thumb",
+    "orientation",
+    "props",
+    "range",
+    "single",
+    "sizes",
+    "slider",
+    "steps",
+    "vertical"
+  ],
+  "exports": [
+    "Slider"
+  ],
+  "types": [
+    "SliderProps"
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "sm | md | lg",
+      "default": "\"md\"",
+      "description": {
+        "en": "Thumb/track size",
+        "ru": "Размер бегунка и трека"
+      }
+    },
+    {
+      "name": "value / defaultValue",
+      "type": "number[]",
+      "description": {
+        "en": "1+ thumbs (range when length ≥ 2)",
+        "ru": "1+ бегунков (range при length ≥ 2)"
+      }
+    },
+    {
+      "name": "min / max / step",
+      "type": "number",
+      "default": "0 / 100 / 1",
+      "description": {
+        "en": "Bounds and increment",
+        "ru": "Границы и шаг"
+      }
+    },
+    {
+      "name": "minStepsBetweenThumbs",
+      "type": "number",
+      "description": {
+        "en": "Gap between thumbs in steps",
+        "ru": "Мин. зазор между бегунками в шагах"
+      }
+    },
+    {
+      "name": "orientation",
+      "type": "horizontal | vertical",
+      "default": "\"horizontal\"",
+      "description": {
+        "en": "Axis",
+        "ru": "Ось"
+      }
+    },
+    {
+      "name": "inverted / disabled",
+      "type": "boolean",
+      "description": {
+        "en": "Invert fill / disable",
+        "ru": "Инверсия / disabled"
+      }
+    },
+    {
+      "name": "onValueChange / onValueCommit",
+      "type": "(value: number[]) => void",
+      "description": {
+        "en": "Live and commit callbacks",
+        "ru": "Живой и commit-колбэки"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [
+    {
+      "name": "states",
+      "description": {
+        "en": "disabled and inverted.",
+        "ru": "disabled и inverted."
+      }
+    },
+    {
+      "name": "disabled"
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-slider"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add slider"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Slider } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Slider defaultValue={[40]} max={100} step={1} />;\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Radix Slider: keyboard arrows, Home/End, PageUp/PageDown",
+      "ru": "Radix Slider: стрелки, Home/End, PageUp/PageDown"
+    },
+    {
+      "en": "Set aria-label (or Label) when no visible name",
+      "ru": "Задайте aria-label (или Label), если нет видимого имени"
+    },
+    {
+      "en": "Keyboard focus via --ring",
+      "ru": "Фокус клавиатуры через --ring"
+    },
+    {
+      "en": "disabled lowers opacity and blocks pointer",
+      "ru": "disabled снижает opacity и блокирует клик"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/slider",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/slider"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "name": "toast",
+  "title": "Toast",
+  "description": {
+    "en": "Notification system: types, positions, sizes, variants, animations and blocking overlay.",
+    "ru": "Система уведомлений: типы, позиции, размеры, варианты, анимации и блокирующий оверлей."
+  },
+  "category": "feedback",
+  "keywords": [
+    "анимации",
+    "блокирующий",
+    "варианты",
+    "оверлей",
+    "позиции",
+    "размеры",
+    "система",
+    "типы",
+    "уведомлений",
+    "animation",
+    "animations",
+    "blocking",
+    "dsn",
+    "feedback",
+    "kind",
+    "loading",
+    "notification",
+    "options",
+    "overlay",
+    "position",
+    "positions",
+    "props",
+    "provider",
+    "size",
+    "sizes",
+    "status",
+    "system",
+    "toast",
+    "toaster",
+    "types",
+    "use",
+    "variant",
+    "variants"
+  ],
+  "exports": [
+    "Toaster",
+    "toast",
+    "blockingToast",
+    "BlockingLoadingProvider",
+    "LoadingOverlay",
+    "useBlockingLoading"
+  ],
+  "types": [
+    "ToasterProps",
+    "DsnToastOptions",
+    "ToastPosition",
+    "ToastSize",
+    "ToastVariant",
+    "ToastStatus",
+    "ToastAnimation",
+    "ToastKind",
+    "LoadingOverlayProps"
+  ],
+  "props": [
+    {
+      "name": "toast.*",
+      "type": "success | error | warning | info | loading | promise | …",
+      "description": {
+        "en": "Typed helpers",
+        "ru": "Типизированные хелперы"
+      }
+    },
+    {
+      "name": "position",
+      "type": "9 positions incl. center-*",
+      "default": "\"bottom-right\"",
+      "description": {
+        "en": "Per-toast or Toaster default",
+        "ru": "На toast или глобально"
+      }
+    },
+    {
+      "name": "size",
+      "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"full\"",
+      "default": "\"md\"",
+      "description": {
+        "en": "Density",
+        "ru": "Плотность"
+      },
+      "allowedValues": [
+        "xs",
+        "sm",
+        "md",
+        "lg",
+        "xl",
+        "full"
+      ]
+    },
+    {
+      "name": "variant",
+      "type": "default | solid | soft | outline | glass | … | ios",
+      "default": "\"default\"",
+      "description": {
+        "en": "Look",
+        "ru": "Внешний вид"
+      }
+    },
+    {
+      "name": "animation / enterAnimation",
+      "type": "fade | slide | scale | pop | spring | …",
+      "default": "\"slide\"",
+      "description": {
+        "en": "Motion",
+        "ru": "Анимация"
+      }
+    },
+    {
+      "name": "Toaster.offset / gap / zIndex / safeArea",
+      "type": "number | boolean",
+      "default": "16",
+      "description": {
+        "en": "Global layout",
+        "ru": "Глобальная раскладка"
+      }
+    },
+    {
+      "name": "blockingToast.open / update / success / error",
+      "type": "imperative API",
+      "default": "false",
+      "description": {
+        "en": "Blocking overlay",
+        "ru": "Блокирующий оверлей"
+      }
+    },
+    {
+      "name": "mobileOffset",
+      "type": "number | string",
+      "description": {
+        "en": "mobileOffset",
+        "ru": "mobileOffset"
+      }
+    },
+    {
+      "name": "container",
+      "type": "HTMLElement | null",
+      "description": {
+        "en": "container",
+        "ru": "container"
+      }
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "description": {
+        "en": "className",
+        "ru": "className"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": "animation",
+      "values": [
+        "fade",
+        "slide",
+        "scale",
+        "pop",
+        "spring",
+        "bounce",
+        "blur",
+        "flip",
+        "elastic",
+        "expand",
+        "collapse",
+        "none"
+      ]
+    },
+    {
+      "name": "status",
+      "values": [
+        "default",
+        "success",
+        "error",
+        "warning",
+        "info",
+        "loading"
+      ]
+    },
+    {
+      "name": "variant",
+      "values": [
+        "default",
+        "solid",
+        "soft",
+        "outline",
+        "glass",
+        "elevated",
+        "minimal",
+        "compact",
+        "gradient",
+        "monochrome",
+        "inverted",
+        "ios"
+      ]
+    }
+  ],
+  "sizes": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "full"
+  ],
+  "states": [
+    {
+      "name": "open"
+    }
+  ],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/icons",
+    "@dsnewline/utils",
+    "sonner"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "button",
+    "dialog"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add toast"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Button, toast, blockingToast } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Button onClick={() => toast.success(\"Saved\")}>Toast</Button>\n      <Button onClick={() => blockingToast.open({ title: \"Syncing…\" })}>Block</Button>\n    </>\n  );\n}"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Live region via Sonner + custom layer",
+      "ru": "Live region через Sonner и custom layer"
+    },
+    {
+      "en": "Blocking overlay restores focus on close",
+      "ru": "Blocking восстанавливает фокус"
+    },
+    {
+      "en": "Regular toasts never trap focus",
+      "ru": "Обычные toast не перехватывают фокус"
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/toast",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/toast"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "name": "form",
+  "title": "Form",
+  "description": {
+    "en": "Composable fields with optional async validation and error summaries.",
+    "ru": "Композиция полей с асинхронной валидацией и сводкой ошибок."
+  },
+  "category": "general",
+  "keywords": [
+    "асинхронной",
+    "валидацией",
+    "композиция",
+    "ошибок",
+    "полей",
+    "сводкой",
+    "async",
+    "composable",
+    "control",
+    "description",
+    "error",
+    "errors",
+    "field",
+    "fields",
+    "form",
+    "item",
+    "label",
+    "message",
+    "optional",
+    "props",
+    "reset",
+    "submit",
+    "summaries",
+    "summary",
+    "use",
+    "validation"
+  ],
+  "exports": [
+    "Form",
+    "FormField",
+    "FormItem",
+    "FormLabel",
+    "FormControl",
+    "FormDescription",
+    "FormMessage",
+    "FormErrorSummary",
+    "FormSubmit",
+    "FormReset",
+    "useFormField"
+  ],
+  "types": [
+    "FormProps",
+    "FormFieldProps",
+    "FormItemProps",
+    "FormLabelProps",
+    "FormControlProps",
+    "FormDescriptionProps",
+    "FormMessageProps",
+    "FormErrors"
+  ],
+  "props": [
+    {
+      "name": "FormField.error",
+      "type": "string",
+      "description": {
+        "en": "Field error text",
+        "ru": "Текст ошибки"
+      }
+    },
+    {
+      "name": "Form.errors",
+      "type": "FormErrors",
+      "description": {
+        "en": "External errors keyed by field name",
+        "ru": "Внешние ошибки по именам полей"
+      }
+    },
+    {
+      "name": "Form.validate",
+      "type": "(data: FormData) => FormErrors | Promise<FormErrors>",
+      "description": {
+        "en": "Runs when the form is submitted",
+        "ru": "Проверяет значения при отправке"
+      }
+    },
+    {
+      "name": "Form.onValidSubmit",
+      "type": "(data: FormData) => void | Promise<void>",
+      "description": {
+        "en": "Receives form data after successful validation",
+        "ru": "Получает данные после успешной проверки"
+      }
+    },
+    {
+      "name": "Form.onSubmissionError",
+      "type": "(error: unknown) => void",
+      "description": {
+        "en": "Handles exceptions from validation or submission",
+        "ru": "Обрабатывает исключения при проверке и отправке"
+      }
+    },
+    {
+      "name": "Form.focusFirstError",
+      "type": "boolean",
+      "default": "true",
+      "description": {
+        "en": "Focuses the first invalid named control",
+        "ru": "Переводит фокус на первое поле с ошибкой"
+      }
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": {
+        "en": "name",
+        "ru": "name"
+      }
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": {
+        "en": "children",
+        "ru": "children"
+      }
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils",
+    "@radix-ui/react-slot"
+  ],
+  "registryDependencies": [
+    "button",
+    "label"
+  ],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": "npx dsn-ui@latest add form"
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { Form, FormField, FormItem, FormLabel, FormControl, Input } from \"@dsnewline/ui\";"
+    }
+  ],
+  "accessibility": [
+    {
+      "en": "Associate labels and validation errors with the corresponding controls.",
+      "ru": "Связывайте подписи и сообщения об ошибках с соответствующими полями."
+    },
+    {
+      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
+      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
+    }
+  ],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/en/docs/components/form",
+    "ru": "https://ui.dsnewline.ru/ru/docs/components/form"
+  }
+}

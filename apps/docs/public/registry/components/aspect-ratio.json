@@ -1,0 +1,68 @@
+{
+  "name": "aspect-ratio",
+  "title": "Aspect Ratio",
+  "description": {
+    "en": "Aspect Ratio is exported from @dsnewline/ui.",
+    "ru": "Aspect Ratio экспортируется из @dsnewline/ui."
+  },
+  "category": "data-display",
+  "keywords": [
+    "экспортируется",
+    "aspect",
+    "aspect-ratio",
+    "dsnewline",
+    "exported",
+    "props",
+    "ratio"
+  ],
+  "exports": [
+    "AspectRatio"
+  ],
+  "types": [
+    "AspectRatioProps"
+  ],
+  "props": [
+    {
+      "name": "ratio",
+      "type": "number",
+      "description": {
+        "en": "width / height (e.g. `100 / 62`).",
+        "ru": "width / height (e.g. `100 / 62`)."
+      },
+      "default": "1"
+    }
+  ],
+  "variants": [],
+  "sizes": [],
+  "states": [],
+  "animations": [],
+  "dependencies": [
+    "@dsnewline/utils"
+  ],
+  "registryDependencies": [],
+  "install": {
+    "npm": "npm install @dsnewline/ui",
+    "pnpm": "pnpm add @dsnewline/ui",
+    "yarn": "yarn add @dsnewline/ui",
+    "bun": "bun add @dsnewline/ui",
+    "cli": null
+  },
+  "styles": "@import \"@dsnewline/ui/styles.css\";",
+  "examples": [
+    {
+      "title": {
+        "en": "Usage",
+        "ru": "Использование"
+      },
+      "code": "import { AspectRatio } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <AspectRatio />;\n}"
+    }
+  ],
+  "accessibility": [],
+  "acceptsNativeProps": true,
+  "version": "0.1.1",
+  "availability": "community",
+  "docs": {
+    "en": "https://ui.dsnewline.ru/registry/components/aspect-ratio.json",
+    "ru": "https://ui.dsnewline.ru/registry/components/aspect-ratio.json"
+  }
+}

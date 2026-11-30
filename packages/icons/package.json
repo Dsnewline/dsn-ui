@@ -1,0 +1,45 @@
+{
+  "name": "@dsnewline/icons",
+  "version": "0.1.0",
+  "description": "Icon helpers for DSN UI (Lucide-based)",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --external react --external lucide-react --clean",
+    "dev": "tsup src/index.ts --format esm --dts --external react --external lucide-react --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.554.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@dsnewline/typescript-config": "workspace:*",
+    "@types/react": "^19.2.5",
+    "react": "^19.3.1",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "eslint": "^9.39.1",
+    "@dsnewline/eslint-config": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
