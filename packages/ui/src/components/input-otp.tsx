@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-<<<<<<< HEAD
 import {
   OTPInput,
   OTPInputContext,
@@ -383,32 +382,11 @@ export const InputOTP = React.forwardRef<HTMLInputElement, InputOTPProps>(functi
     </InputOTPUiContext.Provider>
   );
 });
-=======
-import { OTPInput, OTPInputContext } from "input-otp";
-import { cn } from "@dsnewline/utils";
-
-export type InputOTPProps = React.ComponentProps<typeof OTPInput> & {
-  size?: "sm" | "md" | "lg";
-};
-
-export const InputOTP = React.forwardRef<React.ComponentRef<typeof OTPInput>, InputOTPProps>(
-  ({ className, containerClassName, size = "md", ...props }, ref) => (
-    <OTPInput
-      ref={ref}
-      data-slot="input-otp"
-      data-size={size}
-      containerClassName={cn("dsn-input-otp", className, containerClassName)}
-      {...props}
-    />
-  ),
-);
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 InputOTP.displayName = "InputOTP";
 
 export type InputOTPGroupProps = React.ComponentProps<"div">;
 
 export function InputOTPGroup({ className, ...props }: InputOTPGroupProps) {
-<<<<<<< HEAD
   const { layout } = React.useContext(InputOTPUiContext);
   return (
     <div
@@ -418,9 +396,6 @@ export function InputOTPGroup({ className, ...props }: InputOTPGroupProps) {
       {...props}
     />
   );
-=======
-  return <div data-slot="input-otp-group" className={cn("dsn-input-otp-group", className)} {...props} />;
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 }
 
 export type InputOTPSlotProps = React.ComponentProps<"div"> & {
@@ -429,15 +404,11 @@ export type InputOTPSlotProps = React.ComponentProps<"div"> & {
 
 export function InputOTPSlot({ index, className, ...props }: InputOTPSlotProps) {
   const ctx = React.useContext(OTPInputContext);
-<<<<<<< HEAD
   const ui = React.useContext(InputOTPUiContext);
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   const slot = ctx.slots[index];
 
   if (!slot) return null;
 
-<<<<<<< HEAD
   const display =
     slot.char != null && ui.mask ? ui.maskChar : (slot.char ?? slot.placeholderChar);
   const masked = Boolean(ui.mask && slot.char);
@@ -455,13 +426,10 @@ export function InputOTPSlot({ index, className, ...props }: InputOTPSlotProps) 
         </>
       );
 
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   return (
     <div
       data-slot="input-otp-slot"
       data-active={slot.isActive || undefined}
-<<<<<<< HEAD
       data-filled={slot.char ? true : undefined}
       data-masked={masked || undefined}
       data-variant={ui.variant}
@@ -477,26 +445,15 @@ export function InputOTPSlot({ index, className, ...props }: InputOTPSlotProps) 
       {...props}
     >
       {content}
-=======
-      className={cn("dsn-input-otp-slot", slot.isActive && "is-active", className)}
-      {...props}
-    >
-      {slot.char ?? slot.placeholderChar}
-      {slot.hasFakeCaret ? <span className="dsn-input-otp-caret" aria-hidden /> : null}
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     </div>
   );
 }
 
-<<<<<<< HEAD
 export function InputOTPSeparator({
   className,
   children,
   ...props
 }: React.ComponentProps<"div">) {
-=======
-export function InputOTPSeparator({ className, ...props }: React.ComponentProps<"div">) {
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   return (
     <div
       role="separator"
@@ -504,7 +461,6 @@ export function InputOTPSeparator({ className, ...props }: React.ComponentProps<
       className={cn("dsn-input-otp-separator", className)}
       {...props}
     >
-<<<<<<< HEAD
       {children ?? <span aria-hidden>–</span>}
     </div>
   );
@@ -631,9 +587,3 @@ export {
   REGEXP_ONLY_DIGITS,
   REGEXP_ONLY_DIGITS_AND_CHARS,
 };
-=======
-      <span aria-hidden>–</span>
-    </div>
-  );
-}
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f

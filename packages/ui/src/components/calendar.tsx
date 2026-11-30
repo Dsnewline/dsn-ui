@@ -1,11 +1,7 @@
 "use client";
 
 import { DayPicker, type DayPickerProps, UI, SelectionState, DayFlag } from "react-day-picker";
-<<<<<<< HEAD
 import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from "@dsnewline/icons";
-=======
-import { ChevronLeft, ChevronRight } from "@dsnewline/icons";
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 import { cn } from "@dsnewline/utils";
 
 export type CalendarProps = DayPickerProps;
@@ -37,7 +33,6 @@ const calendarClassNames: DayPickerProps["classNames"] = {
   [DayFlag.focused]: "is-focused",
 };
 
-<<<<<<< HEAD
 const chevronIcons = { down: ChevronDown, left: ChevronLeft, right: ChevronRight, up: ChevronUp };
 
 export function Calendar({
@@ -47,9 +42,6 @@ export function Calendar({
   showOutsideDays = true,
   ...props
 }: CalendarProps) {
-=======
-export function Calendar({ className, classNames, showOutsideDays = true, ...props }: CalendarProps) {
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   return (
     <DayPicker
       data-slot="calendar"
@@ -57,7 +49,6 @@ export function Calendar({ className, classNames, showOutsideDays = true, ...pro
       className={cn("dsn-calendar-root", className)}
       classNames={{ ...calendarClassNames, ...classNames }}
       components={{
-<<<<<<< HEAD
         Chevron: ({ orientation = "right", className: chevronClassName, ...chevronProps }) => {
           const Icon = chevronIcons[orientation];
           return (
@@ -65,12 +56,6 @@ export function Calendar({ className, classNames, showOutsideDays = true, ...pro
           );
         },
         ...components,
-=======
-        Chevron: ({ orientation, className: chevronClassName, ...chevronProps }) => {
-          const Icon = orientation === "left" ? ChevronLeft : ChevronRight;
-          return <Icon className={cn("dsn-calendar-chevron", chevronClassName)} {...chevronProps} />;
-        },
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }}
       {...props}
     />

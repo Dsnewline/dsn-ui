@@ -27,11 +27,7 @@ export const baseConfig = [
     },
   },
   {
-<<<<<<< HEAD
     ignores: ["dist/**", ".next/**", "node_modules/**", "coverage/**", "storybook-static/**"],
-=======
-    ignores: ["dist/**", ".next/**", "node_modules/**", "coverage/**"],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   },
 ];
 

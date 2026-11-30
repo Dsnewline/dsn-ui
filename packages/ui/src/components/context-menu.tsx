@@ -5,13 +5,9 @@ import * as ContextMenuPrimitive from "@radix-ui/react-context-menu";
 import { Check, ChevronRight, Circle } from "@dsnewline/icons";
 import { cn } from "@dsnewline/utils";
 
-<<<<<<< HEAD
 export function ContextMenu({ modal = false, ...props }: React.ComponentProps<typeof ContextMenuPrimitive.Root>) {
   return <ContextMenuPrimitive.Root modal={modal} {...props} />;
 }
-=======
-export const ContextMenu = ContextMenuPrimitive.Root;
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 export const ContextMenuTrigger = ContextMenuPrimitive.Trigger;
 export const ContextMenuGroup = ContextMenuPrimitive.Group;
 export const ContextMenuPortal = ContextMenuPrimitive.Portal;

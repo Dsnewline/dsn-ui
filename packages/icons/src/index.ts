@@ -14,15 +14,12 @@ export {
   Search,
   SearchX,
   Loader2,
-<<<<<<< HEAD
   LoaderCircle,
   CircleCheck,
   CircleAlert,
   TriangleAlert,
   CircleMinus,
   CircleX,
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   Github,
   ExternalLink,
   CornerDownLeft,
@@ -95,12 +92,9 @@ export {
   Bold,
   Italic,
   Underline,
-<<<<<<< HEAD
   Paperclip,
   Send,
   Square,
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   type LucideIcon,
   type LucideProps,
 } from "lucide-react";

@@ -2,19 +2,13 @@
   "name": "date-picker",
   "title": "Date Picker",
   "description": {
-<<<<<<< HEAD
     "en": "Single dates and date ranges in a popover or inline calendar.",
     "ru": "Выбор даты и диапазона в popover или календаре на странице."
-=======
-    "en": "Popover calendar date picker.",
-    "ru": "Выбор даты в popover."
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   },
   "category": "general",
   "keywords": [
     "выбор",
     "даты",
-<<<<<<< HEAD
     "диапазона",
     "или",
     "календаре",
@@ -25,26 +19,17 @@
     "dates",
     "inline",
     "multi",
-=======
-    "calendar",
-    "date",
-    "date-picker",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "parse",
     "picker",
     "popover",
     "props",
-<<<<<<< HEAD
     "range",
     "ranges",
     "single",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "value"
   ],
   "exports": [
     "DatePicker",
-<<<<<<< HEAD
     "DateRangePicker",
     "MultiDatePicker",
     "parseDatePickerValue"
@@ -54,12 +39,6 @@
     "DatePickerRange",
     "DateRangePickerProps",
     "MultiDatePickerProps"
-=======
-    "parseDatePickerValue"
-  ],
-  "types": [
-    "DatePickerProps"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "props": [
     {
@@ -72,7 +51,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "presentation",
       "type": "popover | inline",
       "default": "\"popover\"",
@@ -82,8 +60,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "formatString",
       "type": "string",
       "default": "\"PPP\"",
@@ -94,7 +70,6 @@
     },
     {
       "name": "value / onChange",
-<<<<<<< HEAD
       "type": "Date | null / (date?: Date) => void",
       "description": {
         "en": "Controlled date. Pass null for a controlled empty value.",
@@ -184,12 +159,6 @@
       "description": {
         "en": "Enter successive dates inside the calendar.",
         "ru": "Вводить даты по одной прямо внутри календаря."
-=======
-      "type": "Date | undefined",
-      "description": {
-        "en": "Controlled date",
-        "ru": "Controlled дата"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
@@ -198,7 +167,6 @@
       "description": {
         "en": "defaultValue",
         "ru": "defaultValue"
-<<<<<<< HEAD
       },
       "default": "[]"
     },
@@ -208,8 +176,6 @@
       "description": {
         "en": "onInputChange",
         "ru": "onInputChange"
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
@@ -219,11 +185,7 @@
         "en": "placeholder",
         "ru": "placeholder"
       },
-<<<<<<< HEAD
       "default": "\"Pick dates\""
-=======
-      "default": "\"Pick a date\""
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     },
     {
       "name": "disabled",
@@ -275,7 +237,6 @@
         "align"
       ],
       "default": "\"start\""
-<<<<<<< HEAD
     },
     {
       "name": "dateInputLabel",
@@ -312,8 +273,6 @@
         "ru": "invalidDateLabel"
       },
       "default": "\"Enter an available date.\""
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "variants": [],
@@ -335,21 +294,14 @@
   "dependencies": [
     "@dsnewline/icons",
     "@dsnewline/utils",
-<<<<<<< HEAD
     "date-fns",
     "date-fns/locale",
     "react-day-picker"
-=======
-    "date-fns"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "registryDependencies": [
     "button",
     "calendar",
-<<<<<<< HEAD
     "input",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     "popover"
   ],
   "install": {
@@ -376,11 +328,7 @@
     }
   ],
   "acceptsNativeProps": true,
-<<<<<<< HEAD
   "version": "0.1.1",
-=======
-  "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/date-picker",

@@ -118,7 +118,6 @@ export const SelectScrollDownButton = React.forwardRef<
 ));
 SelectScrollDownButton.displayName = SelectPrimitive.ScrollDownButton.displayName;
 
-<<<<<<< HEAD
 const selectScrollScope =
   'body[data-scroll-locked="1"]:has([data-dsn-select-scroll][data-state="open"]):not(:has([data-slot="dialog-content"][data-state="open"], dialog[open]))';
 
@@ -191,39 +190,6 @@ export const SelectContent = React.forwardRef<
     </SelectPrimitive.Portal>
   );
 });
-=======
-export const SelectContent = React.forwardRef<
-  React.ComponentRef<typeof SelectPrimitive.Content>,
-  React.ComponentPropsWithoutRef<typeof SelectPrimitive.Content>
->(({ className, children, position = "popper", style, ...props }, ref) => (
-  <SelectPrimitive.Portal>
-    <SelectPrimitive.Content
-      ref={ref}
-      data-slot="select-content"
-      className={cn("dsn-select-content", className)}
-      style={{
-        backgroundColor: "var(--popover)",
-        color: "var(--popover-foreground)",
-        ...style,
-      }}
-      position={position}
-      {...props}
-    >
-      <SelectScrollUpButton />
-      <SelectPrimitive.Viewport
-        className={cn(
-          "dsn-scroll dsn-select-viewport",
-          position === "popper" &&
-            "h-[var(--radix-select-trigger-height)] w-full min-w-[var(--radix-select-trigger-width)]",
-        )}
-      >
-        {children}
-      </SelectPrimitive.Viewport>
-      <SelectScrollDownButton />
-    </SelectPrimitive.Content>
-  </SelectPrimitive.Portal>
-));
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 SelectContent.displayName = SelectPrimitive.Content.displayName;
 
 export const SelectLabel = React.forwardRef<

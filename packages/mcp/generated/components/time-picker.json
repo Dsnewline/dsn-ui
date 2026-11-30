@@ -35,7 +35,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "hourStep / secondStep",
       "type": "number",
       "default": "1",
@@ -54,13 +53,10 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "use24Hour",
       "type": "boolean",
       "default": "true",
       "description": {
-<<<<<<< HEAD
         "en": "Display 24-hour time or separate AM and PM controls. Values use HH:mm in both modes.",
         "ru": "Показывает 24-часовое время или отдельный выбор AM/PM. Значения сохраняются в формате HH:mm в обоих режимах."
       }
@@ -72,10 +68,6 @@
       "description": {
         "en": "Accessible labels for the time controls.",
         "ru": "Доступные названия для элементов выбора времени."
-=======
-        "en": "24h clock",
-        "ru": "24-часовой формат"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
@@ -179,12 +171,8 @@
     "@dsnewline/utils"
   ],
   "registryDependencies": [
-<<<<<<< HEAD
     "select",
     "time"
-=======
-    "select"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "install": {
     "npm": "npm install @dsnewline/ui",
@@ -205,21 +193,12 @@
   ],
   "accessibility": [
     {
-<<<<<<< HEAD
       "en": "Each time segment has its own accessible label and supports Select keyboard navigation.",
       "ru": "У каждого сегмента есть доступное название и поддержка клавиатурной навигации Select."
     }
   ],
   "acceptsNativeProps": false,
   "version": "0.1.1",
-=======
-      "en": "Markup includes aria-hidden, aria-label.",
-      "ru": "Разметка содержит aria-hidden, aria-label."
-    }
-  ],
-  "acceptsNativeProps": false,
-  "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/time-picker",

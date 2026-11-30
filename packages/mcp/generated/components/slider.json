@@ -2,7 +2,6 @@
   "name": "slider",
   "title": "Slider",
   "description": {
-<<<<<<< HEAD
     "en": "Single, range, or multi-thumb slider with sizes, steps, and vertical orientation.",
     "ru": "Один бегунок, диапазон или несколько — размеры, шаг и вертикаль."
   },
@@ -25,22 +24,6 @@
     "slider",
     "steps",
     "vertical"
-=======
-    "en": "Single or range slider.",
-    "ru": "Слайдер: одно значение или диапазон."
-  },
-  "category": "general",
-  "keywords": [
-    "диапазон",
-    "значение",
-    "или",
-    "одно",
-    "слайдер",
-    "props",
-    "range",
-    "single",
-    "slider"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "exports": [
     "Slider"
@@ -55,18 +38,13 @@
       "default": "\"md\"",
       "description": {
         "en": "Thumb/track size",
-<<<<<<< HEAD
         "ru": "Размер бегунка и трека"
-=======
-        "ru": "Размер"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
       "name": "value / defaultValue",
       "type": "number[]",
       "description": {
-<<<<<<< HEAD
         "en": "1+ thumbs (range when length ≥ 2)",
         "ru": "1+ бегунков (range при length ≥ 2)"
       }
@@ -111,16 +89,11 @@
       "description": {
         "en": "Live and commit callbacks",
         "ru": "Живой и commit-колбэки"
-=======
-        "en": "1 thumb or range",
-        "ru": "1 бегунок или range"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     }
   ],
   "variants": [],
   "sizes": [],
-<<<<<<< HEAD
   "states": [
     {
       "name": "states",
@@ -133,9 +106,6 @@
       "name": "disabled"
     }
   ],
-=======
-  "states": [],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "animations": [],
   "dependencies": [
     "@dsnewline/utils",
@@ -161,7 +131,6 @@
   ],
   "accessibility": [
     {
-<<<<<<< HEAD
       "en": "Radix Slider: keyboard arrows, Home/End, PageUp/PageDown",
       "ru": "Radix Slider: стрелки, Home/End, PageUp/PageDown"
     },
@@ -180,14 +149,6 @@
   ],
   "acceptsNativeProps": true,
   "version": "0.1.1",
-=======
-      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
-      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
-    }
-  ],
-  "acceptsNativeProps": true,
-  "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/slider",

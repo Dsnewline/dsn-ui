@@ -390,7 +390,7 @@
     },
     {
       "name": "textareaProps",
-      "type": "Omit<\n    React.ComponentProps<\"textarea\">,\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\n  >",
+      "type": "Omit<\r\n    React.ComponentProps<\"textarea\">,\r\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\r\n  >",
       "description": {
         "en": "textareaProps",
         "ru": "textareaProps"

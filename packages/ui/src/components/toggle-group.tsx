@@ -13,18 +13,14 @@ const ToggleGroupContext = React.createContext<Pick<ToggleProps, "size" | "varia
 export type ToggleGroupProps = React.ComponentPropsWithoutRef<typeof ToggleGroupPrimitive.Root> & {
   size?: ToggleProps["size"];
   variant?: ToggleProps["variant"];
-<<<<<<< HEAD
   allowEmpty?: boolean;
   minSelected?: number;
   maxSelected?: number;
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 };
 
 export const ToggleGroup = React.forwardRef<
   React.ComponentRef<typeof ToggleGroupPrimitive.Root>,
   ToggleGroupProps
-<<<<<<< HEAD
 >(
   (
     {
@@ -94,23 +90,6 @@ ToggleGroup.displayName = ToggleGroupPrimitive.Root.displayName;
 export type ToggleGroupItemProps = React.ComponentPropsWithoutRef<
   typeof ToggleGroupPrimitive.Item
 > &
-=======
->(({ className, size = "md", variant = "default", children, ...props }, ref) => (
-  <ToggleGroupPrimitive.Root
-    ref={ref}
-    data-slot="toggle-group"
-    data-size={size}
-    data-variant={variant}
-    className={cn("dsn-toggle-group", className)}
-    {...props}
-  >
-    <ToggleGroupContext.Provider value={{ size, variant }}>{children}</ToggleGroupContext.Provider>
-  </ToggleGroupPrimitive.Root>
-));
-ToggleGroup.displayName = ToggleGroupPrimitive.Root.displayName;
-
-export type ToggleGroupItemProps = React.ComponentPropsWithoutRef<typeof ToggleGroupPrimitive.Item> &
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   Pick<ToggleProps, "size" | "variant">;
 
 export const ToggleGroupItem = React.forwardRef<
@@ -134,8 +113,4 @@ export const ToggleGroupItem = React.forwardRef<
     </ToggleGroupPrimitive.Item>
   );
 });
-<<<<<<< HEAD
 ToggleGroupItem.displayName = ToggleGroupPrimitive.Item.displayName;
-=======
-ToggleGroupItem.displayName = ToggleGroupPrimitive.Item.displayName;
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f

@@ -274,7 +274,6 @@ export {
   type ToastKind,
   type LoadingOverlayProps,
 } from "./components/toast";
-<<<<<<< HEAD
 export {
   Label,
   type LabelProps,
@@ -352,10 +351,6 @@ export {
   type MessageComposerProps,
   type PromptTextareaProps,
 } from "./components/textarea-compositions";
-=======
-export { Label, type LabelProps } from "./components/label";
-export { Textarea, type TextareaProps } from "./components/textarea";
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 export {
   RadioGroup,
   RadioGroupItem,
@@ -367,15 +362,11 @@ export {
   InputOTPGroup,
   InputOTPSlot,
   InputOTPSeparator,
-<<<<<<< HEAD
   InputOTPCountdown,
   InputOTPResend,
   REGEXP_ONLY_CHARS,
   REGEXP_ONLY_DIGITS,
   REGEXP_ONLY_DIGITS_AND_CHARS,
-  type InputOTPProps,
-  type InputOTPGroupProps,
-  type InputOTPSlotProps,
   type InputOTPCountdownProps,
   type InputOTPResendProps,
   type InputOTPSize,
@@ -384,11 +375,9 @@ export {
   type InputOTPLayout,
   type InputOTPPatternPreset,
   type InputOTPSlotRenderArgs,
-=======
   type InputOTPProps,
   type InputOTPGroupProps,
   type InputOTPSlotProps,
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 } from "./components/input-otp";
 export {
   Form,
@@ -398,12 +387,9 @@ export {
   FormControl,
   FormDescription,
   FormMessage,
-<<<<<<< HEAD
   FormErrorSummary,
   FormSubmit,
   FormReset,
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   useFormField,
   type FormProps,
   type FormFieldProps,
@@ -412,27 +398,19 @@ export {
   type FormControlProps,
   type FormDescriptionProps,
   type FormMessageProps,
-<<<<<<< HEAD
   type FormErrors,
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 } from "./components/form";
 export { Combobox, type ComboboxProps, type ComboboxOption } from "./components/combobox";
 export { Calendar, type CalendarProps } from "./components/calendar";
 export {
   DatePicker,
-<<<<<<< HEAD
   DateRangePicker,
   MultiDatePicker,
-  parseDatePickerValue,
-  type DatePickerProps,
   type DatePickerRange,
   type DateRangePickerProps,
   type MultiDatePickerProps,
-=======
   parseDatePickerValue,
   type DatePickerProps,
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 } from "./components/date-picker";
 export { TimePicker, type TimePickerProps } from "./components/time-picker";
 export { Toggle, type ToggleProps } from "./components/toggle";
@@ -547,7 +525,6 @@ export {
   type ColumnDef,
   type DataGridTableInstance,
 } from "./components/data-grid";
-<<<<<<< HEAD
 export type { AiStatus } from "./components/ai/disclosure";
 export { Message, MessageContent, MessageContent as Bubble, type MessageRole } from "./components/ai/message";
 export {
@@ -833,8 +810,6 @@ export {
   type TestGroupProps,
   type TestResultProps,
 } from "./components/ai/test-results";
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 export {
   MotionProvider,
   type MotionProviderProps,

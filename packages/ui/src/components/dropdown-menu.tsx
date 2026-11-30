@@ -8,13 +8,9 @@ import { Switch } from "./switch";
 import { Avatar, AvatarFallback, AvatarImage } from "./avatar";
 import { Button } from "./button";
 
-<<<<<<< HEAD
 export function DropdownMenu({ modal = false, ...props }: React.ComponentProps<typeof DropdownMenuPrimitive.Root>) {
   return <DropdownMenuPrimitive.Root modal={modal} {...props} />;
 }
-=======
-export const DropdownMenu = DropdownMenuPrimitive.Root;
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 export const DropdownMenuTrigger = DropdownMenuPrimitive.Trigger;
 export const DropdownMenuGroup = DropdownMenuPrimitive.Group;
 export const DropdownMenuPortal = DropdownMenuPrimitive.Portal;

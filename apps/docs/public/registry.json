@@ -2442,7 +2442,7 @@
         },
         {
           "name": "labels",
-          "type": "{\n    approve?: string;\n    reject?: string;\n    restore?: string;\n    files?: string;\n    reasoning?: string;\n    context?: string;\n  }",
+          "type": "{\r\n    approve?: string;\r\n    reject?: string;\r\n    restore?: string;\r\n    files?: string;\r\n    reasoning?: string;\r\n    context?: string;\r\n  }",
           "description": {
             "en": "labels",
             "ru": "labels"
@@ -2495,6 +2495,7 @@
       ],
       "registryDependencies": [
         "chain-of-thought",
+        "chat-local-send",
         "chat-provider",
         "checkpoint",
         "confirmation",
@@ -9357,7 +9358,7 @@
         },
         {
           "name": "textareaProps",
-          "type": "Omit<\n    React.ComponentProps<\"textarea\">,\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\n  >",
+          "type": "Omit<\r\n    React.ComponentProps<\"textarea\">,\r\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\r\n  >",
           "description": {
             "en": "textareaProps",
             "ru": "textareaProps"

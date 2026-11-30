@@ -12,6 +12,6 @@ describe("Flag", () => {
 
   it("renders fallback for unknown country", () => {
     render(<Flag country="ZZ" />);
-    expect(screen.getByRole("img", { name: "ZZ" })).toHaveTextContent("ZZ");
+    expect(screen.getByRole("img", { name: "ZZ" }).textContent).toBe("ZZ");
   });
 });

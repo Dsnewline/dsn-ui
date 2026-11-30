@@ -11,11 +11,7 @@ concurrency:
 
 jobs:
   quality:
-<<<<<<< HEAD
     name: Build, lint, typecheck, test
-=======
-    name: Typecheck, lint, test, build
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -35,13 +31,8 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile
 
-<<<<<<< HEAD
       - name: Build
         run: pnpm build
-=======
-      - name: Build packages
-        run: pnpm run build:packages
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 
       - name: Lint
         run: pnpm lint
@@ -51,33 +42,3 @@ jobs:
 
       - name: Test
         run: pnpm test
-<<<<<<< HEAD
-=======
-
-  changesets:
-    name: Changesets status
-    runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request'
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          version: 10.12.1
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: pnpm
-
-      - name: Install
-        run: pnpm install --frozen-lockfile
-
-      - name: Changeset status
-        run: pnpm changeset status --since=origin/main
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f

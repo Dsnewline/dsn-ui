@@ -381,7 +381,7 @@
     },
     {
       "name": "labels",
-      "type": "{\n    approve?: string;\n    reject?: string;\n    restore?: string;\n    files?: string;\n    reasoning?: string;\n    context?: string;\n  }",
+      "type": "{\r\n    approve?: string;\r\n    reject?: string;\r\n    restore?: string;\r\n    files?: string;\r\n    reasoning?: string;\r\n    context?: string;\r\n  }",
       "description": {
         "en": "labels",
         "ru": "labels"
@@ -434,6 +434,7 @@
   ],
   "registryDependencies": [
     "chain-of-thought",
+    "chat-local-send",
     "chat-provider",
     "checkpoint",
     "confirmation",

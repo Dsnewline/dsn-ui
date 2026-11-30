@@ -2,7 +2,6 @@
   "name": "label",
   "title": "Label",
   "description": {
-<<<<<<< HEAD
     "en": "Field label with sizes, status, indicators, and Field composition.",
     "ru": "Подпись поля: размеры, статусы, индикаторы и композиция Field."
   },
@@ -30,26 +29,11 @@
     "status",
     "variant",
     "weight"
-=======
-    "en": "Accessible field label.",
-    "ru": "Доступный лейбл поля."
-  },
-  "category": "forms",
-  "keywords": [
-    "доступный",
-    "лейбл",
-    "поля",
-    "accessible",
-    "field",
-    "label",
-    "props"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "exports": [
     "Label"
   ],
   "types": [
-<<<<<<< HEAD
     "LabelProps",
     "LabelSize",
     "LabelWeight",
@@ -60,9 +44,6 @@
     "LabelJustify",
     "LabelOrientation",
     "LabelLocale"
-=======
-    "LabelProps"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   ],
   "props": [
     {
@@ -72,7 +53,6 @@
         "en": "Control id",
         "ru": "id контрола"
       }
-<<<<<<< HEAD
     },
     {
       "name": "size",
@@ -393,19 +373,6 @@
     "badge",
     "tooltip"
   ],
-=======
-    }
-  ],
-  "variants": [],
-  "sizes": [],
-  "states": [],
-  "animations": [],
-  "dependencies": [
-    "@dsnewline/utils",
-    "@radix-ui/react-label"
-  ],
-  "registryDependencies": [],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "install": {
     "npm": "npm install @dsnewline/ui",
     "pnpm": "pnpm add @dsnewline/ui",
@@ -420,16 +387,11 @@
         "en": "Usage",
         "ru": "Использование"
       },
-<<<<<<< HEAD
       "code": "import { Label, Input, Field, FieldLabel, FieldControl } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Field required>\n      <FieldLabel>Email</FieldLabel>\n      <FieldControl>\n        <Input type=\"email\" />\n      </FieldControl>\n    </Field>\n  );\n}"
-=======
-      "code": "import { Label, Input } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Label htmlFor=\"name\">Name</Label>\n      <Input id=\"name\" />\n    </>\n  );\n}"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "accessibility": [
     {
-<<<<<<< HEAD
       "en": "Native / Radix label with htmlFor ↔ id",
       "ru": "Нативный / Radix label: htmlFor ↔ id"
     },
@@ -456,14 +418,6 @@
   ],
   "acceptsNativeProps": true,
   "version": "0.1.1",
-=======
-      "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
-      "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
-    }
-  ],
-  "acceptsNativeProps": true,
-  "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "availability": "community",
   "docs": {
     "en": "https://ui.dsnewline.ru/en/docs/components/label",

@@ -1,10 +1,6 @@
 {
   "name": "dsn-ui",
-<<<<<<< HEAD
   "version": "0.1.1",
-=======
-  "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   "homepage": "https://ui.dsnewline.ru",
   "mcp": {
     "stdioCommand": "npx dsn-ui@latest mcp",
@@ -79,11 +75,7 @@
       ],
       "accessibility": [],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/registry/components/aspect-ratio.json",
@@ -457,11 +449,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/avatar",
@@ -679,11 +667,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/badge",
@@ -952,11 +936,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/button",
@@ -1026,11 +1006,7 @@
       ],
       "accessibility": [],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/calendar",
@@ -1248,11 +1224,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/card",
@@ -1387,11 +1359,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/registry/components/card-scroll.json",
@@ -1721,11 +1689,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/carousel",
@@ -1733,7 +1697,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "chain-of-thought",
       "title": "Chain Of Thought",
       "description": {
@@ -2479,7 +2442,7 @@
         },
         {
           "name": "labels",
-          "type": "{\n    approve?: string;\n    reject?: string;\n    restore?: string;\n    files?: string;\n    reasoning?: string;\n    context?: string;\n  }",
+          "type": "{\r\n    approve?: string;\r\n    reject?: string;\r\n    restore?: string;\r\n    files?: string;\r\n    reasoning?: string;\r\n    context?: string;\r\n  }",
           "description": {
             "en": "labels",
             "ru": "labels"
@@ -2532,6 +2495,7 @@
       ],
       "registryDependencies": [
         "chain-of-thought",
+        "chat-local-send",
         "chat-provider",
         "checkpoint",
         "confirmation",
@@ -2586,8 +2550,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "checkbox",
       "title": "Checkbox",
       "description": {
@@ -2764,11 +2726,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/checkbox",
@@ -2776,7 +2734,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "checkpoint",
       "title": "Checkpoint",
       "description": {
@@ -3084,8 +3041,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "combobox",
       "title": "Combobox",
       "description": {
@@ -3164,11 +3119,7 @@
       ],
       "accessibility": [],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/combobox",
@@ -3176,7 +3127,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "confirmation",
       "title": "Confirmation",
       "description": {
@@ -3296,8 +3246,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "context-menu",
       "title": "Context Menu",
       "description": {
@@ -3379,11 +3327,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/registry/components/context-menu.json",
@@ -3672,11 +3616,7 @@
         }
       ],
       "acceptsNativeProps": false,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/country-select",
@@ -3925,11 +3865,7 @@
         }
       ],
       "acceptsNativeProps": false,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/data-grid",
@@ -3940,19 +3876,13 @@
       "name": "date-picker",
       "title": "Date Picker",
       "description": {
-<<<<<<< HEAD
         "en": "Single dates and date ranges in a popover or inline calendar.",
         "ru": "Выбор даты и диапазона в popover или календаре на странице."
-=======
-        "en": "Popover calendar date picker.",
-        "ru": "Выбор даты в popover."
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "category": "general",
       "keywords": [
         "выбор",
         "даты",
-<<<<<<< HEAD
         "диапазона",
         "или",
         "календаре",
@@ -3963,26 +3893,17 @@
         "dates",
         "inline",
         "multi",
-=======
-        "calendar",
-        "date",
-        "date-picker",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "parse",
         "picker",
         "popover",
         "props",
-<<<<<<< HEAD
         "range",
         "ranges",
         "single",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "value"
       ],
       "exports": [
         "DatePicker",
-<<<<<<< HEAD
         "DateRangePicker",
         "MultiDatePicker",
         "parseDatePickerValue"
@@ -3992,12 +3913,6 @@
         "DatePickerRange",
         "DateRangePickerProps",
         "MultiDatePickerProps"
-=======
-        "parseDatePickerValue"
-      ],
-      "types": [
-        "DatePickerProps"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "props": [
         {
@@ -4010,7 +3925,6 @@
           }
         },
         {
-<<<<<<< HEAD
           "name": "presentation",
           "type": "popover | inline",
           "default": "\"popover\"",
@@ -4020,8 +3934,6 @@
           }
         },
         {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           "name": "formatString",
           "type": "string",
           "default": "\"PPP\"",
@@ -4032,7 +3944,6 @@
         },
         {
           "name": "value / onChange",
-<<<<<<< HEAD
           "type": "Date | null / (date?: Date) => void",
           "description": {
             "en": "Controlled date. Pass null for a controlled empty value.",
@@ -4122,12 +4033,6 @@
           "description": {
             "en": "Enter successive dates inside the calendar.",
             "ru": "Вводить даты по одной прямо внутри календаря."
-=======
-          "type": "Date | undefined",
-          "description": {
-            "en": "Controlled date",
-            "ru": "Controlled дата"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         },
         {
@@ -4136,7 +4041,6 @@
           "description": {
             "en": "defaultValue",
             "ru": "defaultValue"
-<<<<<<< HEAD
           },
           "default": "[]"
         },
@@ -4146,8 +4050,6 @@
           "description": {
             "en": "onInputChange",
             "ru": "onInputChange"
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         },
         {
@@ -4157,11 +4059,7 @@
             "en": "placeholder",
             "ru": "placeholder"
           },
-<<<<<<< HEAD
           "default": "\"Pick dates\""
-=======
-          "default": "\"Pick a date\""
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         },
         {
           "name": "disabled",
@@ -4213,7 +4111,6 @@
             "align"
           ],
           "default": "\"start\""
-<<<<<<< HEAD
         },
         {
           "name": "dateInputLabel",
@@ -4250,8 +4147,6 @@
             "ru": "invalidDateLabel"
           },
           "default": "\"Enter an available date.\""
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         }
       ],
       "variants": [],
@@ -4273,21 +4168,14 @@
       "dependencies": [
         "@dsnewline/icons",
         "@dsnewline/utils",
-<<<<<<< HEAD
         "date-fns",
         "date-fns/locale",
         "react-day-picker"
-=======
-        "date-fns"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "registryDependencies": [
         "button",
         "calendar",
-<<<<<<< HEAD
         "input",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "popover"
       ],
       "install": {
@@ -4314,11 +4202,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/date-picker",
@@ -4582,11 +4466,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/dialog",
@@ -4594,7 +4474,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "disclosure",
       "title": "Disclosure",
       "description": {
@@ -4665,8 +4544,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "dropdown-menu",
       "title": "Dropdown Menu",
       "description": {
@@ -4997,11 +4874,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/dropdown-menu",
@@ -5009,7 +4882,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "field",
       "title": "Field",
       "description": {
@@ -5345,8 +5217,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "flag",
       "title": "Flag",
       "description": {
@@ -5495,11 +5365,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/flag",
@@ -5510,7 +5376,6 @@
       "name": "form",
       "title": "Form",
       "description": {
-<<<<<<< HEAD
         "en": "Composable fields with optional async validation and error summaries.",
         "ru": "Композиция полей с асинхронной валидацией и сводкой ошибок."
       },
@@ -5542,31 +5407,6 @@
         "summary",
         "use",
         "validation"
-=======
-        "en": "Composable form field wrappers (no RHF lock-in).",
-        "ru": "Композиция полей формы без привязки к RHF."
-      },
-      "category": "general",
-      "keywords": [
-        "без",
-        "композиция",
-        "полей",
-        "привязки",
-        "формы",
-        "composable",
-        "control",
-        "description",
-        "field",
-        "form",
-        "item",
-        "label",
-        "lock-in",
-        "message",
-        "props",
-        "rhf",
-        "use",
-        "wrappers"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "exports": [
         "Form",
@@ -5576,12 +5416,9 @@
         "FormControl",
         "FormDescription",
         "FormMessage",
-<<<<<<< HEAD
         "FormErrorSummary",
         "FormSubmit",
         "FormReset",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "useFormField"
       ],
       "types": [
@@ -5591,12 +5428,8 @@
         "FormLabelProps",
         "FormControlProps",
         "FormDescriptionProps",
-<<<<<<< HEAD
         "FormMessageProps",
         "FormErrors"
-=======
-        "FormMessageProps"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "props": [
         {
@@ -5608,7 +5441,6 @@
           }
         },
         {
-<<<<<<< HEAD
           "name": "Form.errors",
           "type": "FormErrors",
           "description": {
@@ -5650,8 +5482,6 @@
           }
         },
         {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           "name": "name",
           "type": "string",
           "description": {
@@ -5677,10 +5507,7 @@
         "@radix-ui/react-slot"
       ],
       "registryDependencies": [
-<<<<<<< HEAD
         "button",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "label"
       ],
       "install": {
@@ -5702,23 +5529,16 @@
       ],
       "accessibility": [
         {
-<<<<<<< HEAD
           "en": "Associate labels and validation errors with the corresponding controls.",
           "ru": "Связывайте подписи и сообщения об ошибках с соответствующими полями."
         },
         {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
           "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/form",
@@ -5959,11 +5779,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/image",
@@ -5971,7 +5787,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "inline-citation",
       "title": "Inline Citation",
       "description": {
@@ -6032,8 +5847,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "input",
       "title": "Input",
       "description": {
@@ -6289,11 +6102,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/input",
@@ -6304,7 +6113,6 @@
       "name": "input-otp",
       "title": "Input OTP",
       "description": {
-<<<<<<< HEAD
         "en": "Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots.",
         "ru": "Доступное OTP-поле: варианты, раскладки, mask, countdown/resend — одно нативное поле и визуальные слоты."
       },
@@ -6353,46 +6161,21 @@
         "slots",
         "variants",
         "visual"
-=======
-        "en": "One-time password input slots.",
-        "ru": "Поле OTP-кода."
-      },
-      "category": "general",
-      "keywords": [
-        "поле",
-        "input",
-        "input-otp",
-        "one-time",
-        "otp",
-        "otp-кода",
-        "otpgroup",
-        "otpprops",
-        "otpseparator",
-        "otpslot",
-        "password",
-        "props",
-        "slots"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "exports": [
         "InputOTP",
         "InputOTPGroup",
         "InputOTPSlot",
-<<<<<<< HEAD
         "InputOTPSeparator",
         "InputOTPCountdown",
         "InputOTPResend",
         "REGEXP_ONLY_CHARS",
         "REGEXP_ONLY_DIGITS",
         "REGEXP_ONLY_DIGITS_AND_CHARS"
-=======
-        "InputOTPSeparator"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "types": [
         "InputOTPProps",
         "InputOTPGroupProps",
-<<<<<<< HEAD
         "InputOTPSlotProps",
         "InputOTPCountdownProps",
         "InputOTPResendProps",
@@ -6419,22 +6202,10 @@
           "description": {
             "en": "Controlled API; onComplete when filled",
             "ru": "Controlled API; onComplete при заполнении"
-=======
-        "InputOTPSlotProps"
-      ],
-      "props": [
-        {
-          "name": "maxLength",
-          "type": "number",
-          "description": {
-            "en": "Digits",
-            "ru": "Число слотов"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         },
         {
           "name": "size",
-<<<<<<< HEAD
           "type": "xs | sm | md | lg | xl",
           "default": "\"md\"",
           "description": {
@@ -6624,13 +6395,6 @@
           "description": {
             "en": "id",
             "ru": "id"
-=======
-          "type": "sm | md | lg",
-          "default": "\"md\"",
-          "description": {
-            "en": "Slot size",
-            "ru": "Размер"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         },
         {
@@ -6640,7 +6404,6 @@
             "en": "index",
             "ru": "index"
           }
-<<<<<<< HEAD
         },
         {
           "name": "seconds",
@@ -6778,19 +6541,6 @@
         "button",
         "label"
       ],
-=======
-        }
-      ],
-      "variants": [],
-      "sizes": [],
-      "states": [],
-      "animations": [],
-      "dependencies": [
-        "@dsnewline/utils",
-        "input-otp"
-      ],
-      "registryDependencies": [],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "install": {
         "npm": "npm install @dsnewline/ui",
         "pnpm": "pnpm add @dsnewline/ui",
@@ -6805,16 +6555,11 @@
             "en": "Usage",
             "ru": "Использование"
           },
-<<<<<<< HEAD
           "code": "import { InputOTP, InputOTPCountdown, InputOTPResend } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <InputOTP length={6} groups={[3, 3]} pattern=\"numeric\" label=\"Code\" onComplete={console.log} />\n      <InputOTPCountdown seconds={60} />\n      <InputOTPResend cooldown={60} onResend={async () => {}} />\n    </>\n  );\n}"
-=======
-          "code": "import { InputOTP, InputOTPGroup, InputOTPSlot } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <InputOTP maxLength={4}>\n      <InputOTPGroup>\n        <InputOTPSlot index={0} />\n        <InputOTPSlot index={1} />\n        <InputOTPSlot index={2} />\n        <InputOTPSlot index={3} />\n      </InputOTPGroup>\n    </InputOTP>\n  );\n}"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         }
       ],
       "accessibility": [
         {
-<<<<<<< HEAD
           "en": "Single native input with visual slots (not N separate inputs)",
           "ru": "Одно нативное поле и визуальные слоты (не N отдельных input)"
         },
@@ -6841,14 +6586,6 @@
       ],
       "acceptsNativeProps": true,
       "version": "0.1.1",
-=======
-          "en": "Markup includes aria-hidden.",
-          "ru": "Разметка содержит aria-hidden."
-        }
-      ],
-      "acceptsNativeProps": true,
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/input-otp",
@@ -6859,7 +6596,6 @@
       "name": "label",
       "title": "Label",
       "description": {
-<<<<<<< HEAD
         "en": "Field label with sizes, status, indicators, and Field composition.",
         "ru": "Подпись поля: размеры, статусы, индикаторы и композиция Field."
       },
@@ -6887,26 +6623,11 @@
         "status",
         "variant",
         "weight"
-=======
-        "en": "Accessible field label.",
-        "ru": "Доступный лейбл поля."
-      },
-      "category": "forms",
-      "keywords": [
-        "доступный",
-        "лейбл",
-        "поля",
-        "accessible",
-        "field",
-        "label",
-        "props"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "exports": [
         "Label"
       ],
       "types": [
-<<<<<<< HEAD
         "LabelProps",
         "LabelSize",
         "LabelWeight",
@@ -6917,9 +6638,6 @@
         "LabelJustify",
         "LabelOrientation",
         "LabelLocale"
-=======
-        "LabelProps"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "props": [
         {
@@ -6929,7 +6647,6 @@
             "en": "Control id",
             "ru": "id контрола"
           }
-<<<<<<< HEAD
         },
         {
           "name": "size",
@@ -7250,19 +6967,6 @@
         "badge",
         "tooltip"
       ],
-=======
-        }
-      ],
-      "variants": [],
-      "sizes": [],
-      "states": [],
-      "animations": [],
-      "dependencies": [
-        "@dsnewline/utils",
-        "@radix-ui/react-label"
-      ],
-      "registryDependencies": [],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "install": {
         "npm": "npm install @dsnewline/ui",
         "pnpm": "pnpm add @dsnewline/ui",
@@ -7277,16 +6981,11 @@
             "en": "Usage",
             "ru": "Использование"
           },
-<<<<<<< HEAD
           "code": "import { Label, Input, Field, FieldLabel, FieldControl } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Field required>\n      <FieldLabel>Email</FieldLabel>\n      <FieldControl>\n        <Input type=\"email\" />\n      </FieldControl>\n    </Field>\n  );\n}"
-=======
-          "code": "import { Label, Input } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <>\n      <Label htmlFor=\"name\">Name</Label>\n      <Input id=\"name\" />\n    </>\n  );\n}"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         }
       ],
       "accessibility": [
         {
-<<<<<<< HEAD
           "en": "Native / Radix label with htmlFor ↔ id",
           "ru": "Нативный / Radix label: htmlFor ↔ id"
         },
@@ -7313,14 +7012,6 @@
       ],
       "acceptsNativeProps": true,
       "version": "0.1.1",
-=======
-          "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
-          "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
-        }
-      ],
-      "acceptsNativeProps": true,
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/label",
@@ -7328,7 +7019,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "message",
       "title": "Message",
       "description": {
@@ -7925,8 +7615,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "motion",
       "title": "Motion",
       "description": {
@@ -8009,11 +7697,7 @@
       ],
       "accessibility": [],
       "acceptsNativeProps": false,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/registry/components/motion.json",
@@ -8264,11 +7948,7 @@
         }
       ],
       "acceptsNativeProps": false,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/multi-select",
@@ -8787,11 +8467,7 @@
         }
       ],
       "acceptsNativeProps": false,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/phone-input",
@@ -8799,7 +8475,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "plan",
       "title": "Plan",
       "description": {
@@ -9223,8 +8898,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "popover",
       "title": "Popover",
       "description": {
@@ -9286,11 +8959,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/registry/components/popover.json",
@@ -9298,7 +8967,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "prompt-input",
       "title": "Prompt Input",
       "description": {
@@ -9690,7 +9358,7 @@
         },
         {
           "name": "textareaProps",
-          "type": "Omit<\n    React.ComponentProps<\"textarea\">,\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\n  >",
+          "type": "Omit<\r\n    React.ComponentProps<\"textarea\">,\r\n    \"value\" | \"defaultValue\" | \"disabled\" | \"placeholder\"\r\n  >",
           "description": {
             "en": "textareaProps",
             "ru": "textareaProps"
@@ -10180,8 +9848,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "radio-group",
       "title": "Radio Group",
       "description": {
@@ -10253,11 +9919,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/radio-group",
@@ -10265,7 +9927,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "reasoning",
       "title": "Reasoning",
       "description": {
@@ -10485,8 +10146,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "select",
       "title": "Select",
       "description": {
@@ -10704,11 +10363,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/select",
@@ -10905,11 +10560,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/separator",
@@ -11287,11 +10938,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/skeleton",
@@ -11302,7 +10949,6 @@
       "name": "slider",
       "title": "Slider",
       "description": {
-<<<<<<< HEAD
         "en": "Single, range, or multi-thumb slider with sizes, steps, and vertical orientation.",
         "ru": "Один бегунок, диапазон или несколько — размеры, шаг и вертикаль."
       },
@@ -11325,22 +10971,6 @@
         "slider",
         "steps",
         "vertical"
-=======
-        "en": "Single or range slider.",
-        "ru": "Слайдер: одно значение или диапазон."
-      },
-      "category": "general",
-      "keywords": [
-        "диапазон",
-        "значение",
-        "или",
-        "одно",
-        "слайдер",
-        "props",
-        "range",
-        "single",
-        "slider"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "exports": [
         "Slider"
@@ -11355,18 +10985,13 @@
           "default": "\"md\"",
           "description": {
             "en": "Thumb/track size",
-<<<<<<< HEAD
             "ru": "Размер бегунка и трека"
-=======
-            "ru": "Размер"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         },
         {
           "name": "value / defaultValue",
           "type": "number[]",
           "description": {
-<<<<<<< HEAD
             "en": "1+ thumbs (range when length ≥ 2)",
             "ru": "1+ бегунков (range при length ≥ 2)"
           }
@@ -11411,16 +11036,11 @@
           "description": {
             "en": "Live and commit callbacks",
             "ru": "Живой и commit-колбэки"
-=======
-            "en": "1 thumb or range",
-            "ru": "1 бегунок или range"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         }
       ],
       "variants": [],
       "sizes": [],
-<<<<<<< HEAD
       "states": [
         {
           "name": "states",
@@ -11433,9 +11053,6 @@
           "name": "disabled"
         }
       ],
-=======
-      "states": [],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "animations": [],
       "dependencies": [
         "@dsnewline/utils",
@@ -11461,7 +11078,6 @@
       ],
       "accessibility": [
         {
-<<<<<<< HEAD
           "en": "Radix Slider: keyboard arrows, Home/End, PageUp/PageDown",
           "ru": "Radix Slider: стрелки, Home/End, PageUp/PageDown"
         },
@@ -11480,14 +11096,6 @@
       ],
       "acceptsNativeProps": true,
       "version": "0.1.1",
-=======
-          "en": "Built on a Radix primitive, which provides keyboard and focus behavior.",
-          "ru": "Собран на примитиве Radix, который даёт поведение клавиатуры и фокуса."
-        }
-      ],
-      "acceptsNativeProps": true,
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/slider",
@@ -11495,7 +11103,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "sources",
       "title": "Sources",
       "description": {
@@ -12454,8 +12061,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "switch",
       "title": "Switch",
       "description": {
@@ -12624,11 +12229,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/switch",
@@ -13002,11 +12603,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/tabs",
@@ -13014,7 +12611,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "task",
       "title": "Task",
       "description": {
@@ -13035,72 +12631,6 @@
       ],
       "types": [],
       "props": [],
-=======
-      "name": "textarea",
-      "title": "Textarea",
-      "description": {
-        "en": "Multi-line text field with sizes and floating label.",
-        "ru": "Многострочное поле: размеры и floating label."
-      },
-      "category": "general",
-      "keywords": [
-        "многострочное",
-        "поле",
-        "размеры",
-        "field",
-        "floating",
-        "label",
-        "multi-line",
-        "props",
-        "sizes",
-        "text",
-        "textarea"
-      ],
-      "exports": [
-        "Textarea"
-      ],
-      "types": [
-        "TextareaProps"
-      ],
-      "props": [
-        {
-          "name": "size",
-          "type": "sm | md | lg",
-          "default": "\"md\"",
-          "description": {
-            "en": "Size",
-            "ru": "Размер"
-          }
-        },
-        {
-          "name": "floating / label",
-          "type": "boolean / string",
-          "default": "false",
-          "description": {
-            "en": "Floating label",
-            "ru": "Плавающий лейбл"
-          }
-        },
-        {
-          "name": "resize",
-          "type": "none | vertical | horizontal | both",
-          "default": "\"vertical\"",
-          "description": {
-            "en": "Resize",
-            "ru": "Ресайз"
-          }
-        },
-        {
-          "name": "error",
-          "type": "boolean",
-          "default": "false",
-          "description": {
-            "en": "Invalid state",
-            "ru": "Ошибка"
-          }
-        }
-      ],
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "variants": [],
       "sizes": [],
       "states": [],
@@ -13108,7 +12638,6 @@
       "dependencies": [
         "@dsnewline/utils"
       ],
-<<<<<<< HEAD
       "registryDependencies": [
         "disclosure"
       ],
@@ -13591,15 +13120,12 @@
         "@dsnewline/icons",
         "@dsnewline/utils"
       ],
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "registryDependencies": [],
       "install": {
         "npm": "npm install @dsnewline/ui",
         "pnpm": "pnpm add @dsnewline/ui",
         "yarn": "yarn add @dsnewline/ui",
         "bun": "bun add @dsnewline/ui",
-<<<<<<< HEAD
         "cli": null
       },
       "styles": "@import \"@dsnewline/ui/styles.css\";",
@@ -13953,8 +13479,6 @@
         "pnpm": "pnpm add @dsnewline/ui",
         "yarn": "yarn add @dsnewline/ui",
         "bun": "bun add @dsnewline/ui",
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "cli": "npx dsn-ui@latest add textarea"
       },
       "styles": "@import \"@dsnewline/ui/styles.css\";",
@@ -13964,16 +13488,11 @@
             "en": "Usage",
             "ru": "Использование"
           },
-<<<<<<< HEAD
           "code": "import {\n  Textarea,\n  AutoResizeTextarea,\n  MarkdownTextarea,\n  MessageComposer,\n  PromptTextarea,\n} from \"@dsnewline/ui\";\n\nexport function Example() {\n  return (\n    <Textarea\n      label=\"Bio\"\n      autoResize\n      showCharacterCount\n      maxLength={240}\n      placeholder=\"Tell us…\"\n    />\n  );\n}"
-=======
-          "code": "import { Textarea } from \"@dsnewline/ui\";\n\nexport function Example() {\n  return <Textarea label=\"Bio\" placeholder=\"Tell us…\" />;\n}"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         }
       ],
       "accessibility": [
         {
-<<<<<<< HEAD
           "en": "Native <textarea> with Label htmlFor ↔ id",
           "ru": "Нативный <textarea> и Label htmlFor ↔ id"
         },
@@ -14000,14 +13519,6 @@
       ],
       "acceptsNativeProps": true,
       "version": "0.1.1",
-=======
-          "en": "Associates label via htmlFor",
-          "ru": "Лейбл через htmlFor"
-        }
-      ],
-      "acceptsNativeProps": true,
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/textarea",
@@ -14015,7 +13526,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "textarea-compositions",
       "title": "Textarea Compositions",
       "description": {
@@ -14292,8 +13802,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "time-picker",
       "title": "Time Picker",
       "description": {
@@ -14330,7 +13838,6 @@
           }
         },
         {
-<<<<<<< HEAD
           "name": "hourStep / secondStep",
           "type": "number",
           "default": "1",
@@ -14349,13 +13856,10 @@
           }
         },
         {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           "name": "use24Hour",
           "type": "boolean",
           "default": "true",
           "description": {
-<<<<<<< HEAD
             "en": "Display 24-hour time or separate AM and PM controls. Values use HH:mm in both modes.",
             "ru": "Показывает 24-часовое время или отдельный выбор AM/PM. Значения сохраняются в формате HH:mm в обоих режимах."
           }
@@ -14367,10 +13871,6 @@
           "description": {
             "en": "Accessible labels for the time controls.",
             "ru": "Доступные названия для элементов выбора времени."
-=======
-            "en": "24h clock",
-            "ru": "24-часовой формат"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
           }
         },
         {
@@ -14474,12 +13974,8 @@
         "@dsnewline/utils"
       ],
       "registryDependencies": [
-<<<<<<< HEAD
         "select",
         "time"
-=======
-        "select"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       ],
       "install": {
         "npm": "npm install @dsnewline/ui",
@@ -14500,21 +13996,12 @@
       ],
       "accessibility": [
         {
-<<<<<<< HEAD
           "en": "Each time segment has its own accessible label and supports Select keyboard navigation.",
           "ru": "У каждого сегмента есть доступное название и поддержка клавиатурной навигации Select."
         }
       ],
       "acceptsNativeProps": false,
       "version": "0.1.1",
-=======
-          "en": "Markup includes aria-hidden, aria-label.",
-          "ru": "Разметка содержит aria-hidden, aria-label."
-        }
-      ],
-      "acceptsNativeProps": false,
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/time-picker",
@@ -14782,11 +14269,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/toast",
@@ -14833,7 +14316,6 @@
             "en": "Size",
             "ru": "Размер"
           }
-<<<<<<< HEAD
         },
         {
           "name": "loading / fullWidth",
@@ -14850,13 +14332,10 @@
             "en": "Content before or after the label.",
             "ru": "Содержимое до или после подписи."
           }
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         }
       ],
       "variants": [],
       "sizes": [],
-<<<<<<< HEAD
       "states": [
         {
           "name": "loading"
@@ -14865,11 +14344,6 @@
       "animations": [],
       "dependencies": [
         "@dsnewline/icons",
-=======
-      "states": [],
-      "animations": [],
-      "dependencies": [
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         "@dsnewline/utils",
         "@radix-ui/react-toggle"
       ],
@@ -14898,11 +14372,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/toggle",
@@ -14955,7 +14425,6 @@
             "en": "Shared look",
             "ru": "Общий вид"
           }
-<<<<<<< HEAD
         },
         {
           "name": "allowEmpty",
@@ -14974,8 +14443,6 @@
             "en": "Bound the number of selected items in multiple mode.",
             "ru": "Ограничить число выбранных элементов в режиме multiple."
           }
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
         }
       ],
       "variants": [],
@@ -15013,11 +14480,7 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/toggle-group",
@@ -15025,7 +14488,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "name": "tool",
       "title": "Tool",
       "description": {
@@ -15532,8 +14994,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "name": "tooltip",
       "title": "Tooltip",
       "description": {
@@ -15861,17 +15321,12 @@
         }
       ],
       "acceptsNativeProps": true,
-<<<<<<< HEAD
       "version": "0.1.1",
-=======
-      "version": "0.1.0",
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "availability": "community",
       "docs": {
         "en": "https://ui.dsnewline.ru/en/docs/components/tooltip",
         "ru": "https://ui.dsnewline.ru/ru/docs/components/tooltip"
       }
-<<<<<<< HEAD
     },
     {
       "name": "trace",
@@ -16194,8 +15649,6 @@
         "en": "https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json",
         "ru": "https://ui.dsnewline.ru/registry/components/use-textarea-autosize.json"
       }
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
     }
   ],
   "tokens": {
@@ -16763,13 +16216,8 @@
         "ru": "Введение"
       },
       "text": {
-<<<<<<< HEAD
         "en": "DSN UI (DSNewLine UI) is a production-oriented React component library for SaaS, CRM, admin panels, messengers, and internal tools. It ships as npm packages and as copyable source through the dsn-ui CLI.",
         "ru": "DSN UI (DSNewLine UI) — production-ориентированная библиотека React-компонентов для SaaS, CRM, админок, мессенджеров и внутренних сервисов. Распространяется как npm-пакеты и как исходники через CLI dsn-ui."
-=======
-        "en": "Introduction",
-        "ru": "Введение"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/introduction",
@@ -16784,13 +16232,8 @@
         "ru": "Установка"
       },
       "text": {
-<<<<<<< HEAD
         "en": "A CSS pipeline that can import package CSS (Next, Vite, etc.)",
         "ru": "CSS-пайплайн с поддержкой import CSS из пакетов (Next, Vite и т.д.)"
-=======
-        "en": "Installation",
-        "ru": "Установка"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/installation",
@@ -16805,13 +16248,8 @@
         "ru": "Быстрый старт"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Next: open any component page in the sidebar for API tables and live previews.",
         "ru": "Дальше: откройте любую страницу компонента в сайдбаре — там API и живые превью."
-=======
-        "en": "Quick Start",
-        "ru": "Быстрый старт"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/quick-start",
@@ -16826,13 +16264,8 @@
         "ru": "CLI"
       },
       "text": {
-<<<<<<< HEAD
         "en": "dsn-ui copies component source into your app (shadcn-style) so you own the code. Use it with or instead of the npm package.",
         "ru": "dsn-ui копирует исходники компонентов в приложение (как shadcn) — код остаётся у вас. Можно вместе с npm-пакетом или вместо него."
-=======
-        "en": "CLI",
-        "ru": "CLI"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/cli",
@@ -16847,13 +16280,8 @@
         "ru": "Доступность"
       },
       "text": {
-<<<<<<< HEAD
         "en": "DSN UI builds interactive surfaces on Radix primitives and keeps focus, labels, and keyboard paths first-class.",
         "ru": "DSN UI строит интерактив на примитивах Radix и держит фокус, лейблы и клавиатурные сценарии на первом месте."
-=======
-        "en": "Accessibility",
-        "ru": "Доступность"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/accessibility",
@@ -16868,13 +16296,8 @@
         "ru": "Changelog"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Label: sizes, weight, variants, status, required/optional (en/ru), composition slots",
         "ru": "Label (подпись поля): размеры, weight, variants, status, required/optional (en/ru), слоты"
-=======
-        "en": "Changelog",
-        "ru": "Changelog"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/changelog",
@@ -16882,7 +16305,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "components/button",
       "kind": "guide",
       "title": {
@@ -17859,8 +17281,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "theming",
       "kind": "guide",
       "title": {
@@ -17868,13 +17288,8 @@
         "ru": "Темизация"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Wrap the app with ThemeProvider from @dsnewline/themes for light, dark, and system themes.",
         "ru": "Оберните приложение в ThemeProvider из @dsnewline/themes для light, dark и system."
-=======
-        "en": "Theming",
-        "ru": "Темизация"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/theming",
@@ -17898,7 +17313,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "integrations",
       "kind": "guide",
       "title": {
@@ -17912,21 +17326,6 @@
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/integrations",
         "ru": "https://ui.dsnewline.ru/ru/docs/integrations"
-=======
-      "id": "design-tokens",
-      "kind": "guide",
-      "title": {
-        "en": "Design tokens",
-        "ru": "Дизайн-токены"
-      },
-      "text": {
-        "en": "Design tokens",
-        "ru": "Дизайн-токены"
-      },
-      "url": {
-        "en": "https://ui.dsnewline.ru/en/docs/design-tokens",
-        "ru": "https://ui.dsnewline.ru/ru/docs/design-tokens"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       }
     },
     {
@@ -17962,7 +17361,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "migrations",
       "kind": "guide",
       "title": {
@@ -17995,8 +17393,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:aspect-ratio",
       "kind": "component",
       "title": {
@@ -18125,7 +17521,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:chain-of-thought",
       "kind": "component",
       "title": {
@@ -18158,8 +17553,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:checkbox",
       "kind": "component",
       "title": {
@@ -18176,7 +17569,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:checkpoint",
       "kind": "component",
       "title": {
@@ -18225,8 +17617,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:combobox",
       "kind": "component",
       "title": {
@@ -18243,7 +17633,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:confirmation",
       "kind": "component",
       "title": {
@@ -18276,8 +17665,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:context-menu",
       "kind": "component",
       "title": {
@@ -18333,13 +17720,8 @@
         "ru": "Date Picker"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Single dates and date ranges in a popover or inline calendar. trigger presentation formatString value / onChange editable readOnly minDate / maxDate calendarProps DateRangePicker.value / onChange DateRangePicker.calendarProps.min / max DateRangePicker.closeOnSelect MultiDatePicker.value / onChange MultiDatePicker.dimBackground MultiDatePicker.editable defaultValue onInputChange placeholder disabled size className id align dateInputLabel addLabel doneLabel invalidDateLabel",
         "ru": "Выбор даты и диапазона в popover или календаре на странице. trigger presentation formatString value / onChange editable readOnly minDate / maxDate calendarProps DateRangePicker.value / onChange DateRangePicker.calendarProps.min / max DateRangePicker.closeOnSelect MultiDatePicker.value / onChange MultiDatePicker.dimBackground MultiDatePicker.editable defaultValue onInputChange placeholder disabled size className id align dateInputLabel addLabel doneLabel invalidDateLabel"
-=======
-        "en": "Popover calendar date picker. trigger formatString value / onChange defaultValue placeholder disabled size className id align",
-        "ru": "Выбор даты в popover. trigger formatString value / onChange defaultValue placeholder disabled size className id align"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/date-picker",
@@ -18363,7 +17745,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:disclosure",
       "kind": "component",
       "title": {
@@ -18380,8 +17761,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:dropdown-menu",
       "kind": "component",
       "title": {
@@ -18398,7 +17777,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:field",
       "kind": "component",
       "title": {
@@ -18431,8 +17809,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:flag",
       "kind": "component",
       "title": {
@@ -18456,13 +17832,8 @@
         "ru": "Form"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Composable fields with optional async validation and error summaries. FormField.error Form.errors Form.validate Form.onValidSubmit Form.onSubmissionError Form.focusFirstError name children",
         "ru": "Композиция полей с асинхронной валидацией и сводкой ошибок. FormField.error Form.errors Form.validate Form.onValidSubmit Form.onSubmissionError Form.focusFirstError name children"
-=======
-        "en": "Composable form field wrappers (no RHF lock-in). FormField.error name children",
-        "ru": "Композиция полей формы без привязки к RHF. FormField.error name children"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/form",
@@ -18486,7 +17857,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:inline-citation",
       "kind": "component",
       "title": {
@@ -18503,8 +17873,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:input",
       "kind": "component",
       "title": {
@@ -18528,13 +17896,8 @@
         "ru": "Input OTP"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Accessible one-time-code field: variants, layouts, mask, countdown/resend — one native input + visual slots. length / maxLength value / defaultValue / onChange / onComplete size variant status / invalid / errorMessage layout pattern groups / separator mask / maskChar autoFocus / autoSubmit / selectOnFocus / allowPaste / pasteTransformer clearOnError / clearOnComplete / loading / disabled / readOnly / required label / description / helperText gap / spacing / radius / slotClassName / renderSlot inputMode / autoComplete children onPaste onFocus onBlur onInvalid onClear placeholder autoAdvance className containerClassName id index seconds running onExpire format cooldown onResend cooldownLabel locale",
         "ru": "Доступное OTP-поле: варианты, раскладки, mask, countdown/resend — одно нативное поле и визуальные слоты. length / maxLength value / defaultValue / onChange / onComplete size variant status / invalid / errorMessage layout pattern groups / separator mask / maskChar autoFocus / autoSubmit / selectOnFocus / allowPaste / pasteTransformer clearOnError / clearOnComplete / loading / disabled / readOnly / required label / description / helperText gap / spacing / radius / slotClassName / renderSlot inputMode / autoComplete children onPaste onFocus onBlur onInvalid onClear placeholder autoAdvance className containerClassName id index seconds running onExpire format cooldown onResend cooldownLabel locale"
-=======
-        "en": "One-time password input slots. maxLength size index",
-        "ru": "Поле OTP-кода. maxLength size index"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/input-otp",
@@ -18549,13 +17912,8 @@
         "ru": "Label"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Field label with sizes, status, indicators, and Field composition. htmlFor size weight variant status required / optional locale icon / endIcon / tooltip / badge / action / counter orientation truncate / maxLines / visuallyHidden disabled readOnly loading requiredIndicator optionalText indicatorPosition hideRequiredIndicator description help statusIcon startContent endContent align justify gap fullWidth labelWidth descriptionPosition floating",
         "ru": "Подпись поля: размеры, статусы, индикаторы и композиция Field. htmlFor size weight variant status required / optional locale icon / endIcon / tooltip / badge / action / counter orientation truncate / maxLines / visuallyHidden disabled readOnly loading requiredIndicator optionalText indicatorPosition hideRequiredIndicator description help statusIcon startContent endContent align justify gap fullWidth labelWidth descriptionPosition floating"
-=======
-        "en": "Accessible field label. htmlFor",
-        "ru": "Доступный лейбл поля. htmlFor"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/label",
@@ -18563,7 +17921,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:message",
       "kind": "component",
       "title": {
@@ -18596,8 +17953,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:motion",
       "kind": "component",
       "title": {
@@ -18646,7 +18001,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:plan",
       "kind": "component",
       "title": {
@@ -18663,8 +18017,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:popover",
       "kind": "component",
       "title": {
@@ -18681,7 +18033,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:prompt-input",
       "kind": "component",
       "title": {
@@ -18714,8 +18065,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:radio-group",
       "kind": "component",
       "title": {
@@ -18732,7 +18081,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:reasoning",
       "kind": "component",
       "title": {
@@ -18749,8 +18097,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:select",
       "kind": "component",
       "title": {
@@ -18806,13 +18152,8 @@
         "ru": "Slider"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Single, range, or multi-thumb slider with sizes, steps, and vertical orientation. size value / defaultValue min / max / step minStepsBetweenThumbs orientation inverted / disabled onValueChange / onValueCommit",
         "ru": "Один бегунок, диапазон или несколько — размеры, шаг и вертикаль. size value / defaultValue min / max / step minStepsBetweenThumbs orientation inverted / disabled onValueChange / onValueCommit"
-=======
-        "en": "Single or range slider. size value / defaultValue",
-        "ru": "Слайдер: одно значение или диапазон. size value / defaultValue"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/slider",
@@ -18820,7 +18161,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:sources",
       "kind": "component",
       "title": {
@@ -18885,8 +18225,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:switch",
       "kind": "component",
       "title": {
@@ -18919,7 +18257,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:task",
       "kind": "component",
       "title": {
@@ -18968,8 +18305,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:textarea",
       "kind": "component",
       "title": {
@@ -18977,13 +18312,8 @@
         "ru": "Textarea"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Universal multiline field: variants, autosize, counters, Markdown/Code/Composer compositions. size variant status label / floating description / helperText / error / errorMessage / warning / success autoResize / minRows / maxRows / animateResize resize / showResizeHandle maxLength / maxWords / maxLines / limitMode / countMode showCharacterCount / showWordCount / showLineCount / counterFormatter clearable / loading / required / optional / expandable startContent / endContent / prefix / suffix / header / footer / toolbar / actions onValueChange / onSubmit / onClear / onResize / onLimitReached value / defaultValue / onChange / className / style / ref minHeight maxHeight width height fullWidth radius minWords counterPosition onExpand locale",
         "ru": "Универсальное многострочное поле: варианты, autosize, счётчики, Markdown/Code/Composer. size variant status label / floating description / helperText / error / errorMessage / warning / success autoResize / minRows / maxRows / animateResize resize / showResizeHandle maxLength / maxWords / maxLines / limitMode / countMode showCharacterCount / showWordCount / showLineCount / counterFormatter clearable / loading / required / optional / expandable startContent / endContent / prefix / suffix / header / footer / toolbar / actions onValueChange / onSubmit / onClear / onResize / onLimitReached value / defaultValue / onChange / className / style / ref minHeight maxHeight width height fullWidth radius minWords counterPosition onExpand locale"
-=======
-        "en": "Multi-line text field with sizes and floating label. size floating / label resize error",
-        "ru": "Многострочное поле: размеры и floating label. size floating / label resize error"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/textarea",
@@ -18991,7 +18321,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:textarea-compositions",
       "kind": "component",
       "title": {
@@ -19008,8 +18337,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:time-picker",
       "kind": "component",
       "title": {
@@ -19017,13 +18344,8 @@
         "ru": "Time Picker"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Hours and minutes selects. minuteStep hourStep / secondStep showSeconds use24Hour hoursLabel / minutesLabel / secondsLabel / periodLabel value defaultValue onValueChange disabled locked size className id",
         "ru": "Выбор часов и минут. minuteStep hourStep / secondStep showSeconds use24Hour hoursLabel / minutesLabel / secondsLabel / periodLabel value defaultValue onValueChange disabled locked size className id"
-=======
-        "en": "Hours and minutes selects. minuteStep use24Hour value defaultValue onValueChange disabled locked size className id",
-        "ru": "Выбор часов и минут. minuteStep use24Hour value defaultValue onValueChange disabled locked size className id"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/time-picker",
@@ -19054,13 +18376,8 @@
         "ru": "Toggle"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Pressed/unpressed toggle button. variant size loading / fullWidth startContent / endContent",
         "ru": "Кнопка-переключатель. variant size loading / fullWidth startContent / endContent"
-=======
-        "en": "Pressed/unpressed toggle button. variant size",
-        "ru": "Кнопка-переключатель. variant size"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/toggle",
@@ -19075,13 +18392,8 @@
         "ru": "Toggle Group"
       },
       "text": {
-<<<<<<< HEAD
         "en": "Grouped toggles (single or multiple). type variant / size allowEmpty minSelected / maxSelected",
         "ru": "Группа тогглов (single/multiple). type variant / size allowEmpty minSelected / maxSelected"
-=======
-        "en": "Grouped toggles (single or multiple). type variant / size",
-        "ru": "Группа тогглов (single/multiple). type variant / size"
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       },
       "url": {
         "en": "https://ui.dsnewline.ru/en/docs/components/toggle-group",
@@ -19089,7 +18401,6 @@
       }
     },
     {
-<<<<<<< HEAD
       "id": "component:tool",
       "kind": "component",
       "title": {
@@ -19106,8 +18417,6 @@
       }
     },
     {
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
       "id": "component:tooltip",
       "kind": "component",
       "title": {
@@ -19122,7 +18431,6 @@
         "en": "https://ui.dsnewline.ru/en/docs/components/tooltip",
         "ru": "https://ui.dsnewline.ru/ru/docs/components/tooltip"
       }
-<<<<<<< HEAD
     },
     {
       "id": "component:trace",
@@ -19171,9 +18479,4 @@
       }
     }
   ]
-=======
-    }
-  ],
-  "migrations": []
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 }

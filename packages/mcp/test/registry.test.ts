@@ -34,7 +34,6 @@ describe("component registry", () => {
     expect(button?.availability).toBe("community");
   });
 
-<<<<<<< HEAD
   it("groups the chat API and records public aliases", () => {
     const registry = loadRegistry();
     const chat = registry.components.find((item) => item.name === "chat");
@@ -47,8 +46,6 @@ describe("component registry", () => {
     expect(message?.exports).toContain("Bubble");
   });
 
-=======
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
   it("matches a fresh build of the sources", async () => {
     const fresh = await buildRegistry(repo);
     const disk = JSON.parse(readFileSync(path.join(repo, "packages/mcp/generated/registry.json"), "utf8"));

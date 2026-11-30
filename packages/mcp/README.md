@@ -2,11 +2,7 @@
 
 MCP server and generated component registry for DSN UI.
 
-<<<<<<< HEAD
 The registry is produced from `@dsnewline/ui` exports, `apps/docs` component metadata, design tokens, and theme presets. Do not maintain a second component catalog by hand.
-=======
-The registry is produced from `@dsnewline/ui` exports, `packages/mcp/meta` component metadata, design tokens, and theme presets. Do not maintain a second component catalog by hand.
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
 
 ```bash
 pnpm --filter @dsnewline/mcp generate

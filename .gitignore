@@ -46,15 +46,3 @@ pnpm-debug.log*
 tmp
 temp
 temp-clone
-<<<<<<< HEAD
-=======
-.dsn-ui
-*.tgz
-
-# Agent / editor scratch (keep out of public repo)
-.cursor/
-.claude/
-.agent/
-AGENTS.md
-CLAUDE.md
->>>>>>> f81a7022d0b802f3075f4ba038bb01295a62613f
